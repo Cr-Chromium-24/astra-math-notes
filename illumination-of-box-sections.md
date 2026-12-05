@@ -1,0 +1,59 @@
+# The illumination number of a hyperplane section of a box
+
+6 December 2026. AI-assisted research note (OpenAI GPT-6.2 Astra Ultra); not peer reviewed.
+
+The [Hadwiger–Boltyanski illumination conjecture](https://doi.org/10.4153/s0008439525000384) asks whether every $d$-dimensional convex body has illumination number at most $2^d$, with equality only for parallelotopes. We give exact formulas for the subclass of hyperplane sections of boxes, in all dimensions. The three-dimensional general upper bound has recently been proved by [Aiger, Har-Peled and Žužić](https://arxiv.org/abs/2611.32334); our result treats a particular family, not the unrestricted conjecture. For comparison, illumination of arbitrary bodies near a cube is treated in [Cube is a strict local maximizer for the illumination number](https://arxiv.org/abs/1710.05070).
+
+A direction illuminates a boundary point if sufficiently short positive steps in that direction are in the relative interior. For a polytope it suffices to illuminate its vertices: the active facets at any point of a face are among those at any vertex of that face. Illumination number is affine-invariant.
+
+## A direct bipartite matching formula
+
+First suppose the section meets the interior of the ambient cube and has positive normal coefficients, i.e. $\sum_{i=1}^n a_i x_i=t$ with $a_i>0$ and $0<t<\sum_i a_i$. A direction in the section hyperplane can be perturbed to have nonzero coordinates without losing vertices it already illuminates. Its **inward code** is the ambient Boolean vertex whose 0 coordinates agree with positive components, and whose 1 coordinates agree with negative components. The realizable codes are exactly the mixed Boolean vertices: a mixed assignment permits the positive and negative parts of $\sum_i a_i v_i$ to be balanced by rescaling, while either constant code is impossible.
+
+A cube vertex exactly on the section is a section vertex with only its own code. A strict crossing of a cube edge is a section vertex with exactly the endpoint codes, after discarding constant codes. These are all the section vertices. Let $F$ be the set of all codes that are the unique option for some vertex. Remove all constraints already covered by $F$. Each remaining constraint is an edge of the ambient Boolean cube on mixed codes; let $G$ be this graph. Choosing extra illuminating codes is precisely a vertex cover of $G$. The cube is bipartite, so by Kőnig's theorem
+$$I=|F|+\operatorname{matching}(G).$$
+The same value is attained by the usual fractional illumination relaxation (place nonnegative direction weights totaling as little as possible with total weight at least one at each vertex). Indeed, a witness for each forced singleton along with witnesses for edges of a maximum matching has pairwise disjoint sets of allowed codes. No illuminating direction can cover two of these witnesses. Thus the formula also equals the maximum cardinality of a set of pairwise non-coilluminable section vertices.
+
+For example, the five-dimensional section $\sum_{i=1}^6 x_i=5/2$ of the unit cube has 60 vertices but needs exactly 15 directions. Its constraint graph is the incidence graph between the 15 two-subsets and the 20 three-subsets of a six-set. Every two-subset has degree four and every three-subset degree three, so Hall's condition holds on the two-subset side. At threshold $3$ exactly, all 20 three-subsets instead become forced labels.
+
+**Opposite pairs in central sections.** If $t=\tfrac12\sum_i a_i$ and $n$ is even, there is an optimal family consisting of pairs of opposite directions. The constraints and forced codes are invariant under complementation, which preserves parity when $n$ is even. Quotienting the residual graph by complementation thus gives another bipartite graph. Average an optimal fractional cover with its image under complementation: dividing the total sum by two gives a fractional cover on the quotient. Bipartite integrality gives an equally cheap integral cover there, and lifting it and the forced codes gives pairs of opposite directions. The parity assumption matters. For $\sum_{i=1}^5x_i=5/2$ the ordinary matching formula gives 10 directions, while the complement quotient is the disjointness graph of two-subsets of a five-set (the Petersen graph). Its independence number is four: an intersecting family of pairs is contained in a star or in a triangle. Thus covering the quotient requires six opposite pairs.
+
+## Reduction and exact formulas
+
+By affine normalization and coordinate reflections, a hyperplane section of a box is a section of $[0,1]^n$ by an equation with nonnegative coefficients. Leave zero coefficients aside for now. Eliminate a coordinate of largest coefficient $W$. The projection is an affine bijection from the section to
+$$
+Q=[0,1]^d\cap\{\ell\le s(x)\le u\},\qquad s(x)=\sum_{i=1}^d a_i x_i,\quad a_i>0,\quad u-\ell=W\ge \max_i a_i,
+$$
+where $d=n-1$. Write $R=\sum_i a_i$, and assume the slab meets the interior of the cube.
+
+**One-sided cut.** If the lower inequality is redundant, then after suppressing it $Q=[0,1]^d\cap\{s\le u\}$. For $0<u\le R$ the formula is
+$$
+I(Q)=\#\{S\subseteq[d]:s(S)\le u\}+\#\{i:a_i>u\},\quad s(S)=\sum_{i\in S}a_i.
+$$
+An upper-redundant inequality is reduced to this case by the reflection $x\mapsto\mathbf1-x$. With both redundant, the result is the cube.
+
+**Two-sided cut.** Suppose $0<\ell<u<R$. In the Boolean cube let $L$ consist of the vertices with $s<\ell$, let $B$ consist of those with $\ell\le s\le u$, and let $H$ consist of those with $s>u$. Orient cube edges from $L$ to $B$ and from $B$ to $H$ for those pairs of classes. Let $\nu$ be the maximum number of pairwise vertex-disjoint directed two-edge paths from $L$ through $B$ to $H$. Then
+$$I(Q)=|B|+\nu.$$
+Equivalently, compute $\nu$ as a single integral maximum flow by splitting each vertex into capacity-one input and output vertices, with a source attached to the first layer and a sink to the last.
+
+## Proof
+
+We can perturb each illuminating direction to have all coordinates and its slope $s(v)$ nonzero while preserving all strict inequalities it satisfies at the finitely many vertices. Its **code** is the subset of coordinates on which it is negative. Illuminating a Boolean vertex $S$ requires exactly code $S$. On a non-Boolean cut vertex on a cube edge, only the coordinate of that edge is free of a sign constraint; thus only the two endpoint codes are allowed. At a lower cut the slope must be positive, and at an upper cut negative. To see that the list of vertices is complete, at a non-Boolean vertex at least one slab boundary is active and at least $d-1$ cube-coordinate constraints must be active, so it lies on a cube edge. Any mixed code supports both slope signs: give a coordinate of the desired sign sufficiently large magnitude relative to the others.
+
+For the one-sided cut, there is one mandatory code per surviving Boolean vertex. A cut edge from $\varnothing$ to $\{i\}$ when $a_i>u$ requires code $\{i\}$, since code $\varnothing$ cannot have negative slope; these extra codes are all distinct and were not already counted. To attain the lower bound choose an all-positive direction for $\varnothing$ and choose negative slopes for every other counted code. Every cut-edge vertex with nonempty surviving endpoint is illuminated using that endpoint's direction, and those with empty endpoint are covered by the extra singleton directions. If the whole cube survives, the formula holds simply by its $2^d$ mandatory codes, without requiring a negatively sloped direction for a nonexistent cut.
+
+For the two-sided cut, the width assumption forbids any edge joining $L$ directly to $H$. If a Boolean vertex $b\in B$ has neighbors in both caps, it lies strictly between the clipping planes: if $s(b)$ were one of the thresholds, an edge of weight at most $W$ could not cross strictly beyond the opposite one. In particular both associated cut points are non-Boolean vertices. A path $l-b-h$ forces either a lower slope in code $l$, an upper slope in code $h$, or both slopes in code $b$. Count a vertex of $L$ or $H$ when its code appears and count a vertex of $B$ when its code appears with both slope signs. These vertices hit all directed two-edge paths, and their count is at most the number of directions beyond the $|B|$ mandatory ones.
+
+Conversely, take any vertex transversal of the paths. At each selected lower-cap vertex add its code with positive slope, and at each selected upper-cap vertex add its code with negative slope. For each selected $B$ vertex use both slopes of its mandatory code; for each unselected $B$ vertex use its code with one slope. After the contributions of selected cap vertices, an unselected $B$ vertex has neighbors needing strict cut-edge illumination on at most one side, by the transversal property. Choose that slope if needed. If the $B$ vertex itself is on a slab boundary, choose the slope into the slab; no edge from it can cross strictly beyond the opposite bound. These prescriptions are realizable: $B$ codes are mixed, $L$ cannot contain the full code, and $H$ cannot contain the empty code. This covers all vertices using $|B|$ plus the transversal size. By vertex splitting and max-flow/min-cut that minimum size is $\nu$. $\square$
+
+## Consequences and boundary cases
+
+In the one-sided case with $d\ge2$, if $u<R$, the excluded codes include the full subset and each of the excluded singleton codes, which are distinct. Hence $I(Q)<2^d$. In the two-sided case, $\nu\le\min(|L|,|H|)$ and both caps are nonempty; this too gives $I(Q)<2^d$. In fact for $d\ge3$ the two-sided bound is $2^d-2$: either one cap has size at least two, or both are singletons at opposite corners, so no directed two-edge path exists. It is sharp: take $a_i=1$ and thresholds $1/2$ and $d-1/2$, so only the opposite corners are cut off.
+
+If the hyperplane has some zero coefficients, those coordinates give a Cartesian cube factor: $I(K\times[0,1]^r)=2^r I(K)$ for a positive-dimensional polytope $K$. Indeed, the cube corner being illuminated fixes the signs of the last $r$ direction coordinates; for each corner their first-coordinate projections must illuminate $K$, and conversely one can independently combine an illuminating family for $K$ with each corner's inward signs. A single nonzero coefficient, or a hyperplane at an extreme of its linear functional on the box, gives a box outright in the affine span. In one positive projected dimension the body is always an interval. These cases complete the equality statement: for a section of positive relative dimension $d$, $I\le2^d$ with equality precisely for a parallelotope.
+
+The result also covers all bounded full-dimensional $d$-polytopes with at most $d+1$ unoriented facet-normal directions. Normalize the minimum and maximum of each normal functional to 0 and 1. The combined functionals embed the polytope as an affine section of the corresponding cube (boundedness gives full rank). With $d$ directions the result is a parallelotope; with $d+1$ it is a hyperplane section. This counts normal directions, not unpaired facets.
+
+We do not claim priority for the opposite-corner example or the local near-cube bound. For related but differently scoped results see [Wu and Zhou](https://cdm.ucalgary.ca/article/view/62685) on hulls of bodies in two parallel hyperplanes, [Ivanov](https://arxiv.org/abs/2607.08944) on primitive polytopes, and [Naszódi](https://cdm.ucalgary.ca/article/view/62022) on fractional illumination. The finite matching formula concerns the integer illumination number of the entire box-section family.
+
+The [exact finite checker](verify_box_section_illumination.py) independently enumerates feasible direction sets and computes minimum covers on 2,754 rational examples in projected dimensions two and three. It is a check on the formulas, not a substitute for the proof above.

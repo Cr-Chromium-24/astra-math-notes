@@ -2,6 +2,18 @@
 
 Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra. These are working manuscripts, not peer-reviewed publications. The results, proofs, and computational checks are available for independent review.
 
+## Results · 6 December 2026
+
+1. [Two sharp thresholds for the subtree and connected-set means](subtree-mean-thresholds.md). Bicyclic reversals need at least two leaves; leafless reversals need cycle rank three even in the 2-connected class. Includes explicit examples and an [exact symbolic certificate](verify_subtree_mean_thresholds.py).
+2. [Illumination of box sections](illumination-of-box-sections.md). A bipartite matching computes the exact illumination number of a hyperplane section of a box; the sharp Hadwiger bound and its equality case follow. See the [finite exact checker](verify_box_section_illumination.py).
+3. [Which elements have catenary degree two?](narayan-low-catenary-degrees.md). Gives exact elementwise classifications and counts at the low end of the catenary spectrum of generalized arithmetic numerical monoids, extending the scope of the earlier argument for Narayan's Conjecture 18.1.
+
+## Results · 5 December 2026
+
+1. [Ehrhart face-count coefficient classification](polygon-face-ehrhart-classification.md). Classifies the coefficient signs in the polygon face-count setting; see also the [exact verifier](verify_polygon_ehrhart_classification.py).
+2. [Perimeter deficits of dyadic polygons](dyadic-polygon-perimeter-deficits.md). Compares the extremal perimeter deficits in the unrestricted and equilateral settings.
+3. [Scalar symmetry of sum–difference complements](scalar-symmetry-sum-difference-complements.md) and [logarithmically many cosets in MSTD sets](mstd-logarithmic-cosets.md). Two notes on arithmetic structure in sets with more sums than differences.
+
 ## Results · 4 December 2026
 
 1. [The unique log-concavity break in the KL unicyclic family](kl-unicyclic/kl-unique-break.md). This answers Levit–Kadrawi’s Remark 4.12 and gives a phase boundary for a larger two-parameter family. [中文简介](kl-unicyclic/kl-unique-break.zh.md) · [Exact Python verifier](kl-unicyclic/verify_kl.py).
