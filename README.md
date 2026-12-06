@@ -7,6 +7,7 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 1. [Two sharp thresholds for the subtree and connected-set means](subtree-mean-thresholds.md). Bicyclic reversals need at least two leaves; leafless reversals need cycle rank three even in the 2-connected class. Includes explicit examples and an [exact symbolic certificate](verify_subtree_mean_thresholds.py).
 2. [Illumination of box sections](illumination-of-box-sections.md). A bipartite matching computes the exact illumination number of a hyperplane section of a box; the sharp Hadwiger bound and its equality case follow. See the [finite exact checker](verify_box_section_illumination.py).
 3. [Which elements have catenary degree two?](narayan-low-catenary-degrees.md). Gives exact elementwise classifications and counts at the low end of the catenary spectrum of generalized arithmetic numerical monoids, extending the scope of the earlier argument for Narayan's Conjecture 18.1.
+4. [Vertex and normal-pencil obstructions for a 13-dimensional Hirsch construction](hirsch-cyclic-prismatoid-obstructions.md). The cyclic motif forces 9+9 at 18 vertices; simplicial rank-four belts with positively homothetic inactive simplices cannot be partners.
 
 ## Results · 5 December 2026
 
