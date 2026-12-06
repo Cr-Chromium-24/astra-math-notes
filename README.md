@@ -2,6 +2,10 @@
 
 Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra. These are working manuscripts, not peer-reviewed publications. The results, proofs, and computational checks are available for independent review.
 
+## Results · 7 December 2026
+
+1. [Active-core spanning and sectional obstructions for 18-vertex cyclic prismatoids](active-cores-of-18-vertex-cyclic-prismatoids.md). In the closed four-group cycle, the selected vertex directions must together span the horizontal four-space; a strict angular obstruction rules out pairing a family of planar cores. [Exact verifier](verify_rank_two.py).
+
 ## Results · 6 December 2026
 
 1. [Two sharp thresholds for the subtree and connected-set means](subtree-mean-thresholds.md). Bicyclic reversals need at least two leaves; leafless reversals need cycle rank three even in the 2-connected class. Includes explicit examples and an [exact symbolic certificate](verify_subtree_mean_thresholds.py).
