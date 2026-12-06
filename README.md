@@ -5,6 +5,7 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 ## Results · 7 December 2026
 
 1. [Active-core spanning and sectional obstructions for 18-vertex cyclic prismatoids](active-cores-of-18-vertex-cyclic-prismatoids.md). In the closed four-group cycle, the selected vertex directions must together span the horizontal four-space; a strict angular obstruction rules out pairing a family of planar cores. [Exact verifier](verify_rank_two.py).
+2. [A sharp one-point insertion bound on an open set of six-dimensional prismatoid seeds](hirsch-open-neighborhood-insertion-bound.md). Across an open 95-dimensional neighborhood of 19 labeled anchors, any insertion between the base hyperplanes has base-facet distance at most seven, and seven is attainable. [Offline certificate and checkers](hirsch-anchor-neighborhood.tar.gz).
 
 ## Results · 6 December 2026
 
