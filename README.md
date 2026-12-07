@@ -7,6 +7,7 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 1. [Active-core spanning and sectional obstructions for 18-vertex cyclic prismatoids](active-cores-of-18-vertex-cyclic-prismatoids.md). In the closed four-group cycle, the selected vertex directions must together span the horizontal four-space; a strict angular obstruction rules out pairing a family of planar cores. [Exact verifier](verify_rank_two.py).
 2. [A sharp one-point insertion bound on an open set of six-dimensional prismatoid seeds](hirsch-open-neighborhood-insertion-bound.md). Across an open 95-dimensional neighborhood of 19 labeled anchors, any insertion between the base hyperplanes has base-facet distance at most seven, and seven is attainable. [Offline certificate and checkers](hirsch-anchor-neighborhood.tar.gz).
 3. [A star-saturation obstruction for merged-cap cyclic prismatoids](hirsch-merged-cap-star-saturation.md). Rules out an open merged-cap regime even though an explicit pair passes all 36 unsaturated sectional comparisons. [Exact verifier](verify_merged_star_split.py).
+4. [A saturated sectional witness that does not lift](hirsch-saturated-sectional-witness.md). All 36 complete sectional wins and all eight star splits coexist with exact width five; the displayed winner tables cannot lift to full space. [Width verifier](verify_full_saturated_section_pair.py) · [Lift verifier](verify_anisotropic_offplane.py).
 
 ## Results · 6 December 2026
 
