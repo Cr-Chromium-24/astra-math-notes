@@ -13,6 +13,7 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 5. [A six-color pseudo-law satisfying rooted and unit-clique square tests](six-color-unit-clique-moments.md). Exact three-point color laws on the whole plane pass all stated affine-localizer positivity tests supported on a single unit clique. [Moment verifier](parts_rooted_law.py) and [geometry module](parts_geometry.py).
 
 6. [Geometry and quantitative limits of six-colour complete waves](six-color-complete-wave-limits.md). Complete wave profiles have monochromatic unit-edge probability at least 3.99 millionths; retaining just their monochromatic cores also rules out exact repair. [Exact verifier](wave_exact_bound.cpp).
+7. [A six-colour compression obstruction for a concrete 11:2 plane cover](parts-double-cover-compression.md). No fixed merging of the eleven labels works, even with arbitrary pointwise choices between the two layers. [Finite certificate](parts_all.cert) and [exact verifier](verify_parts_compression.py).
 
 ## Results · 7 December 2026
 
