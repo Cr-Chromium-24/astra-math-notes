@@ -17,6 +17,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 9. [Unit circles around distance-two terminals](tangent-terminal-circles.md) and [distance-\(\sqrt3\) terminals](sqrt3-terminal-circles.md). Both unions need exactly three colours. At length two, six-colour inequality would require an actual five-chromatic subgraph outside the circles except for specifically marked sites.
 10. [A nonlattice six-color obstruction from three diametric directions](diameter-one-three-directions.md). Excludes regular common-hull diameter-one tilings in a three-direction family, even with noncongruent tiles and unit-circle seams.
 11. [Unavoidable BV contact stress](bv-unavoidable-tagged-stress.md). Each closed radius-three disk of a hypothetical weak six-coloring of locally finite perimeter must carry a stress; at least half its mass is on singular, excess-perimeter, zero-density-label or mismatched-sign contacts.
+12. [Diameter-one common-hull Jordan domains need at least seven colors](common-hull-diameter-one-topological.md). Removes symmetry, periodicity, smoothness and all restrictions on diametric directions. [Underlying tiling and Euler argument](common-hull-no-circumarc.md).
+13. [Jordan-domain normal form for weak BV colorings](bv-saturation-jordan-normal-form.md). Hole filling preserves exact weak avoidance and cannot increase perimeter. [Binary support signs](bv-binary-patch-sign-stability.md) and [near-contact support obstruction](bv-binary-near-four-support.md) then force at least half the stress to meet a point with three or more support colors.
 
 ## Results · 8 December 2026
 
