@@ -17,6 +17,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 8. [A local contact stress for six-color maps of the plane](six-color-local-contact-stress.md). Every radius-three disk of a proper locally finite six-color map must support balanced near and far unit contacts; a finite duplicate-free support needs at least two cycles per component.
 9. [Six colors do not suffice for centrally symmetric curvilinear lattice honeycombs](curvilinear-lattice-hexagons.md). Trivalent lattice translates of a centrally symmetric Jordan tile cannot be colored with six colors, even with unit-circle seams and arbitrary nonperiodic color assignments.
 10. [Geometric lattice-equivariant tile assignments cannot make a six-coloring](parts-geometric-equivariant.md). All 281 assignments on the stated rational Parts-type double cover are excluded under translation-equivariance of the tile colors, with pointwise layer choice unrestricted. [Certificate](parts-geometric-equivariant.cert), [replay](verify_parts_geometric_equivariant.py), and [geometry](parts_twist_geometry.py).
+11. [Six colors do not suffice for regular monohedral lattice honeycombs](monohedral-lattice-honeycombs.md). Removes central symmetry of the Jordan tile from the preceding obstruction; allows unit-circle seams and excludes six colors already on a finite patch of whole tiles.
+12. [Doubled-row equivariant tile assignments cannot make a six-coloring](parts-odd-even-equivariant.md). All 12,701 assignments equivariant under A and 2B are excluded on the same rational double cover, with pointwise layer choices unrestricted. [Certificate](parts-odd-even-equivariant.cert) and [replay](verify_parts_odd_even_equivariant.py).
 
 ## Results · 7 December 2026
 
