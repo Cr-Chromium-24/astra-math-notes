@@ -13,6 +13,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 5. [Angular saturation in weak unit-distance colorings](weak-six-angular-saturation.md). Centers whose angular palettes saturate a fixed intersecting family are uniformly separated; in six colors this excludes transition graphs with at most one missing edge.
 6. [Trivalent residual stresses and a signed cube](residual-trivalent-stress.md). A common symmetric hull forces at least four three-color triple junctions in every disk of radius greater than three; an [exact local cube](signed-cube-triple-core.md) realizes residual stress that cannot be strictly detuned by small vertex and norm changes.
 7. [Exact rational reduction for two-choice colorings](parts-rational-bridge-reduction.md). Rational points plus binary clauses from unit-circle intersections capture all strict-domain choices, even without periodicity. [Exact generator](parts_rational_bridge_clauses.py).
+8. [No small closed repair of the signed cube](cube-no-local-closed-repair.md). Even arbitrarily disconnected local replacements cannot remove all monochromatic unit contacts while retaining the outer pieces; the bounded patch still admits a pointwise six-colouring.
+9. [Unit circles around distance-two terminals](tangent-terminal-circles.md) and [distance-\(\sqrt3\) terminals](sqrt3-terminal-circles.md). Both unions need exactly three colours. At length two, six-colour inequality would require an actual five-chromatic subgraph outside the circles except for specifically marked sites.
 
 ## Results · 8 December 2026
 
