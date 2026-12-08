@@ -15,6 +15,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 7. [Exact rational reduction for two-choice colorings](parts-rational-bridge-reduction.md). Rational points plus binary clauses from unit-circle intersections capture all strict-domain choices, even without periodicity. [Exact generator](parts_rational_bridge_clauses.py).
 8. [No small closed repair of the signed cube](cube-no-local-closed-repair.md). Even arbitrarily disconnected local replacements cannot remove all monochromatic unit contacts while retaining the outer pieces; the bounded patch still admits a pointwise six-colouring.
 9. [Unit circles around distance-two terminals](tangent-terminal-circles.md) and [distance-\(\sqrt3\) terminals](sqrt3-terminal-circles.md). Both unions need exactly three colours. At length two, six-colour inequality would require an actual five-chromatic subgraph outside the circles except for specifically marked sites.
+10. [A nonlattice six-color obstruction from three diametric directions](diameter-one-three-directions.md). Excludes regular common-hull diameter-one tilings in a three-direction family, even with noncongruent tiles and unit-circle seams.
+11. [Unavoidable BV contact stress](bv-unavoidable-tagged-stress.md). Each closed radius-three disk of a hypothetical weak six-coloring of locally finite perimeter must carry a stress; at least half its mass is on singular, excess-perimeter, zero-density-label or mismatched-sign contacts.
 
 ## Results · 8 December 2026
 
