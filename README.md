@@ -19,6 +19,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 11. [Unavoidable BV contact stress](bv-unavoidable-tagged-stress.md). Each closed radius-three disk of a hypothetical weak six-coloring of locally finite perimeter must carry a stress; at least half its mass is on singular, excess-perimeter, zero-density-label or mismatched-sign contacts.
 12. [Diameter-one common-hull Jordan domains need at least seven colors](common-hull-diameter-one-topological.md). Removes symmetry, periodicity, smoothness and all restrictions on diametric directions. [Underlying tiling and Euler argument](common-hull-no-circumarc.md).
 13. [Jordan-domain normal form for weak BV colorings](bv-saturation-jordan-normal-form.md). Hole filling preserves exact weak avoidance and cannot increase perimeter. [Binary support signs](bv-binary-patch-sign-stability.md) and [near-contact support obstruction](bv-binary-near-four-support.md) then force at least half the stress to meet a point with three or more support colors.
+14. [Six coloring an infinite double-branch three-layer assembly](full-field-wide-layer-six.md). A 363-vertex residue certificate colors all three full field layers while merging both prescribed distance-two pairs, ruling out this entire carrier family for that forcing test. [Exact verifier](verify_q11_wide_layers.py).
+15. [A thirteen-tile obstruction on the rational double cover](parts-same-palette-ports-note.md). Eight prescribed tile equalities cannot all hold, even with arbitrary labels elsewhere; at least a quarter of the local clusters must break one. [Exact verifier](verify_parts_same_palette_ports.py).
 
 ## Results · 8 December 2026
 
