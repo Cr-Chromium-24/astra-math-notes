@@ -25,6 +25,7 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 16. [Equilateral lifts obstruct selected two-diagonal four-junction resonances](two-active-equilateral-lock-obstruction.md). Forced circle seams at congruent lattice sites have inconsistent curvature centers; includes two exact rectangular scaffolds with both diagonals available.
 17. [A six-color obstruction for quadrivalent lattice tilings with grazing contacts](grazing-lock-slab-detuning.md). With at most two admissible unit directions and the stated diagonal spans, six colors are impossible even with tangent contacts, unit-circle seams, and nonperiodic color assignments.
 18. [Planar unit-distance homomorphisms of ternary Cayley graphs](ternary-cayley-plane-homomorphisms.md). With all coordinate triangles present, such a graph maps to the plane exactly when it is three-colorable. No full finite-field target of the reflected-heptagon ring maps back to the plane.
+19. [Seven colors are necessary for regular monohedral Jordan lattice tilings](monohedral-regular-lattice-no-six.md). Completes the exclusion for lattice translates of one regular Jordan tile, allowing unit-circle seams, nonperiodic labels, and arbitrarily many lattice unit directions.
 
 ## Results · 7 December 2026
 
