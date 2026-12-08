@@ -14,6 +14,7 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 6. [Geometry and quantitative limits of six-colour complete waves](six-color-complete-wave-limits.md). Complete wave profiles have monochromatic unit-edge probability at least 3.99 millionths; retaining just their monochromatic cores also rules out exact repair. [Exact verifier](wave_exact_bound.cpp).
 7. [A six-colour compression obstruction for a concrete 11:2 plane cover](parts-double-cover-compression.md). No fixed merging of the eleven labels works, even with arbitrary pointwise choices between the two layers. [Finite certificate](parts_all.cert) and [exact verifier](verify_parts_compression.py).
+8. [A local contact stress for six-color maps of the plane](six-color-local-contact-stress.md). Every radius-three disk of a proper locally finite six-color map must support balanced near and far unit contacts; a finite duplicate-free support needs at least two cycles per component.
 
 ## Results · 7 December 2026
 
