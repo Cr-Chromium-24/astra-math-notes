@@ -7,6 +7,9 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 1. [A six-color obstruction for noncongruent tiles with a common symmetric hull](common-hull-higher-valence-no-six.md). Without any lattice or common tile shape, junctions of degree at least four rule out six colors when all anchored tiles share a centrally symmetric convex hull.
 2. [A tile-free sign decomposition for weak BV unit-distance colorings](bv-component-signed-supports.md). Same-label indecomposable components have a uniform distance sign; this yields open support exclusions, a conditional binary-circle rotation rule, and open independent sets covering almost everywhere.
 
+3. [Regularization of exact two-choice unit-distance colorings](parts-selector-regularization.md). An arbitrary solution on open two-list charts can be made measurable and locally constant on a dense open set, and then completed through tiling seams using incident labels.
+4. [No coset-wise additive six-coloring of the depth-two heptagon module](heptagon-m2-coset-palettes.md). All 49 cosets may use different characters and palette permutations; exact checks rule out every such assembly. [Producer](heptagon-m2-coset-palettes.cpp), [independent replay](heptagon-m2-coset-palettes-verify.cpp), [shared arithmetic](heptagon-character-arithmetic.hpp), [finite stencil check](heptagon-m2-coset-stencil.py).
+
 ## Results · 8 December 2026
 
 1. [A finite palette amplifier for CM unit-distance graphs](cm-palette-amplifier.md). A marked palette-forcing set in one physical open half-plane suffices to construct a finite non-$k$-colourable graph over algebraic coordinates; the construction may switch between Galois-conjugate realizations. No explicit non-five-colourable graph is claimed.
