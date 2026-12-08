@@ -23,6 +23,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 14. [No horizontally color-equivariant selector on the rational Parts double cover](parts-arbitrary-s6-rows-note.md). All 11 horizontal permutation types are excluded even with arbitrary row labels and pointwise selectors. [Certificate](parts-arbitrary-s6-rows-exact.cert), [replay](verify_parts_arbitrary_s6_rows.py), and [three-cycle case](parts-arbitrary-mixed-rows-note.md).
 15. [No six-coloring for a class of resonant four-junction tilings](monoresonant-quadrivalent-surgery.md). A smooth norm change and local junction split handle four-way monohedral lattice tilings when matched corner contacts are restricted to one opposite diagonal, including generic exact single-resonance lattices.
 16. [Equilateral lifts obstruct selected two-diagonal four-junction resonances](two-active-equilateral-lock-obstruction.md). Forced circle seams at congruent lattice sites have inconsistent curvature centers; includes two exact rectangular scaffolds with both diagonals available.
+17. [A six-color obstruction for quadrivalent lattice tilings with grazing contacts](grazing-lock-slab-detuning.md). With at most two admissible unit directions and the stated diagonal spans, six colors are impossible even with tangent contacts, unit-circle seams, and nonperiodic color assignments.
+18. [Planar unit-distance homomorphisms of ternary Cayley graphs](ternary-cayley-plane-homomorphisms.md). With all coordinate triangles present, such a graph maps to the plane exactly when it is three-colorable. No full finite-field target of the reflected-heptagon ring maps back to the plane.
 
 ## Results · 7 December 2026
 
