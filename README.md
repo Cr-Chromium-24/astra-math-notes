@@ -10,6 +10,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 3. [Regularization of exact two-choice unit-distance colorings](parts-selector-regularization.md). An arbitrary solution on open two-list charts can be made measurable and locally constant on a dense open set, and then completed through tiling seams using incident labels.
 4. [No coset-wise additive six-coloring of the depth-two heptagon module](heptagon-m2-coset-palettes.md). All 49 cosets may use different characters and palette permutations; exact checks rule out every such assembly. [Producer](heptagon-m2-coset-palettes.cpp), [independent replay](heptagon-m2-coset-palettes-verify.cpp), [shared arithmetic](heptagon-character-arithmetic.hpp), [finite stencil check](heptagon-m2-coset-stencil.py).
 
+5. [Angular saturation in weak unit-distance colorings](weak-six-angular-saturation.md). Centers whose angular palettes saturate a fixed intersecting family are uniformly separated; in six colors this excludes transition graphs with at most one missing edge.
+6. [Trivalent residual stresses and a signed cube](residual-trivalent-stress.md). A common symmetric hull forces at least four three-color triple junctions in every disk of radius greater than three; an [exact local cube](signed-cube-triple-core.md) realizes residual stress that cannot be strictly detuned by small vertex and norm changes.
+7. [Exact rational reduction for two-choice colorings](parts-rational-bridge-reduction.md). Rational points plus binary clauses from unit-circle intersections capture all strict-domain choices, even without periodicity. [Exact generator](parts_rational_bridge_clauses.py).
+
 ## Results · 8 December 2026
 
 1. [A finite palette amplifier for CM unit-distance graphs](cm-palette-amplifier.md). A marked palette-forcing set in one physical open half-plane suffices to construct a finite non-$k$-colourable graph over algebraic coordinates; the construction may switch between Galois-conjugate realizations. No explicit non-five-colourable graph is claimed.
