@@ -7,6 +7,9 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 1. [A finite palette amplifier for CM unit-distance graphs](cm-palette-amplifier.md). A marked palette-forcing set in one physical open half-plane suffices to construct a finite non-$k$-colourable graph over algebraic coordinates; the construction may switch between Galois-conjugate realizations. No explicit non-five-colourable graph is claimed.
 
 2. [Independent hitting sets and critical cores in the unit-distance plane](critical-core-palette-obstructions.md). Three nonbipartite sets always admit an independent hit; a marked palette-forcing semicircle in a five-colourable carrier needs at least five induced vertex-critical five-chromatic cores.
+3. [Twenty-two unit directions admit six colours](six-colors-22-unit-directions.md): Any non-six-colourable unit-distance realization in the Euclidean plane needs at least 23 unoriented edge directions.
+
+4. [Three-site local color laws and rooted positivity](three-site-six-color-relaxation.md): An isometry-invariant six-colour local law passes all three-site marginals and unconditional square tests but fails a rooted square test. [Exact check](verify-three-site-moment-certificate.py).
 
 ## Results · 7 December 2026
 
