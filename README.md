@@ -6,6 +6,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 1. [A finite palette amplifier for CM unit-distance graphs](cm-palette-amplifier.md). A marked palette-forcing set in one physical open half-plane suffices to construct a finite non-$k$-colourable graph over algebraic coordinates; the construction may switch between Galois-conjugate realizations. No explicit non-five-colourable graph is claimed.
 
+2. [Independent hitting sets and critical cores in the unit-distance plane](critical-core-palette-obstructions.md). Three nonbipartite sets always admit an independent hit; a marked palette-forcing semicircle in a five-colourable carrier needs at least five induced vertex-critical five-chromatic cores.
+
 ## Results · 7 December 2026
 
 1. [Active-core spanning and sectional obstructions for 18-vertex cyclic prismatoids](active-cores-of-18-vertex-cyclic-prismatoids.md). In the closed four-group cycle, the selected vertex directions must together span the horizontal four-space; a strict angular obstruction rules out pairing a family of planar cores. [Exact verifier](verify_rank_two.py).
