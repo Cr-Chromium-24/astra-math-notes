@@ -10,6 +10,9 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 3. [Twenty-two unit directions admit six colours](six-colors-22-unit-directions.md): Any non-six-colourable unit-distance realization in the Euclidean plane needs at least 23 unoriented edge directions.
 
 4. [Three-site local color laws and rooted positivity](three-site-six-color-relaxation.md): An isometry-invariant six-colour local law passes all three-site marginals and unconditional square tests but fails a rooted square test. [Exact check](verify-three-site-moment-certificate.py).
+5. [A six-color pseudo-law satisfying rooted and unit-clique square tests](six-color-unit-clique-moments.md). Exact three-point color laws on the whole plane pass all stated affine-localizer positivity tests supported on a single unit clique. [Moment verifier](parts_rooted_law.py) and [geometry module](parts_geometry.py).
+
+6. [Geometry and quantitative limits of six-colour complete waves](six-color-complete-wave-limits.md). Complete wave profiles have monochromatic unit-edge probability at least 3.99 millionths; retaining just their monochromatic cores also rules out exact repair. [Exact verifier](wave_exact_bound.cpp).
 
 ## Results · 7 December 2026
 
