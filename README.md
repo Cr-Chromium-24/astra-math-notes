@@ -28,6 +28,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 12. [Equal roof bits under fractional regularity of the mate](equal-roofs-fractional-mate.md). The equal-bit type is forced at almost every eligible marked root if the omitted colour satisfies a small local translation modulus; local \(H^{3/8}\) regularity or finite perimeter suffices.
 
+13. [Exact curved returns exclude isolated two-slot softness](parabolic-returns-two-soft-slots.md). In the no-equal-roof hexad, four near-hard spatial macro slots force the last two near-hard; an explicit four-soft first-order model limits the conclusion. [Exact word check](verify_plane6_curvature_resonance.py).
+
+14. [Coverage obstructions for rescaled cyclic sparse stocks](cyclic-sparse-coverage-resonance.md). Unequal rational scale ratios up to 61/60 force common open holes at every translation; general similarity data must satisfy a finite resonance screen. [Exact constant check](verify_plane6_curvature_resonance.py).
+
 ## Results · 9 December 2026
 
 1. [A six-color obstruction for noncongruent tiles with a common symmetric hull](common-hull-higher-valence-no-six.md). Without any lattice or common tile shape, junctions of degree at least four rule out six colors when all anchored tiles share a centrally symmetric convex hull.
