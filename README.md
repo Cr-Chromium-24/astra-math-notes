@@ -10,6 +10,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 3. [The P7 triangle profile is impossible](p7-mixed-roof-mode-rigidity.md). The three possible continuations of a different-roof hinge cannot mix; rigid rotation and a ghost-hexagon separator exclude P7 even for arbitrary proper colorings whose allowed palettes lie in that list. The unrestricted six-coloring problem remains open.
 
+4. [Five complementary triangle-palette pairs are necessary](five-complementary-palette-pairs.md). Every hypothetical proper six-coloring, without any regularity assumption, realizes both palettes in at least five complementary pairs. The open-guard criterion also excludes two five-pair orbits and one six-pair orbit. [Exact certificate replay](verify_open_guard_profiles.py) · [Separate P6 proof](p6-open-guard-exclusion.md).
+
 ## Results · 9 December 2026
 
 1. [A six-color obstruction for noncongruent tiles with a common symmetric hull](common-hull-higher-valence-no-six.md). Without any lattice or common tile shape, junctions of degree at least four rule out six colors when all anchored tiles share a centrally symmetric convex hull.
