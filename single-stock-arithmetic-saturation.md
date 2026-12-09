@@ -1,0 +1,46 @@
+# One algebraic stock already supports all arithmetic palette requirements
+
+AI-assisted companion note, independently checked; not peer reviewed. It constructs a proper six-coloring **only of the stock** \(\Lambda=\mathbb Z[\alpha,1/7]\), \(\alpha=e^{i\pi/3}\). It does not extend that labeling to the algebraic or real plane.
+
+**Theorem.** There is one proper six-coloring of \(\Lambda\) and an absolute finite \(R_0\) with the following properties in *every* open Euclidean disk of radius \(R_0\), regardless of its center.
+
+1. Every affine point residue class \(a+m\Lambda\) within \(\Lambda\), \(m\) a positive integer coprime to \(7\), meets all six names in the disk.
+2. Every admissible arithmetic triangle template in the [congruence theorem](congruence-controlled-complementary-triangles.md)—including a fixed choice of the sign of its third vertex—realizes **all twenty** triangle palettes inside the disk. These properties hold simultaneously for any family of specified templates, not merely finitely many. In particular each prescribed pair of templates realizes all ten complementary pairs across the two families.
+
+The boundary convention below is exact, not a weak almost-everywhere statement.
+
+## Proof
+
+Reduce \(\Lambda\) to \(\mathbb F_3\) at the ramified prime, with \(\alpha\mapsto-1\) and \(7\mapsto1\). This is a homomorphism; conjugation acts trivially in the residue field. If \(u\in\Lambda\), \(|u|=1\), then \(\operatorname{red}(u)^2=1\), so two \(\Lambda\)-vertices at unit distance have different residues. Each exact unit triangle in the stock has all three residues.
+
+Let the vertices of a finite auxiliary graph be the \(6\cdot5\cdot4=120\) injections from the three stock residues to the six color names. Join two injections when one residue's image changes to a currently unused name and the other two images do not change. This graph is connected. Given a current injection and a target one, select a wrong residue. If its target name is unused, change it directly. If that name is presently used by another residue, that other residue is also wrong (the target is injective). Move that other residue to any unused name, then do the desired change. This never disturbs a correct residue and finishes after finitely many improvements. A depth-first traversal of a spanning tree, returning to its starting point, gives a finite cyclic walk through every injection, of some length \(N\le 238\). Consecutive injections, including the last-to-first junction in the periodic word, are adjacent; one may omit the duplicated terminal vertex from the period.
+
+Partition the real horizontal coordinate into half-open slabs \([3j,3(j+1))\). In slab \(j\), color each stock point by applying the \(j\bmod N\) injection to its residue. Points in the same slab obey properness from the residue property. In nonconsecutive slabs they cannot be at unit distance since the slabs have width \(3>1\). Two adjacent injections share a name only when they give it to the same residue. Thus a unit pair across a slab boundary cannot have equal output either, including on the half-open seams. This proves ordinary properness on the whole stock.
+
+For definiteness take \(R_0=3N+3\). Within any such disk one can find a complete horizontal run of \(N\) consecutive slabs, with their central horizontal band (distance \(>1\) from their vertical sides) meeting the horizontal diameter well inside the disk. For example, begin at the first slab boundary at or to the right of the disk center, at distance less than \(3\) along the diameter. The midpoint of even the last of the \(N\) slabs is then less than \(3N+1.5\) from the center, so it retains more than a unit of room inside the disk. Each slab in that period contains an open subdisk with enough room to place a basepoint whose full unit shell stays both in the slab and in the large disk: choose horizontal middle of the slab and vertical coordinate of the disk center; every such point can be chosen more than one unit from all relevant boundaries.
+
+For each requested triangle palette, select a slab whose injection image is that set. Choose an anchor from \(a+m\Lambda\) in its inner open basepoint region, using density of the coset. Choose any stipulated unit direction in \(vU\) and either prescribed sign. The two nonbase vertices are unit distance from the anchor, hence in this same slab and the disk. All three vertices belong to the stock and have distinct stock residues, so their palette is exactly its injection image. The same reasoning works independently for every template and every palette in that disk.
+
+For point labels, fix \(x_*\in a+m\Lambda\) and let \(b=\operatorname{red}(x_*)\). The smaller set \(x_*+3m\Lambda\) is already dense, stays inside the requested point class, and has constant residue \(b\). Select a plateau injection assigning the desired color to \(b\), and take a point of this dense subset in its inner region. This realizes the requested color for each point class. No assertion that all residues are present in every mod-\(m\) class was used. ∎
+
+This rules out trying to contradict the new arithmetic palette conclusions *just from their internal single-stock consistency*: even their saturated versions (all names, all palettes, all congruences) are locally and uniformly feasible there. A graph from ambient compactness may contain vertices outside any one congruent stock. Its additional edges, not the arithmetic marks alone, are essential.
+
+## Exact restriction on parallel off-field coupling
+
+Put \(F=\mathbb Q(\sqrt{-3})\). Two distinct parallel affine \(F\)-cosets \(a+F,b+F\) have at most **two possible directed displacements** for their unit edges (from the first coset to the second). Indeed such displacements lie in \(b-a+F\) on the unit circle, so their \(F\)-parts lie on the unit circle centered at \(a-b\). If three such \(F\)-points exist then they are noncollinear. The equations for their circumcenter are a nonsingular two-by-two linear system obtained by subtracting squared-distance equations. In coordinates \(x+i\sqrt3\,y\) its coefficients and constants are rational because the three given points have rational coordinates in that basis. Its solution \(a-b\) would be in \(F\), contradicting distinctness of the cosets.
+
+This applies after one shared rotation by dividing by that rotation, and also bounds contacts between subsets of distinct parallel \(F\)-cosets, such as their \(\Lambda\)-stocks. It does **not** claim the same bound for distinct mod-\(\Lambda\) or mod-\(m\Lambda\) cosets in one \(F\)-coset. Infinitely many cross edges along one allowed displacement are possible. The conclusion is only that one pair of genuine off-field parallel copies cannot provide a dense set of cross directions; rotated or more complicated couplings are a separate problem.
+
+
+## Two parallel off-field stocks also saturate all these requirements
+
+The limitation survives the genuine graph on **two** translated copies \(a+\Lambda\) and \(b+\Lambda\) with \(a-b\notin F\), including every actual cross edge. Let the possible directed cross displacements from the first to the second be \(u_1,u_2\) as above (the list might have one or zero members). Choose a unit normal \(n\) perpendicular to \(u_1-u_2\) when there are two; with one choose any \(n\). Assign the slab coordinates
+\[
+              s_0(x)=n\cdot x,\qquad s_1(y)=n\cdot y-n\cdot u_1.
+\]
+When there is no cross displacement omit the offset. Every actual cross unit edge then has exactly equal slab coordinate at both ends because \(n\cdot u_1=n\cdot u_2\). Thus its two ends always occupy the same slab, even on a half-open boundary.
+
+A state is now a bijection of the six slots (three residues in each of the two stocks) to the six color names. It supplies disjoint three-name palettes to the two stocks. A permitted change swaps the names of exactly one slot of the first stock and one of the second. These swaps generate all permutations of the six slots: any within-stock transposition is the product of three cross transpositions using a common opposite slot. Hence the finite graph of states is connected and admits a cyclic walk through all \(6!\) states, with each successive state related by such a swap. Put this walk on slab intervals \([3j,3(j+1))\) in each stock's own slab coordinate. Unit pairs within a stock are proper by the previous argument: adjacent maps share two names at unchanged residues and nonadjacent slab coordinates differ by more than one. Every cross unit pair is in the same state and its endpoints use disjoint palettes. Consequently the entire two-stock graph is properly six-colored.
+
+Because every injection for either individual stock occurs in a state, the previous saturation proof works independently on each stock inside the *same* disk of sufficiently large universal \(R_0\). The bound \(3N+3\) with this longer walk is independent of the offset in either slab grid, and every disk contains the required complete plateau run for both grids. Thus all twenty palettes in every admissible template of each of the two stocks, and all six names in each of its designated point residue classes, are simultaneously attainable uniformly. This does not handle rotated stocks not sharing \(F\)-direction, or arbitrary assemblies of three or more off-field parallel stocks.
+
