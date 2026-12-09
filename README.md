@@ -12,6 +12,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 4. [Five complementary triangle-palette pairs are necessary](five-complementary-palette-pairs.md). Every hypothetical proper six-coloring, without any regularity assumption, realizes both palettes in at least five complementary pairs. The open-guard criterion also excludes two five-pair orbits and one six-pair orbit. [Exact certificate replay](verify_open_guard_profiles.py) · [Separate P6 proof](p6-open-guard-exclusion.md).
 
+5. [A third five-pair profile is impossible](five-pair-variable-bit-exclusion.md). Only one guard needs a persistent open core; a spatial parity bit handles the unopen part of the second guard. [Exact profile-data verifier](verify_five_pair_variable_bit.py).
+
+6. [One open guard forces an opposite-bit roof hinge](active-fiber-rigidity-one-open-guard.md). Full-rank fixed-slot rotations make each measurable pose state constant under the all-equal alternative, without regularity of a second guard.
+
 ## Results · 9 December 2026
 
 1. [A six-color obstruction for noncongruent tiles with a common symmetric hull](common-hull-higher-valence-no-six.md). Without any lattice or common tile shape, junctions of degree at least four rule out six colors when all anchored tiles share a centrally symmetric convex hull.
