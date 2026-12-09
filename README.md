@@ -20,6 +20,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 8. [All phases of an exact sparse two-layer stock are impossible under identical hue matching](sparse-identity-complete.md). No translation permits arbitrary pointwise or weak measurable layer choice to fill this stock’s holes with six colours. [Complete atlas and exact replay](sparse-identity-exact-replay.zip).
 
+9. [Opposite roof bits are unavoidable at measurable density roots](density-guard-opposite-roofs.md). For every sufficiently small ball occupied almost entirely by eligible marked roots, opposite-bit equilateral hinges have pose mass bounded below by a positive multiple of the cube of the radius; no pure open ball is required.
+
+10. [Nonantipodal chord links at density roots](density-root-chord-links.md). At any fixed chord angle between 0 and 180 degrees, weak six-colour samples have a connected, nonbipartite chord link at each colour. At density roots a single component dominates the entire unit shell.
+
 ## Results · 9 December 2026
 
 1. [A six-color obstruction for noncongruent tiles with a common symmetric hull](common-hull-higher-valence-no-six.md). Without any lattice or common tile shape, junctions of degree at least four rule out six colors when all anchored tiles share a centrally symmetric convex hull.
