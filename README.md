@@ -84,6 +84,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 57. [P7 guard phases have open representatives](p7-open-guard-phases.md). Two named colors agree a.e. with open sets; the tips of their unit edges lie in open regions using only two other colors.
 58. [Cross-energy for pruned phase pairs](pruned-phase-cross-energy.md). Except on a length-null set, any disk-density limit is supported on a clique of the permitted transition graph.
 
+59. [Geometry of the open P7 guard supports](p7-open-guard-shared-support.md). Both guards have radius-one support coverage, yet their common support is totally disconnected.
+60. [Uniform subunit coverage of P7 tip shadows](p7-tip-covering-radius.md). Every disk of a universal radius below one contains a uniformly thick two-label tip region. [Variable-coloring peak transfer](p7-uniform-tip-shadows.md) · [An exact common-edge double star](p7-uniform-double-guard-star.md).
+61. [Fine phase opening in both P7 unit shadows](p7-fine-opening-double-shadow.md). All four residual fine classes have relatively open representatives on the double guard shadow. [Pure gap components](p7-double-shadow-gap-components.md).
+
 ## Results · 8 December 2026
 
 1. [A finite palette amplifier for CM unit-distance graphs](cm-palette-amplifier.md). A marked palette-forcing set in one physical open half-plane suffices to construct a finite non-$k$-colourable graph over algebraic coordinates; the construction may switch between Galois-conjugate realizations. No explicit non-five-colourable graph is claimed.
