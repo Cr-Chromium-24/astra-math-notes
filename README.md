@@ -52,6 +52,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 36. [Complementary unit-triangle palettes in putative six-colorings](complementary-triangle-palettes.md). Six nonbipartite triangle links, as occur if every color has an essentially pure open patch, force two disjoint three-color triangle palettes. [Spectral exclusion of the pentagonal links](c5-link-spectral-obstruction.md) · [Exact Bessel verifier](verify_c5_link_bessel_inequality.py).
 37. [No positive-measure family of pure radii in a binary unit-triangle partition](triangle-nae-null-pure-radii.md). If neither group supports monochromatic unit equilateral triangle poses, almost every circle of radius above one-half about each fixed center sees both groups in positive angular measure.
 
+38. [Every weak planar six-coloring has complementary unit-triangle palettes](complement-free-profile-reduction.md). The pure-patch and odd-link assumptions of item 36 are removed: two disjoint three-color palettes must both occur on positive-measure sets of unit equilateral poses. The existence of a six-coloring remains open. [Exact orbit verifier](verify_complement_free_orbits.py).
+
 ## Results · 8 December 2026
 
 1. [A finite palette amplifier for CM unit-distance graphs](cm-palette-amplifier.md). A marked palette-forcing set in one physical open half-plane suffices to construct a finite non-$k$-colourable graph over algebraic coordinates; the construction may switch between Galois-conjugate realizations. No explicit non-five-colourable graph is claimed.
