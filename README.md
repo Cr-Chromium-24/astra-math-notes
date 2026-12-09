@@ -78,6 +78,9 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 53. [Nonsigma-finite transition length in two four-pair profiles](critical-locus-nonsigmafinite-length.md). The critical direct transition cannot be covered by countably many finite-length sets without violating weak unit-distance propriety. [Mixed-chord tangent veto](mixed-chord-relative-normal-veto.md).
 54. [Common-link constraints on fractional label limits](fractional-common-links.md). A support overlap forces a common triangle, giving compact color groups and exact support rounding for the seven four-pair profiles. [Exact catalog replay](verify_fractional_common_links.py).
 
+55. [A density penalty in the P7 diamond](p7-diamond-deficit.md). Under P7, rainbow unit triangles have asymptotic frequency at most 0.69904 minus 0.3 times the 34 edge frequency. [Exact replay](verify_p7_diamond_deficit.py).
+56. [The locally nonsigma-finite core of the critical transition](critical-transition-local-core.md). In P1/P2 essentially changing guard shells see the locally non-sigma-finite core, whose unit-circle shadow has positive area.
+
 ## Results · 8 December 2026
 
 1. [A finite palette amplifier for CM unit-distance graphs](cm-palette-amplifier.md). A marked palette-forcing set in one physical open half-plane suffices to construct a finite non-$k$-colourable graph over algebraic coordinates; the construction may switch between Galois-conjugate realizations. No explicit non-five-colourable graph is claimed.
