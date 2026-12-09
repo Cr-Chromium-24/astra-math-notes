@@ -30,6 +30,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 21. [Two eleven-tile constraints and full stripe exclusion on the rational double cover](parts-mixed-cluster-chains-note.md). Rules out all nine ordered basic stripe-direction pairs and gives a uniform bond-change lower bound for arbitrary legal labels. [Exact verifier](verify_parts_mixed_cluster_chains.py).
 22. [Shared-extension contact saturation and alternating rails](shared-extension-saturation-and-rails.md). Three five-colorable layers can sustain arbitrarily deep double contacts; a separate four-layer exact induced eight-cycle joins distinct meetings. [Exact rail verifier](verify_shared_extension_rails.py) · [Finite field palette verifier](verify_q11_port_palette.py).
 
+23. [Arbitrary common hulls and arbitrary valences in Jordan lattice tilings](arbitrary-common-hull-lattice-no-six.md). Rules out six labels with no common-hull symmetry, seam smoothness, or valence bound. [Arbitrary-anchor exposed triple density and triangular hull obstruction](arbitrary-anchors-exposed-triple-density.md).
+24. [The BV interior-unit graph stays connected after deleting two labels](bv-two-deletion-connectivity.md). A moving unit-triangle argument proves connectivity without perimeter minimization. [Ten-color sharpness example for deleting three](bv-three-deletion-sharpness.md).
+25. [A six-label barrier to activated-port reductions](parts-six-active-barrier-note.md). On the rational Parts cover, all activated-port tests can pass even though eleven exact points refute the proposed selector. [Exact verifier](verify_parts_six_active_barrier.py) · [Companion wheel](parts-mixed-wheel-note.md).
+
 ## Results · 8 December 2026
 
 1. [A finite palette amplifier for CM unit-distance graphs](cm-palette-amplifier.md). A marked palette-forcing set in one physical open half-plane suffices to construct a finite non-$k$-colourable graph over algebraic coordinates; the construction may switch between Galois-conjugate realizations. No explicit non-five-colourable graph is claimed.
