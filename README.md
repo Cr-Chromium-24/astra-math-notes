@@ -81,6 +81,9 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 55. [A density penalty in the P7 diamond](p7-diamond-deficit.md). Under P7, rainbow unit triangles have asymptotic frequency at most 0.69904 minus 0.3 times the 34 edge frequency. [Exact replay](verify_p7_diamond_deficit.py).
 56. [The locally nonsigma-finite core of the critical transition](critical-transition-local-core.md). In P1/P2 essentially changing guard shells see the locally non-sigma-finite core, whose unit-circle shadow has positive area.
 
+57. [P7 guard phases have open representatives](p7-open-guard-phases.md). Two named colors agree a.e. with open sets; the tips of their unit edges lie in open regions using only two other colors.
+58. [Cross-energy for pruned phase pairs](pruned-phase-cross-energy.md). Except on a length-null set, any disk-density limit is supported on a clique of the permitted transition graph.
+
 ## Results · 8 December 2026
 
 1. [A finite palette amplifier for CM unit-distance graphs](cm-palette-amplifier.md). A marked palette-forcing set in one physical open half-plane suffices to construct a finite non-$k$-colourable graph over algebraic coordinates; the construction may switch between Galois-conjugate realizations. No explicit non-five-colourable graph is claimed.
