@@ -8,6 +8,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 2. [An antipodal guard wheel is forced in P7](p7-tip-shadow-must-have-unit-pair.md). Wheel centers are open and dense in both open guard phases of a hypothetical weak P7 coloring, forcing two actual unit edges among the fine tip sites. [Purity of tip components](p7-tip-components-pure.md) · [Convex guard envelopes](p7-guard-convex-envelopes.md).
 
+3. [The P7 triangle profile is impossible](p7-mixed-roof-mode-rigidity.md). The three possible continuations of a different-roof hinge cannot mix; rigid rotation and a ghost-hexagon separator exclude P7 even for arbitrary proper colorings whose allowed palettes lie in that list. The unrestricted six-coloring problem remains open.
+
 ## Results · 9 December 2026
 
 1. [A six-color obstruction for noncongruent tiles with a common symmetric hull](common-hull-higher-valence-no-six.md). Without any lattice or common tile shape, junctions of degree at least four rule out six colors when all anchored tiles share a centrally symmetric convex hull.
