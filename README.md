@@ -6,6 +6,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 1. [Exact barriers for two translated copies of a sparse partial six-coloring](sparse-two-layer-atlas.md). With identical hue matching, arbitrary pointwise layer choices fail at every horizontal offset in the low-phase band and on at least 73.873% of the complete phase torus for this exact stock. [Stock certificate](verify_sparse_rectilinear_port.py) · [Low-band checks](verify_sparse_low_phase_all_offsets.py) · [Vertical checks](verify_sparse_vertical_full.py).
 
+2. [An antipodal guard wheel is forced in P7](p7-tip-shadow-must-have-unit-pair.md). Wheel centers are open and dense in both open guard phases of a hypothetical weak P7 coloring, forcing two actual unit edges among the fine tip sites. [Purity of tip components](p7-tip-components-pure.md) · [Convex guard envelopes](p7-guard-convex-envelopes.md).
+
 ## Results · 9 December 2026
 
 1. [A six-color obstruction for noncongruent tiles with a common symmetric hull](common-hull-higher-valence-no-six.md). Without any lattice or common tile shape, junctions of degree at least four rule out six colors when all anchored tiles share a centrally symmetric convex hull.
