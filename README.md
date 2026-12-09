@@ -71,6 +71,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 50. [Both chiralities fail for near-maximal two-layer hex selectors](two-hex-overlay-both-chiralities.md). A closed-cell exact certificate covers every alignment and palette matching for circumradii between 0.4925 and 0.5, with small-deformation robustness for the aligned family. [Exact C++ replay](verify_two_hex_opposite.cpp).
 
+51. [Obstructions to dense rectangular six-color selectors](rectangular-stock-hole-blockers.md). Every saturated hole already sees all six hues, and an exact closed-cell replay excludes all phases and hue matchings for two layers of independently varying heights. [Exact C++ replay](verify_rectangular_partial_double.cpp).
+52. [No straight 2/4 transition segments in two four-pair profiles](straight-transition-shadow-veto.md). Freezing the local source preserves the original transition set while changing the unit shell. No finite-perimeter or tangent assumption is needed. [Exact-shell bridge](profile-priority-exact-shell-bridge.md) · [Palette-preserving priority](profile-preserving-monotone-priority.md) · [Wide guard shadow](wide-guard-shadow-veto.md).
+
+
 ## Results · 8 December 2026
 
 1. [A finite palette amplifier for CM unit-distance graphs](cm-palette-amplifier.md). A marked palette-forcing set in one physical open half-plane suffices to construct a finite non-$k$-colourable graph over algebraic coordinates; the construction may switch between Galois-conjugate realizations. No explicit non-five-colourable graph is claimed.
