@@ -24,6 +24,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 10. [Nonantipodal chord links at density roots](density-root-chord-links.md). At any fixed chord angle between 0 and 180 degrees, weak six-colour samples have a connected, nonbipartite chord link at each colour. At density roots a single component dominates the entire unit shell.
 
+11. [Marked joint links need no open guard regions](density-joint-link-marked-hosts.md). Any finite host word occurring on a positive-area set forces each fixed finite collection of its actual unit translates into a common nonbipartite joint-link component almost everywhere.
+
+12. [Equal roof bits under fractional regularity of the mate](equal-roofs-fractional-mate.md). The equal-bit type is forced at almost every eligible marked root if the omitted colour satisfies a small local translation modulus; local \(H^{3/8}\) regularity or finite perimeter suffices.
+
 ## Results · 9 December 2026
 
 1. [A six-color obstruction for noncongruent tiles with a common symmetric hull](common-hull-higher-valence-no-six.md). Without any lattice or common tile shape, junctions of degree at least four rule out six colors when all anchored tiles share a centrally symmetric convex hull.
