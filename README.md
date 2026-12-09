@@ -33,6 +33,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 23. [Arbitrary common hulls and arbitrary valences in Jordan lattice tilings](arbitrary-common-hull-lattice-no-six.md). Rules out six labels with no common-hull symmetry, seam smoothness, or valence bound. [Arbitrary-anchor exposed triple density and triangular hull obstruction](arbitrary-anchors-exposed-triple-density.md).
 24. [The BV interior-unit graph stays connected after deleting two labels](bv-two-deletion-connectivity.md). A moving unit-triangle argument proves connectivity without perimeter minimization. [Ten-color sharpness example for deleting three](bv-three-deletion-sharpness.md).
 25. [A six-label barrier to activated-port reductions](parts-six-active-barrier-note.md). On the rational Parts cover, all activated-port tests can pass even though eleven exact points refute the proposed selector. [Exact verifier](verify_parts_six_active_barrier.py) · [Companion wheel](parts-mixed-wheel-note.md).
+26. [Two-label deletion under fractional regularity of the retained union](fractional-delete-two-irreducibility.md). A measurable unit-adjacency cut is impossible if just the retained union has local $H^{1/4}$ regularity; no BV, perimeter minimization, or regularity of the deleted colors is needed.
+27. [Arbitrary-anchor Jordan tilings with a common parallelogram hull](arbitrary-anchors-common-parallelogram.md). Six tile labels are impossible even off lattice, without a bound on vertex valence or seam regularity.
+
+28. [No strict six-label selector for any Parts period lattice of index at most four](parts-index-four-periods.md). An exact certificate covers all seven index-four sublattices and 201 normalized label patterns, including arbitrary labels with periods $2A,2B$. [Witnesses](parts-index-four-periods.cert.json) · [Standalone replay](verify_parts_index_four_periods.py).
 
 ## Results · 8 December 2026
 
