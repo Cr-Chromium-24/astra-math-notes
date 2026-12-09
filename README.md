@@ -67,6 +67,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 47. [No two-layer hexagonal selector with any hue matching](two-hex-all-hue-matchings.md). All 720 hue bijections and all slides of the same-chirality maximal-scale family fail, even under sufficiently small aperiodic deformations. [Geometric proof and margins](two-hex-partial-layer-selector.md) · [Exact C++ replay](verify_two_hex_all_hues.cpp).
 48. [True mixed odd circuits on rotated arithmetic stocks](coincident-rotated-stock-odd-circuits.md) and [a stable-place residue obstruction](mixed-cycle-field-local-residue-veto.md). An exact induced 41-cycle couples distinct stocks; the ambient field admits no six-coloring that factors through any finite joint choice of stable local residue rings. [Exact cycle replay](verify_coincident_rotated_stock_circuits.py) · [Prime replay](verify_mixed_cycle_local_residue_veto.py).
 
+49. [Two four-pair profiles are impossible for locally finite-perimeter phases](bipartite-pruned-link-bv-veto.md). A bipartite pruned triangle link forbids the required interface. [Angular sector proof](bipartite-pruned-link-interface-sectors.md) · [Exact profile catalog and replay](four-pair-profile-catalog.md).
+
+50. [Both chiralities fail for near-maximal two-layer hex selectors](two-hex-overlay-both-chiralities.md). A closed-cell exact certificate covers every alignment and palette matching for circumradii between 0.4925 and 0.5, with small-deformation robustness for the aligned family. [Exact C++ replay](verify_two_hex_opposite.cpp).
+
 ## Results · 8 December 2026
 
 1. [A finite palette amplifier for CM unit-distance graphs](cm-palette-amplifier.md). A marked palette-forcing set in one physical open half-plane suffices to construct a finite non-$k$-colourable graph over algebraic coordinates; the construction may switch between Galois-conjugate realizations. No explicit non-five-colourable graph is claimed.
