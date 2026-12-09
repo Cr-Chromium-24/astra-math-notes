@@ -16,6 +16,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 6. [One open guard forces an opposite-bit roof hinge](active-fiber-rigidity-one-open-guard.md). Full-rank fixed-slot rotations make each measurable pose state constant under the all-equal alternative, without regularity of a second guard.
 
+7. [Uniform same-site incidence of both equilateral roof types](hexad-parity-uniform-same-site-roofs.md). Stable hexad parity forces a positive area of common omitted-colour sites seeing both roof-bit types at positive angular rates, uniformly for a fixed pure guard-ball radius; the 6-versus-7 question remains open.
+
 ## Results · 9 December 2026
 
 1. [A six-color obstruction for noncongruent tiles with a common symmetric hull](common-hull-higher-valence-no-six.md). Without any lattice or common tile shape, junctions of degree at least four rule out six colors when all anchored tiles share a centrally symmetric convex hull.
