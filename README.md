@@ -38,6 +38,11 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 28. [No strict six-label selector for any Parts period lattice of index at most four](parts-index-four-periods.md). An exact certificate covers all seven index-four sublattices and 201 normalized label patterns, including arbitrary labels with periods $2A,2B$. [Witnesses](parts-index-four-periods.cert.json) · [Standalone replay](verify_parts_index_four_periods.py).
 
+29. [Arithmetic restrictions on nonlattice common-hull Jordan tilings](noncentral-eligible-exposed-slots.md). An exact exposed-slot criterion excludes six labels for a noncentral, genuinely nonlattice family even with unit-circle seams. [Local radius-three witness](local-arithmetic-eligible-triple.md).
+
+30. [Quadratic metric discreteness for fixed anchors](arbitrary-anchors-quadratic-metric-resonance.md). For centrally symmetric common hulls, including hulls varying with the metric, only finitely many candidate positive-definite metrics occur in a compact metric range. [Three exact matching directions and the fixed noncentral polygon case](finite-window-exact-matching-lines.md).
+31. [A curved nonlattice counterfixture to the uncolored stress test](curved-row-cube-stress-counterfixture.md). Every disk of radius $5/2$ contains an exact balanced geometric stress, yet that stress forces a seven-class incompatibility clique. [Standalone verifier](verify_curved_row_cube.py).
+
 ## Results · 8 December 2026
 
 1. [A finite palette amplifier for CM unit-distance graphs](cm-palette-amplifier.md). A marked palette-forcing set in one physical open half-plane suffices to construct a finite non-$k$-colourable graph over algebraic coordinates; the construction may switch between Galois-conjugate realizations. No explicit non-five-colourable graph is claimed.
