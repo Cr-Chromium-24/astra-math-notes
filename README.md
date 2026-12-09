@@ -54,6 +54,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 38. [Every weak planar six-coloring has complementary unit-triangle palettes](complement-free-profile-reduction.md). The pure-patch and odd-link assumptions of item 36 are removed: two disjoint three-color palettes must both occur on positive-measure sets of unit equilateral poses. The existence of a six-coloring remains open. [Exact orbit verifier](verify_complement_free_orbits.py).
 
+39. [Complementary triangles in arbitrary proper planar six-colorings](proper-complementary-triangle-transfer.md). A pattern-preserving transfer drops measurability altogether and gives a finite algebraic unit-distance witness by compactness (no explicit graph). [Independent compactness proof of uniform windows and small-defect robustness](uniform-complementary-triangle-windows.md).
+
 ## Results · 8 December 2026
 
 1. [A finite palette amplifier for CM unit-distance graphs](cm-palette-amplifier.md). A marked palette-forcing set in one physical open half-plane suffices to construct a finite non-$k$-colourable graph over algebraic coordinates; the construction may switch between Galois-conjugate realizations. No explicit non-five-colourable graph is claimed.
