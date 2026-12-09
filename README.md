@@ -49,6 +49,9 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 34. [Every pair of published wave regions needs three colors](wave-phase-odd-walk.md). Exact odd unit cycles rule out all 15 pairings of the six original regions, even if every old core may be recolored. [Exact verifier](verify_wave_phase_odd_walk.py).
 35. [Twenty-five actual Parts overlap charts must split](parts-twenty-five-actual-charts-must-split.md). Every four-column, six-row block forces internal variation in some overlap chart, with no tile or output periodicity assumed. [Exact verifier](verify_parts_period_three_chart_lift.py) · [Certificate](parts-period-three-mixed-chart-lift.cert.json).
 
+36. [Complementary unit-triangle palettes in putative six-colorings](complementary-triangle-palettes.md). Six nonbipartite triangle links, as occur if every color has an essentially pure open patch, force two disjoint three-color triangle palettes. [Spectral exclusion of the pentagonal links](c5-link-spectral-obstruction.md) · [Exact Bessel verifier](verify_c5_link_bessel_inequality.py).
+37. [No positive-measure family of pure radii in a binary unit-triangle partition](triangle-nae-null-pure-radii.md). If neither group supports monochromatic unit equilateral triangle poses, almost every circle of radius above one-half about each fixed center sees both groups in positive angular measure.
+
 ## Results · 8 December 2026
 
 1. [A finite palette amplifier for CM unit-distance graphs](cm-palette-amplifier.md). A marked palette-forcing set in one physical open half-plane suffices to construct a finite non-$k$-colourable graph over algebraic coordinates; the construction may switch between Galois-conjugate realizations. No explicit non-five-colourable graph is claimed.
