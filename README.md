@@ -2,6 +2,10 @@
 
 Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra. These are working manuscripts, not peer-reviewed publications. The results, proofs, and computational checks are available for independent review.
 
+## Results · 10 December 2026
+
+1. [Exact barriers for two translated copies of a sparse partial six-coloring](sparse-two-layer-atlas.md). With identical hue matching, arbitrary pointwise layer choices fail at every horizontal offset in the low-phase band and on at least 73.873% of the complete phase torus for this exact stock. [Stock certificate](verify_sparse_rectilinear_port.py) · [Low-band checks](verify_sparse_low_phase_all_offsets.py) · [Vertical checks](verify_sparse_vertical_full.py).
+
 ## Results · 9 December 2026
 
 1. [A six-color obstruction for noncongruent tiles with a common symmetric hull](common-hull-higher-valence-no-six.md). Without any lattice or common tile shape, junctions of degree at least four rule out six colors when all anchored tiles share a centrally symmetric convex hull.
