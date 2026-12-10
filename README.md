@@ -20,6 +20,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 8. [A nonhorizontal three-layer trihexagonal open cover also fails](three-nonhorizontal-kagome-selectors.md). Exact propagation and unit-neighbor witnesses exclude all palette identifications, without requiring a periodic selector. [Exact Python replay](verify_three_nonhorizontal_kagome.py).
 
+9. [The intact fifteen-triangle profile 245691 is impossible](five-pair-245691-full-exclusion.md). A protected one-site edit cannot cross certain bipartite link deletions, and a wheel invariant then forbids every proper six-coloring whose unit-triangle palettes lie in this list, without any regularity restriction. [Exact replay](verify_245691_wheel_reconfiguration.py). This resolves the profile previously left open in the frontier results below.
+
+10. [The intact fifteen-triangle profile 243583 is also impossible](five-pair-243583-full-exclusion.md). The same wheel invariant, with one different support incompatibility, excludes a second profile, again for arbitrary proper six-colorings. [Exact replay](verify_243583_wheel_reconfiguration.py).
+
 ## Results · 10 December 2026
 
 1. [Exact barriers for two translated copies of a sparse partial six-coloring](sparse-two-layer-atlas.md). With identical hue matching, arbitrary pointwise layer choices fail at every horizontal offset in the low-phase band and on at least 73.873% of the complete phase torus for this exact stock. [Stock certificate](verify_sparse_rectilinear_port.py) · [Low-band checks](verify_sparse_low_phase_all_offsets.py) · [Vertical checks](verify_sparse_vertical_full.py).
