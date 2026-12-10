@@ -12,6 +12,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 4. [Two disjoint triples cannot color a triangular disk array and its exterior](triangular-disk-exterior-disjoint-triples.md). All positive spacings and radii are excluded even with arbitrary pointwise choices on both regions; rotating local triangles force monochromatic collars where needed.
 
+5. [Ordinary-to-weak transfer preserves absolute spatial anchors](local-ordinary-weak-anchored-transfer.md). A locally finite Haar-base construction preserves open pose restrictions when the marked laws admit conditional pair-product selection. In two triangle profiles a genuinely colored exclusive wheel occurs in every pure guard ball. [Measurable-marker extension for full real-plane input](local-ordinary-weak-measurable-markers.md).
+
+6. [Dense-open normalization for triangle profile 243583](five-pair-243583-dense-open-genuine-exclusive-witness.md). The whole palette list and earlier pure open patches survive normalization, yielding genuinely colored marked wheels in bounded windows throughout the plane.
+
 ## Results · 10 December 2026
 
 1. [Exact barriers for two translated copies of a sparse partial six-coloring](sparse-two-layer-atlas.md). With identical hue matching, arbitrary pointwise layer choices fail at every horizontal offset in the low-phase band and on at least 73.873% of the complete phase torus for this exact stock. [Stock certificate](verify_sparse_rectilinear_port.py) · [Low-band checks](verify_sparse_low_phase_all_offsets.py) · [Vertical checks](verify_sparse_vertical_full.py).
