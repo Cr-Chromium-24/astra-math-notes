@@ -34,6 +34,7 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 15. [A fourth five-pair profile is impossible: two supporting unit disks](five-pair-245739-supporting-disks.md). An admissible simultaneous switch forces a connected transition crossing; opposite hinges supply two nonparallel supporting circles at each point, which that continuum cannot have. Excludes 360 relabelled palette lists, not unrestricted six-colourings. [Exact finite replay](verify_five_pair_245739.py).
 16. [A three-layer sparse six-color cover whose selectors cannot be periodic](balanced-three-layer-aperiodic-selectors.md). The matching-phase cover with three distinct scales forbids even one nonzero period, before imposing unit-distance propriety. [Exact arithmetic checker](verify_balanced_three_layer.py). [Erratum and exact triangle check](balanced-three-layer-erratum.md).
+17. [Excluding the five-pair orbit 243695 by local opening](five-pair-243695-local-opening.md). Two palette-preserving switches make phase 3 open along a fixed transition region; two signed supporting disks then rule out that transition. [Mixed roof host](five-pair-243695-mixed-roof-host.md) · [exact replay](verify_five_pair_243695.py).
 
 ## Results · 9 December 2026
 
