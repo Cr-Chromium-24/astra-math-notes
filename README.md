@@ -38,6 +38,7 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 18. [At most three essential color supports almost everywhere](three-essential-supports.md). In any measurable weak six-coloring, simultaneous marked recoloring removes all competing support labels from the rooted triangle link while retaining an odd cycle; this gives a global overlap bound.
 
 19. [Four colors for equal-radius Eisenstein stock assemblies](equal-radius-multistock-four.md). An explicit formula colors every actual unit edge for any two equal-radius stocks, or any aligned family with independent radical classes. The previously unclassified mixed Moser/de Grey rotation group has chromatic number exactly four. [Exact replay](verify_equal_radius_multistock.py).
+20. [Every rooted triangle-palette link must contain a triangle](five-pair-245687-support-disks.md). A dense-open weak-coloring normal form and supporting disks exclude the five-cycle rooted link, including all 72 relabelings of profile 245687. The conclusion applies to arbitrary proper six-colorings. [Purification proof](five-pair-245687-purification.md) · [exact replay](verify_five_pair_245687.py).
 
 ## Results · 9 December 2026
 
