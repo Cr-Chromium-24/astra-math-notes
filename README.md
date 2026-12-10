@@ -54,6 +54,7 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 32. [Sharp separation of overlapping palettes next to a maximal strip](sharp-critical-strip-mixed-gap.md). If two three-label palettes share even one hue and one strip has width $\sqrt3/2$, their gap must be at least $\sqrt{15}/4$, sharply. This excludes a maximal strip even with arbitrary measurable triple assignments on exterior rows. [Quantitative mean shadow](mixed-palettes-critical-strip-shadow.md).
 33. [A countable four-hue contact is forced in profile 90111](five-pair-90111-countable-four-hue-contact.md). Same-profile purification and a filled-frontier argument force a nonempty compact countable contact set; the guard secants at an outsider contact fit in a closed 120° sector. The profile remains open.
 34. [No narrow-gap repair for stacked copies of the curved six-color strip](repeated-curved-strip-no-gap-repair.md). Any horizontal shift and any relabeling leave a conflict or a six-hue-blocked hole for gaps below $\sqrt{15}/4$, keeping the [known strip interiors](four-band-curved-local-six-fixture.md) fixed.
+35. [At most four successive maximal three-palette bands with short gaps](four-maximal-short-gap-bands.md). Even fully mixed seams cannot join five such bands; four force the exact gap pattern of the known curved strip. The key obstruction rules out [three bands with both gaps positive](three-maximal-bands-mixed-seams.md).
 
 ## Results · 9 December 2026
 

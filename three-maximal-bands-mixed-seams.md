@@ -1,0 +1,50 @@
+# Three maximal three-palette bands cannot be joined through two positive short gaps
+
+Let \(s=\sqrt3/2\), \(d_*=\sqrt{15}/4\), \(e_0=d_*-s\), and \(R(t)=\sqrt{1-t^2}\) for \(0\le t\le1\).
+
+**Theorem.** In an ordinary proper six-coloring, suppose three consecutive full open horizontal bands each have width \(s\) and each is confined to some prescribed three labels (palettes need not be distinct). Suppose the two vertical gaps between these bands have widths \(0<g_1,g_2<d_*\). Then there is no such coloring, even with completely unrestricted palette use and arbitrary ordinary hue selectors in the two intervening gaps. It suffices to require a coloring on the strip segment from the bottom of the first band to the top of the last. No measurability or continuity, nor any common horizontal period of the proposed coloring, is assumed.
+
+The assumption that both gaps are positive matters. For example the [known curved-strip construction](four-band-curved-local-six-fixture.md) contains three critical bands whose intervening gaps are \(0\) and \(e_0\).
+
+## 1. Simultaneous finite-phase straightening
+
+Assume an ordinary proper coloring exists on this strip segment. In each maximal band, the [mean profile lemma for a width-\(s\) band](sharp-critical-strip-mixed-gap.md#1-what-the-maximal-band-forces-in-a-horizontal-mean) applies with the **same** horizontal translation-invariant mean \(M\). Number that band's three labels in the cyclic orientation given by the lemma (reverse that numbering if its initial scalar frequency is negative). For a representative horizontal profile \(C_j\) in band \(j\), the following are mean-almost-sure statements with translating variable \(x\): each fixed same-column site at another height agrees with this profile; \(C_j(x+1/2)=C_j(x)+1\pmod3\); and for each fixed \(0<h<1/2\), \(C_j(x+h)-C_j(x)\in\{0,1\}\pmod3\). No conull set common to infinitely many offsets is asserted.
+
+For any finite list of sites in the three bands, reduce their horizontal offsets modulo \(1/2\), including also 0 and \(1/2\). Use the preceding laws for those finitely many pairs and for the finitely many half-shifts needed to return from residues to the actual positions. One horizontal translate of the entire original coloring realizes all these laws simultaneously (only a finite union of mean-zero exception sets is removed). In each band, look at the ordered residues between 0 and \(1/2\): successive profile increments are 0 or 1, and the endpoint increment is 1. There can be at most one increment of 1, since the interval from just before the first to just after the second would then have increment 2, forbidden by the same pair law. Thus exactly one increment is 1. Place a column cut between the two sampled residues where the change occurs, choosing its label phase modulo \(3/2\) so the resulting half-width columns reproduce the finite list. The chosen cyclic orientation in each band is fixed throughout this argument.
+
+We require this straightening on all core sites at once, but not at prescribed column boundaries. Take the compact product of three phase circles of circumference \(3/2\) and the space of all six-label assignments on the strip segment. For each core site impose that its label be one of the labels of the **closed** phase intervals of width \(1/2\) that contain its horizontal coordinate (two labels can be offered at a column cut). This is a closed constraint in that phase and the site label. Impose as well every unit inequality as a closed coordinate constraint. A finite collection of constraints is satisfied by translating the original coloring by the number just constructed, with the corresponding finite-list phases. By compactness all constraints are satisfied together. Thus from any initial solution we obtain one with exact half-width columns on the open cells of all three critical bands, and their boundaries may take either adjacent name. We use only strict interior witnesses in these canonical core columns below.
+
+## 2. Gap-seam pinning and the two opposite bounds
+
+Write the three core bands, from bottom to top, as \(A,M,C\), moving the middle band to \(0<y<s\). Because \(g_1,g_2<d_*\), the [sharp mixed-palette gap theorem](sharp-critical-strip-mixed-gap.md) forces the palettes of \(A,M\) and \(M,C\) disjoint. Thus \(A,C\) use the same three-label palette, complementary to that of \(M\). Move a middle-grid seam to \(x=0\).
+
+We use the following strict cap witness fact. At distance \(e\in(0,e_0)\) outside a canonical critical band, the horizontal residues of feasible unit displacements into that band fill the interval \((\alpha,3/2-\alpha)\) modulo \(3/2\), with \(\alpha=\sqrt{1-(s+e)^2}\). This follows by joining the positive and reflected displacement intervals since their horizontal upper endpoint \(\sqrt{1-e^2}\) exceeds \(3/4\). Subtracting this interval from the open width-\(1/2\) hue interval gives that hue's forbidden open residue set. Thus all three hues of a given cap are forbidden at its own grid seams, and otherwise any possible hue from it is the own-column hue; this hue can be available only if \(e\le R(q)-s\) where \(q\) is the larger distance from the horizontal coordinate to the two ends of its column. All excluded residues have exact witnesses strictly inside the corresponding cap and hue column. For \(e_0<e<s\), every cap hue is forbidden at every horizontal location: use the three displacements \(-3/4,-1/4,1/4\) for \(e_0<e<\sqrt7/4\), and \(-1/2,0,1/2\) for \(1-s<e<s\), whose ranges overlap. The three translates cover modulo \(3/2\) except possibly their interval endpoints, which are also covered after a small displacement perturbation within the strict feasible range.
+
+It follows that both gap widths are at most \(e_0\). If \(e_0<g_i\le s\), take a point near one facing cap at its grid boundary, on an exterior height \(e\in(e_0,s)\) from the other cap; all six hue witnesses exist there. If \(s<g_i<d_*\), use the gap midpoint, whose two distances from the caps are strictly in \((e_0,s)\).
+
+Let \(u,v\in[0,1/2)\) be the positions of the \(A\)- and \(C\)-seams within a middle column, respectively. Both are positive: if either grid coincides with the middle grid modulo \(1/2\), the corresponding positive gap at that common seam has all six hues strictly forbidden. Set \(q_u=\max(u,1/2-u)\), \(q_v=\max(v,1/2-v)\). At any middle-grid seam \(x=n/2\), the entire lower gap segment is forced to the own-column hue \(a_n\) of \(A\) and the entire upper gap segment to the own-column hue \(c_n\) of \(C\). Indeed the middle cap blocks all of its three hues and each exterior cap can offer at most its own name. The horizontal positions in the exterior caps have distances \(\{u,1/2-u\}\) and \(\{v,1/2-v\}\) to their column ends. Taking gap heights arbitrarily close to the opposite end gives
+\[
+              g_1\le R(q_u)-s,\qquad g_2\le R(q_v)-s .
+\tag{1}
+\]
+
+Compare now the upper forced segment of hue \(c_n\) at this seam to the lower critical band \(A\). The infimum of vertical separation is \(s+g_1<1\). Its horizontal distance to the nearest \(c_n\)-column of \(A\) must be at least \(R(s+g_1)\): otherwise take a strict same-hue pair close to the infimum at distance below 1 and move the point inside \(A\) downward in its open column, through distance 1. The three horizontal distances to the three different \(A\)-hue supports are \(0,u,1/2-u\). Thus \(R(s+g_1)\le q_u\), giving the reverse inequality in (1). Moreover \(c_n\) must be one of the farthest \(A\) hues at that seam. Likewise \(a_n\) must be one of the farthest \(C\) hues, and the second inequality in (1) is equality. Summarizing,
+\[
+              g_1=R(q_u)-s,\qquad g_2=R(q_v)-s ,
+\tag{2}
+\]
+with bidirectional farthest-hue requirements at every middle-grid seam.
+
+If \(u,v\) were strictly on the same side of \(1/4\), neither farthest-hue requirement would have a tie, and the two farthest directions would be the same (both left or both right in the corresponding exterior grids). In a fixed enumeration \(\mathbb Z/3\mathbb Z\) of the common palette, let \(\varepsilon_A,\varepsilon_C\in\{1,-1\}\) be their horizontal cyclic orientations. The first farthest-hue condition gives \(c_n-a_n=\sigma\varepsilon_A\) for every seam index \(n\), where \(\sigma=\pm1\) is the common direction; since \(a_n,c_n\) advance by \(\varepsilon_A,\varepsilon_C\) at successive seams, their orientations must coincide. The reverse condition gives \(a_n-c_n=\sigma\varepsilon_C\), contradicting equality of orientations in a three-cycle. Thus \(u,v\) are on opposite closed sides of \(1/4\); this description includes either tie without assuming an orientation relation there.
+
+## 3. Exact collision of middle-hue extensions
+
+Look within one fixed open middle column. At its lower neighboring exterior seam coordinate \(u\) the \(A\) cap blocks all of its hues, and the only possible hue from \(M\) is this middle column's hue. The **whole open lower gap segment** at \(u\) is therefore forced to that hue. Likewise at upper exterior seam coordinate \(v\) the **whole open upper gap segment** is forced to the same middle hue. Their horizontal separation is \(b=|u-v|<1/2\), and the possible vertical separations fill the open interval \((s,s+g_1+g_2)\).
+
+If \(0<u\le1/4\le v<1/2\), then \(q_u+q_v=1/2+b\), with each of \(q_u,q_v\) strictly between \(b\) and \(1/2\). The same is true after exchanging \(u,v\) in the other case. Strict concavity therefore gives
+\[
+    s+g_1+g_2=R(q_u)+R(q_v)-s>R(b)>s.
+\]
+Hence one pair on those forced open segments has vertical separation exactly \(R(b)\) and Euclidean distance 1, contradicting their common hue. This remains strict at either tie \(u=1/4\) or \(v=1/4\), since both endpoints \(0,1/2\) were excluded. All uses of seams concerned exact vertical lines in the gaps but all stabilizing cap witnesses were taken in strict open colored columns, so arbitrary ownership of the actual core-column boundaries cannot save the coloring.
+
+*AI-assisted research; not peer-reviewed.*
