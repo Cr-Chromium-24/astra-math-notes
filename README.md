@@ -52,6 +52,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 30. [A finite four-chromatic graph in alternating open strips](finite-alternating-strip-four-chromatic.md). An explicit triangle-free graph on 6,751 algebraic vertices with 17,246 certified unit edges. A finite winding proof and [exact generator](verify_finite_alternating_strip.py) avoid an appeal to compactness.
 31. [Exact three-colorability of unions of horizontal bands](exact-horizontal-three-band-criterion.md). An arithmetic and parity criterion is necessary and sufficient, even for nonmeasurable input colorings; it also gives a sharp two-band gap.
 32. [Sharp separation of overlapping palettes next to a maximal strip](sharp-critical-strip-mixed-gap.md). If two three-label palettes share even one hue and one strip has width $\sqrt3/2$, their gap must be at least $\sqrt{15}/4$, sharply. This excludes a maximal strip even with arbitrary measurable triple assignments on exterior rows. [Quantitative mean shadow](mixed-palettes-critical-strip-shadow.md).
+33. [A countable four-hue contact is forced in profile 90111](five-pair-90111-countable-four-hue-contact.md). Same-profile purification and a filled-frontier argument force a nonempty compact countable contact set; the guard secants at an outsider contact fit in a closed 120° sector. The profile remains open.
+34. [No narrow-gap repair for stacked copies of the curved six-color strip](repeated-curved-strip-no-gap-repair.md). Any horizontal shift and any relabeling leave a conflict or a six-hue-blocked hole for gaps below $\sqrt{15}/4$, keeping the [known strip interiors](four-band-curved-local-six-fixture.md) fixed.
 
 ## Results · 9 December 2026
 
