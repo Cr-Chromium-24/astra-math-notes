@@ -33,6 +33,7 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 14. [Coverage obstructions for rescaled cyclic sparse stocks](cyclic-sparse-coverage-resonance.md). Unequal rational scale ratios up to 61/60 force common open holes at every translation; general similarity data must satisfy a finite resonance screen. [Exact constant check](verify_plane6_curvature_resonance.py).
 
 15. [A fourth five-pair profile is impossible: two supporting unit disks](five-pair-245739-supporting-disks.md). An admissible simultaneous switch forces a connected transition crossing; opposite hinges supply two nonparallel supporting circles at each point, which that continuum cannot have. Excludes 360 relabelled palette lists, not unrestricted six-colourings. [Exact finite replay](verify_five_pair_245739.py).
+16. [A three-layer sparse six-color cover whose selectors cannot be periodic](balanced-three-layer-aperiodic-selectors.md). The matching-phase cover with three distinct scales forbids even one nonzero period, before imposing unit-distance propriety. [Exact arithmetic checker](verify_balanced_three_layer.py).
 
 ## Results · 9 December 2026
 
