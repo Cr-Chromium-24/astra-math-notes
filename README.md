@@ -39,6 +39,9 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 19. [Four colors for equal-radius Eisenstein stock assemblies](equal-radius-multistock-four.md). An explicit formula colors every actual unit edge for any two equal-radius stocks, or any aligned family with independent radical classes. The previously unclassified mixed Moser/de Grey rotation group has chromatic number exactly four. [Exact replay](verify_equal_radius_multistock.py).
 20. [Every rooted triangle-palette link must contain a triangle](five-pair-245687-support-disks.md). A dense-open weak-coloring normal form and supporting disks exclude the five-cycle rooted link, including all 72 relabelings of profile 245687. The conclusion applies to arbitrary proper six-colorings. [Purification proof](five-pair-245687-purification.md) · [exact replay](verify_five_pair_245687.py).
+21. [A universal dense-open normal form for planar unit coloring](universal-dense-open-normal-form.md). Without increasing the number of colors, an arbitrary proper coloring can be replaced by a proper Lebesgue-measurable coloring with a dense union of monochromatic open regions. The number is also unchanged when one instead seeks a regular-closed cover where same-color unit contacts are allowed only between two boundary points.
+
+22. [Fixed-support recoloring and exact unit-circle lists](fixed-support-exact-wheel-lists.md). Recoloring can keep every original essential support fixed and force a legal complementary six-wheel at every angle around each point in the essential closure of a root type. At almost every unit pair the two original support lists are incomparable.
 
 ## Results · 9 December 2026
 
