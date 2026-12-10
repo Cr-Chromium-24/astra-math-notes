@@ -42,6 +42,7 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 21. [A universal dense-open normal form for planar unit coloring](universal-dense-open-normal-form.md). Without increasing the number of colors, an arbitrary proper coloring can be replaced by a proper Lebesgue-measurable coloring with a dense union of monochromatic open regions. The number is also unchanged when one instead seeks a regular-closed cover where same-color unit contacts are allowed only between two boundary points.
 
 22. [Fixed-support recoloring and exact unit-circle lists](fixed-support-exact-wheel-lists.md). Recoloring can keep every original essential support fixed and force a legal complementary six-wheel at every angle around each point in the essential closure of a root type. At almost every unit pair the two original support lists are incomparable.
+23. [Every original color has pure open patches at uniformly positive density](pure-open-phases-finite-carriers.md). In any weak measurable minimum coloring, a finite chromatic witness gives a uniform lower area bound for each original pure open phase, and an alternating unit path between original open endpoints for every color pair.
 
 ## Results · 9 December 2026
 
