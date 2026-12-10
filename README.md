@@ -55,6 +55,7 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 33. [A countable four-hue contact is forced in profile 90111](five-pair-90111-countable-four-hue-contact.md). Same-profile purification and a filled-frontier argument force a nonempty compact countable contact set; the guard secants at an outsider contact fit in a closed 120° sector. The profile remains open.
 34. [No narrow-gap repair for stacked copies of the curved six-color strip](repeated-curved-strip-no-gap-repair.md). Any horizontal shift and any relabeling leave a conflict or a six-hue-blocked hole for gaps below $\sqrt{15}/4$, keeping the [known strip interiors](four-band-curved-local-six-fixture.md) fixed.
 35. [At most four successive maximal three-palette bands with short gaps](four-maximal-short-gap-bands.md). Even fully mixed seams cannot join five such bands; four force the exact gap pattern of the known curved strip. The key obstruction rules out [three bands with both gaps positive](three-maximal-bands-mixed-seams.md).
+36. [Three distinct consecutive wheel palettes in ordinary plane colorings](ordinary-three-wheel-palettes-and-fifty-four-site-scaffold.md). A 54-site unit graph forces the branch under any proper coloring, and the fixed test has invariant-mean weight at least 1/36. [Exact scaffold generator](verify_fifty_four_site_ordinary_wheel_scaffold.py) · [parity ranks and strict Bessel bound](sqrt3-needle-and-three-concurrent-wheel-palettes.md) · [rational Bernstein replay](verify_sqrt3_needle_bernstein.py).
 
 ## Results · 9 December 2026
 
