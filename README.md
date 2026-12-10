@@ -28,6 +28,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 12. [The fifteen-face profile 122847 is impossible](five-pair-122847-full-exclusion.md). Summably supported local repairs give a dense-open representative without assuming a globally hard color, and exact wheel reconfiguration gives a contradiction. [Exact replay](verify_122847_full_exclusion.py).
 
+13. [Dense-open normalization preserves any allowed unit-triangle palette family](universal-profile-preserving-dense-open.md). An arbitrary proper six-coloring satisfying a prescribed triangle-palette restriction can be replaced by a proper measurable coloring with dense monochromatic open regions under the same restriction. [Exact enumeration and certificate replay](verify_universal_profile_preserving_dense_open.py). The unrestricted six-color problem remains open.
+
+14. [The fifteen-face profile 229055 is impossible](five-pair-229055-full-exclusion.md). The general normalization makes a rooted-leaf rim invariant applicable; pruning the corresponding triangle would contradict the five-complementary-pair theorem.
+
 **Profile identity.** Entry 10 gives an independent proof of the [earlier variable-bit exclusion](five-pair-variable-bit-exclusion.md), not an additional palette orbit. The earlier labels `1,2,3,4,5,6` map to `5,6,2,1,4,3`, respectively, in the canonical profile 243583. Entry 9 excludes the distinct, previously unresolved profile 245691.
 
 ## Results · 10 December 2026
