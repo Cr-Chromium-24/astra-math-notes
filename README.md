@@ -24,6 +24,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 10. [The intact fifteen-triangle profile 243583 is also impossible](five-pair-243583-full-exclusion.md). The same wheel invariant, with one different support incompatibility, excludes a second profile, again for arbitrary proper six-colorings. [Exact replay](verify_243583_wheel_reconfiguration.py).
 
+11. [The sixteen-face profile 261111 is impossible](six-pair-261111-full-exclusion.md). It strictly extends up to relabeling both earlier palette lists 245691 and 243583. A same-profile open normalization and a protected wheel invariant exclude unrestricted proper colorings under this palette law. [Exact replay](verify_261111_full_exclusion.py).
+
+12. [The fifteen-face profile 122847 is impossible](five-pair-122847-full-exclusion.md). Summably supported local repairs give a dense-open representative without assuming a globally hard color, and exact wheel reconfiguration gives a contradiction. [Exact replay](verify_122847_full_exclusion.py).
+
 **Profile identity.** Entry 10 gives an independent proof of the [earlier variable-bit exclusion](five-pair-variable-bit-exclusion.md), not an additional palette orbit. The earlier labels `1,2,3,4,5,6` map to `5,6,2,1,4,3`, respectively, in the canonical profile 243583. Entry 9 excludes the distinct, previously unresolved profile 245691.
 
 ## Results · 10 December 2026
