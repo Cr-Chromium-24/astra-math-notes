@@ -40,6 +40,12 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 18. [Robust cycles of actual color interfaces](direct-transition-cycles.md). Without imposing smooth boundaries, every disk of radius $1/\sqrt3$ in a suitable fixed-support normal form contains a point near which the direct interfaces of a color cycle contain nontrivial continua. [Closed-cover topology and sharp radius](robust-contact-cycles-closed-cover.md).
 
+19. [Fixed closed spatial lists survive palette-preserving dense opening](closed-list-palette-dense-open.md). Arbitrary prescribed closed admissions and the unit-triangle palette restrictions can both be kept while passing to a proper measurable coloring with dense monochromatic open regions.
+
+20. [A common-support continuum supplies a flexible exact algebraic vertex](flexible-algebraic-root.md). On one rotated punctured algebraic plane, the genuine colors can stay fixed while the missing root takes any of the incident support hues. A circular continuum has an additional common-link obstruction.
+
+21. [Quadratically rotated triangular stocks have chromatic number three or four](all-quadratic-rotation-stocks.md). The exact dichotomy holds across arbitrary imaginary quadratic fields with one common hub. [One-field proof](quadratic-rotation-stocks-one-field.md) · [Modulo-12 criterion for a full single field](quadratic-rotation-stocks-mod12.md).
+
 **Profile identity.** Entry 10 gives an independent proof of the [earlier variable-bit exclusion](five-pair-variable-bit-exclusion.md), not an additional palette orbit. The earlier labels `1,2,3,4,5,6` map to `5,6,2,1,4,3`, respectively, in the canonical profile 243583. Entry 9 excludes the distinct, previously unresolved profile 245691.
 
 ## Results · 10 December 2026
