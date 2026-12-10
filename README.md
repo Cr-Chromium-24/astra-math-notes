@@ -32,6 +32,14 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 14. [The fifteen-face profile 229055 is impossible](five-pair-229055-full-exclusion.md). The general normalization makes a rooted-leaf rim invariant applicable; pruning the corresponding triangle would contradict the five-complementary-pair theorem.
 
+15. [Marked transfer with one distinguished hue](single-hard-hue-marked-transfer.md). Ordinary-to-weak transfer preserves forbidden rigid patterns with arbitrarily many prescribed sites of one hue and at most two other literal sites, under the specified pose-domain hypotheses, while keeping the allowed triangle palettes. [Exact order replay](verify_single_hard_hue_order.py).
+
+16. [The fifteen-face profile 241647 is impossible](five-pair-241647-full-exclusion.md). A cut in the central hue's triangle link traps every genuine wheel in one wing, permitting recoloring onto five hues on a dense domain.
+
+17. [Two incomplete fourteen-face profiles, 122873 and 243708, are impossible](two-incomplete-wheel-exclusions.md). Neither profile has a rotation-stable wheel component under protected one-site changes. This does not exclude their larger completions. [Exact wheel replay](verify_122873_243708_genuine_wheel.py).
+
+18. [Robust cycles of actual color interfaces](direct-transition-cycles.md). Without imposing smooth boundaries, every disk of radius $1/\sqrt3$ in a suitable fixed-support normal form contains a point near which the direct interfaces of a color cycle contain nontrivial continua. [Closed-cover topology and sharp radius](robust-contact-cycles-closed-cover.md).
+
 **Profile identity.** Entry 10 gives an independent proof of the [earlier variable-bit exclusion](five-pair-variable-bit-exclusion.md), not an additional palette orbit. The earlier labels `1,2,3,4,5,6` map to `5,6,2,1,4,3`, respectively, in the canonical profile 243583. Entry 9 excludes the distinct, previously unresolved profile 245691.
 
 ## Results · 10 December 2026
