@@ -16,6 +16,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 6. [Dense-open normalization for triangle profile 243583](five-pair-243583-dense-open-genuine-exclusive-witness.md). The whole palette list and earlier pure open patches survive normalization, yielding genuinely colored marked wheels in bounded windows throughout the plane.
 
+7. [Three horizontal trihexagonal stocks cannot yield a six-coloring](three-horizontal-kagome-selectors.md). This excludes all horizontal phases and arbitrary pointwise layer choices, including [coincident phases and the half-gap case](three-horizontal-kagome-selectors-degenerate.md).
+
+8. [A nonhorizontal three-layer trihexagonal open cover also fails](three-nonhorizontal-kagome-selectors.md). Exact propagation and unit-neighbor witnesses exclude all palette identifications, without requiring a periodic selector. [Exact Python replay](verify_three_nonhorizontal_kagome.py).
+
 ## Results · 10 December 2026
 
 1. [Exact barriers for two translated copies of a sparse partial six-coloring](sparse-two-layer-atlas.md). With identical hue matching, arbitrary pointwise layer choices fail at every horizontal offset in the low-phase band and on at least 73.873% of the complete phase torus for this exact stock. [Stock certificate](verify_sparse_rectilinear_port.py) · [Low-band checks](verify_sparse_low_phase_all_offsets.py) · [Vertical checks](verify_sparse_vertical_full.py).
