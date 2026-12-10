@@ -8,6 +8,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 2. [The orthogonal three-column Cartesian template fails at all periods](unequal-long-all-palettes.md). Arbitrary positive unequal widths and arbitrary row triples do not permit a pointwise proper selector, completing the short-period exclusion.
 
+3. [Two distinct triangle profiles force a nonalternating monochromatic wheel](five-pair-245691-exclusive-core-mono-remote-repair.md). For each of 245691 and 243583, an ordinary coloring would contain a unit wheel with a monochromatic alternating rim triple in hue 1 or 2, while its other rim parity has exactly one or two occurrences of the specified mate hue. [Second profile](five-pair-243583-exclusive-core-mono-profile.md) · [Circle-product rigidity and the core-wheel argument](five-pair-245691-core-mono-circle-product-exclusion.md).
+
+4. [Two disjoint triples cannot color a triangular disk array and its exterior](triangular-disk-exterior-disjoint-triples.md). All positive spacings and radii are excluded even with arbitrary pointwise choices on both regions; rotating local triangles force monochromatic collars where needed.
+
 ## Results · 10 December 2026
 
 1. [Exact barriers for two translated copies of a sparse partial six-coloring](sparse-two-layer-atlas.md). With identical hue matching, arbitrary pointwise layer choices fail at every horizontal offset in the low-phase band and on at least 73.873% of the complete phase torus for this exact stock. [Stock certificate](verify_sparse_rectilinear_port.py) · [Low-band checks](verify_sparse_low_phase_all_offsets.py) · [Vertical checks](verify_sparse_vertical_full.py).
