@@ -1,0 +1,41 @@
+# Two distinct rooted link triangles survive every omitted hue
+
+Research note, 10 December 2026. Developed with GPT-6.2 Astra Ultra and independently checked; not peer reviewed. Let the actual palette family of a weak proper plane six-coloring record unit-equilateral triangles of positive pose measure. Then for **every omitted hue \(G\)** there are **at least two distinct** other hues \(a\) whose rooted link after deleting \(G\) contains a triangle. In other words there are at least two possible roots for a three-face fan on four hues excluding \(G\). The three witnesses may be far apart geometrically; no fourth face or particular order is asserted. This is necessary structure, not an arbitrary six-color exclusion.
+
+## 1. A unique remaining root is impossible in a same-profile dense-open sample
+
+For a dense-open weak six sample, let \(O_i\) be its genuine pure opens and \(F_i=\overline{O_i}\). Every pair of distinct hues has a genuine open unit edge: otherwise merge that pair on the dense open union, then translate a finite chromatic-six witness entirely into that dense set (finite intersection of dense open translates), giving a forbidden five-coloring of the witness. This needs only the existential finite graph from the established ordinary lower bound and compactness.
+
+The [published partial wide-arc veto, §4](five-pair-242687-wide-arc-veto.md#4-partial-pruning-version) gives
+\[
+             \partial F_G\ \subseteq\ \bigcup_{\{a:\ L_a\setminus G\ {\rm nonbipartite}\}}F_a .
+\]
+If there is just one exceptional root \(a\), choose a genuine open \(G,a\) unit edge \((x,z)\). Since \(z\in O_a\), \(S(z,1)\) misses \(F_a\) by open-to-closure noncontact and therefore misses \(\partial F_G\). The circle is connected and contains \(x\in\operatorname{int}F_G\); hence it lies wholly in \(\operatorname{int}F_G\). But by the [open-closure unit exclusion in §2](five-pair-242687-wide-arc-veto.md#2-maximal-inner-ball-in-the-pure-guard-closure), that interior has no exact unit pair; a circle of radius one has unit chords. Contradiction. The zero-exception case is the full wide-arc veto.
+
+The profile 120831 admits a same-profile dense-open normalization proved in the [companion boundary-circle proof](five-pair-120831-boundary-circle.md), §§1–4; its exceptional hue after omitting 1 is exactly hue 2. Section 5 of that note therefore excludes the intact profile. The dense-open normalization is profile-specific; a generic normalization ignoring triangle restrictions would not justify this step.
+
+## 2. Classifying all actual palette families with at most one exceptional root
+
+Fix an omitted \(G\), and form the simple graph \(P\) on the other five names by replacing each actual residual triple by its complementary pair inside those five names. The [five complementary-pair theorem](five-complementary-palette-pairs.md) gives \(|E(P)|\ge5\): each of the five actual doubled pairs contributes a distinct actual triple omitting \(G\).
+
+For a residual hue \(a\), the rooted link on the other four residual hues is the opposite-edge image of \(P-a\), taking the complement within those four of each edge. A triangle in the link is equivalent to a three-edge star in \(P-a\). On four vertices the only possible odd cycle is a triangle, so \(a\) is exceptional precisely when \(P-a\) has a degree-three vertex.
+
+* If there are no exceptions, every degree of \(P\) is at most 2: a degree-three vertex keeps all three neighbors when its unique nonneighbor is deleted, and a degree-four vertex keeps three after any other vertex is deleted. Since \(|E(P)|\ge5\) this forces \(P=C_5\), coming from the already excluded intact 242687 upon freely allowing all ten \(G\)-triples, as in [the original omission proof, §3](five-pair-242687-wide-arc-veto.md#3-excluding-the-profile-242687-and-omitting-any-one-hue).
+* Suppose the only exceptional root is \(a\). A vertex of degree 4 would make all four other vertices exceptional, so no such vertex exists. Each degree-three vertex has exactly one nonneighbor other than itself, and that nonneighbor must be \(a\). If there are at least two degree-three vertices, neither is adjacent to \(a\); every residual vertex other than \(a\) and these high vertices has already at least two neighbors among them. Such a vertex cannot also be adjacent to \(a\), for then it would have degree at least three and its sole nonneighbor could not be \(a\). Hence \(a\) is isolated in \(P\). All residual palettes therefore contain \(a\). The actual full family is contained in the two-wildcard allowed profile consisting of all triples that meet \(\{G,a\}\), ruled out in §3 below.
+* It remains that one vertex \(b\) has degree three, with nonneighbor \(a\). Its neighbors \(n_1,n_2,n_3\) can each take at most one additional edge; \(a\) can take at most two. Besides the three star edges, at most two extra edges are possible (two edges among the \(n_i\) would violate their single spare degree). Since at least five edges are required, there are exactly two. If both are \(a\)-to-neighbor edges, \(P\) is the four-cycle with a leaf. If one is \(a\)-to-neighbor and one joins the other two neighbors, \(P\) is a triangle with a length-two pendant path. The latter gives a relabeling of intact 120831 once all \(G\)-containing triples are allowed, and the former is ruled out below.
+
+## 3. The two remaining completions fail published transition cuts
+
+In each case we freely enlarge the allowable profile. This needs no assumption about which added faces occur: a common rooted link in the **actual** palette family is a subgraph of that in the displayed allowed family. The [common-star rule, §1](three-complementary-palette-pairs.md#1-the-common-link-star-rule-in-a-weak-measurable-coloring) applies whenever this displayed common link is a star (including an empty graph) and gives a locally finite true transition locus. The graph \(R\) obtained by retaining only non-star displayed pairs is therefore a permitted-transition graph. It must be [connected](three-complementary-palette-pairs.md#2-a-tiny-finite-screen-and-the-measurable-theorem) and indeed [2-vertex-connected](guarded-transition-cuts.md#2-consequence-for-the-permitted-transition-graph); the latter uses actual global rooted links connected on all five available labels, from the positive full pair shadow and marked odd-link theorem as in that proposition. Adding guard triangles does not have to preserve the count of complementary pairs; that count was only applied to the original realized \(\mathcal R\) in §2.
+
+**Two wildcards.** Label the wildcards \(1,2\). For every cross pair \(g\in\{1,2\}\), \(r\in\{3,4,5,6\}\), the displayed common rooted link is exactly the star at the *other* wildcard: on retained colors, any triangle rooted at \(r\) must meet that other wildcard. The link at \(g\) is full, so it imposes no further edge filter. Thus \(R\) includes only pair 12 and the six pairs within \(\{3,4,5,6\}\), and is disconnected. The canonical mask is 65535. In particular the same argument already forces a realized palette among the remaining four colors after any two hues are omitted.
+
+**Four-cycle with a leaf.** Choose labels \(G=1,\ a=2,\ b=5\) and star neighbors \(3,4,6\); add \(23,24\) to the star edges \(35,45,56\). Thus the displayed profile is all 1-triples plus residual faces \(\{234,236,246,356,456\}\) (literal lex mask 808959, canonical 97279). An exact \(R\) calculation gives
+\[
+                    R=\{12,13,14,16,25,34,36,46\}.
+\]
+Deleting 1 separates \(\{2,5\}\) from \(\{3,4,6\}\), violating the published guarded transition-cut proposition.
+
+The [finite replay](verify-two-remaining-link-triangles.py) checks the opposite-edge classification, canonical masks, both \(R\) lists above, and the two cross-link stars (eight cross pairs) in the wildcard case. The actual proof is independent of unrelated profile catalogs.
+
+Ordinary proper six-colorings inherit the theorem via [universal palette-preserving transfer](universal-six-palette-transfer.md): if an ordinary allowed palette family has at most one exceptional root after omitting \(G\), every subfamily does, including the transferred weak family. The theorem still does not settle whether six colors suffice.
