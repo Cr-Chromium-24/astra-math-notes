@@ -14,6 +14,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 66. [Large connected traces in the merged closed axes](241500-merged-axis-spanning-continua.md). Some merged closed axis has a continuum of diameter at least $\sqrt3 R$ inside each closed disk of radius $R$, although its genuine open components have diameter at most one.
 
+67. [The full 241500 triangle profile is impossible](241500-full-exclusion-circle-lattices.md). For every partition of six labels into three pairs, a proper planar six-coloring must realize a unit equilateral triangle using one label from each pair. The proof forces incompatible lattices of uniformly separated circle centers. This closes the full profile left open by entry 62; unrestricted six-colorability remains open.
+
 ## Results · 11 December 2026
 
 1. [A marked monochromatic wheel is forced in triangle profile 245691](five-pair-245691-global-marked-mono-wheel.md). Without any regularity assumption, a six-centered unit wheel with a five on its rim must have a monochromatic alternating rim triangle somewhere. A finite exact implication follows by compactness. [Pair-product transfer](five-pair-245691-hard-center-mono-wheel-transfer.md) · [Local variational proof](five-pair-245691-variational-local-mono-exclusion.md).
