@@ -44,6 +44,16 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 81. [The 2345 low-shift matching fails throughout the interval](detuned-hex-low-2345-ribbon-gate.md). An exact binary ribbon and unit gate rule out this matching even for arbitrary third-stock labels and a nonperiodic selector. This brings the low-central count to 16 of 26 ruled out.
 
+82. [Four exact physical motifs exclude B2405](detuned-hex-low-2405-four-motifs.md) ([replay](verify_detuned_hex_low_2405.py)). Four short motifs exclude this low-shift matching without requiring a periodic point selector.
+
+83. [Two further low-shift primary words fail](detuned-hex-low-0241-0314-witnesses.md) ([replay](verify_detuned_hex_low_0241.py)). Physical motifs exclude B0241 and its reflected counterpart while leaving the relevant third-stock labels arbitrary.
+
+84. [Two exact shadows exclude B2415 and B2450](detuned-hex-low-2415-2450-two-shadow.md). A single detuning-tracking point has both of its available hues blocked by genuine unit neighbors.
+
+85. [The central transverse hex-stock template is exhausted](detuned-hex-low-full-diagonal-closure.md) ([final exact replay](verify_detuned_hex_low_3450.py)). All 26 low-shift primary matchings fail, and with the previous high-shift and identical-palette results this excludes the fixed three-stock template for every $0<\epsilon<1$. It leaves other six-colouring constructions open.
+
+86. [A 55-site edge veto and finite compiler for profile 131064](131064-one-edge-veto-and-finite-compiler.md) ([exact replay](verify_131064_one_edge_veto.js)). A finite alternative to the earlier rail proof: the marked edge cannot carry labels 1 and 2, and attachment to any genuine non-five-colourable core gives an unmarked profile-restricted obstruction. No explicit non-five core is supplied.
+
 ## Results · 11 December 2026
 
 1. [A marked monochromatic wheel is forced in triangle profile 245691](five-pair-245691-global-marked-mono-wheel.md). Without any regularity assumption, a six-centered unit wheel with a five on its rim must have a monochromatic alternating rim triangle somewhere. A finite exact implication follows by compactness. [Pair-product transfer](five-pair-245691-hard-center-mono-wheel-transfer.md) · [Local variational proof](five-pair-245691-variational-local-mono-exclusion.md).
