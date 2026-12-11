@@ -90,6 +90,16 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 43. [Five primary hues admit no skew repair with at most two C hues](skew-union-five-two-c-exclusion.md). Every remaining palette is eliminated even with nonperiodic tile labels and arbitrary pointwise choices, extending the earlier obstruction to overlapping palettes. [Matching and shadow replay](verify-skew-unionfive-extra-shadows.js) · [Tile-triangle replay](verify-skew-unionfive-c-triangles.js).
 
+44. [Measurable binary macros with a unit period are zebra bands modulo null sets](measurable-unit-period-macro-genuine-opens.md). A two-angle density argument supplies the genuine open regions automatically; no interface regularity is assumed. [Ordinary fine-color corollary](ordinary-unit-period-measurable-macro-masks.md).
+
+45. [Binary macro hardness from pair-product triangle laws](pair-product-binary-macro-hardness.md). When both monochromatic macro triangles are forbidden, the limiting binary choice is deterministic even without periodicity.
+
+46. [A finite-window defect floor for unit-period six-color approximations](omitted-split-unit-period-defect-floor.md). Fine unit conflicts, monochromatic macro triangles, and mismatch under a proposed unit translation cannot all vanish on expanding disks. The constants are existential.
+
+47. [The fixed skew hexagon model admits no two-tone third layer](skew-union-six-two-c-full-exclusion.md). The last primary palette union, using all six hues, is now excluded as well throughout the certified phase neighborhood. [Finite row replay](verify-skew-union-six-regular-rows.js) · [Terminal geometry replay](verify-skew-union-six-terminal.js).
+
+**Later clarification (11 December).** Entry 43 handles a five-hue primary union; [entry 47](skew-union-six-two-c-full-exclusion.md) completes the obstruction for every primary union with at most two C hues in the same geometry.
+
 **Later clarification (11 December).** Entry 37 records the earlier stage: the last matching left open there is excluded in [entry 39](skew-four-two-full-exclusion.md).
 
 **Status update (11 December).** The status of 245691 in the historical 10 December entries 29 and 38 is superseded by the [full exclusion](five-pair-245691-full-exclusion.md) in today's entry 9. This does not exclude 90111.
