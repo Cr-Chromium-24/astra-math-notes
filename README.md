@@ -52,6 +52,14 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 24. [Synchronized word constraints along a continuum of shared support](common-continuum-synchronized-word-screen.md). A whole wheel can change between observed word classes only through a compatible synchronized comparison, which gives recursive prohibitions for path and cycle links. [Matching case and pose separator](common-matching-synchronized-cross-contacts.md).
 
+25. [The genuine continuum-contact graph is 2-vertex-connected](genuine-continuum-graph-two-connected.md). After dense opening, every hue's frontier lies in the supports of its continuum-contact neighbors.
+
+26. [Five triangle-palette profiles force named monochromatic pairs at distance $\sqrt3$](low-face-mono-sqrt3-marked-batch.md). Profile 241500 requires such pairs in at least three hues; profiles 98285 and 229101 require hue 4 or 6; profile 131064 requires hue 2 or all of 3, 4 and 5; profile 90043 requires hue 5 or 6. [90043 proof](90043-ordinary-mono-sqrt3-marked-exclusion.md) · [Synchronized geometric lemma](synchronized-roof-straddle-midpoint.md) · [Replay for four profiles](verify_low_face_mono_sqrt3_batch.js) · [Replay for 90043](verify_90043_normalization_and_support.js). These conclusions apply to ordinary colorings satisfying each profile; they are not unmarked exclusions.
+
+27. [An exact four-circle model for profile 90043](90043-four-circle-complete-flexible-barrier.md). The model obeys all unit and palette constraints on its four circles and supports either root hue; it shows why radial constraints alone miss the continuum argument. [Exact winding replay](verify_90043_four_circle_winding.js).
+
+**Status update (11 December).** The status of 245691 in the historical 10 December entries 29 and 38 is superseded by the [full exclusion](five-pair-245691-full-exclusion.md) in today's entry 9. This does not exclude 90111.
+
 **Profile identity.** Entry 10 gives an independent proof of the [earlier variable-bit exclusion](five-pair-variable-bit-exclusion.md), not an additional palette orbit. The earlier labels `1,2,3,4,5,6` map to `5,6,2,1,4,3`, respectively, in the canonical profile 243583. Entry 9 excludes the distinct, previously unresolved profile 245691.
 
 ## Results · 10 December 2026
