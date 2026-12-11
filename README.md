@@ -46,6 +46,12 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 21. [Quadratically rotated triangular stocks have chromatic number three or four](all-quadratic-rotation-stocks.md). The exact dichotomy holds across arbitrary imaginary quadratic fields with one common hub. [One-field proof](quadratic-rotation-stocks-one-field.md) · [Modulo-12 criterion for a full single field](quadratic-rotation-stocks-mod12.md).
 
+22. [A common star forbids a continuum of genuine support contact](common-star-no-genuine-support-continuum.md). A star-shaped common rooted palette link excludes every nondegenerate connected compact overlap of the corresponding genuine supports, regardless of actual direct transitions.
+
+23. [Unbounded support boundaries and unit contacts with independent endpoint lists](unbounded-boundary-cartesian-contacts.md). Every strip wider than one contains an unbounded connected boundary subset; near certain exact unit contacts all combinations of two disjoint endpoint hue lists are realized by separate nearby genuine poses.
+
+24. [Synchronized word constraints along a continuum of shared support](common-continuum-synchronized-word-screen.md). A whole wheel can change between observed word classes only through a compatible synchronized comparison, which gives recursive prohibitions for path and cycle links. [Matching case and pose separator](common-matching-synchronized-cross-contacts.md).
+
 **Profile identity.** Entry 10 gives an independent proof of the [earlier variable-bit exclusion](five-pair-variable-bit-exclusion.md), not an additional palette orbit. The earlier labels `1,2,3,4,5,6` map to `5,6,2,1,4,3`, respectively, in the canonical profile 243583. Entry 9 excludes the distinct, previously unresolved profile 245691.
 
 ## Results · 10 December 2026
