@@ -32,6 +32,12 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 75. [An odd unit cycle on two circles and elementary separation](two-circle-odd-walk-and-241500-separation.md). Two unit circles with distinct centers at distance at most $1+\sqrt3$ contain a finite odd unit cycle; this also simplifies the circle-lattice argument and gives a seven-site marked veto.
 
+76. [Circle rigidity with complementary rainbow cofaces](paired-rainbow-cofaces-circle-separation.md). In the enlarged 245724 profile, complete robust cross contacts still force whole unit circles. Same-axis circle centers stay uniformly separated, and mate contacts have zero length in the genuine-support representation. This does not exclude the enlarged profile.
+
+77. [Low central selectors with aligned primary labels](detuned-hex-low-aligned-primary-elimination.md) ([exact replay](verify_detuned_hex_low_aligned.py)). Strict forced-third-stock witnesses exclude seven of the 26 unequal primary matchings throughout the low central interval, without imposing periodic choices.
+
+78. [Two further exact low-shift shadow rules](detuned-hex-low-non-aligned-primary-shadows.md) ([exact replay](verify_detuned_hex_low_non_aligned.py)). The two rules exclude eight further matchings, leaving 11 of 26 in the same template. They constrain actual third-stock tiles without assuming periodicity.
+
 ## Results · 11 December 2026
 
 1. [A marked monochromatic wheel is forced in triangle profile 245691](five-pair-245691-global-marked-mono-wheel.md). Without any regularity assumption, a six-centered unit wheel with a five on its rim must have a monochromatic alternating rim triangle somewhere. A finite exact implication follows by compactness. [Pair-product transfer](five-pair-245691-hard-center-mono-wheel-transfer.md) · [Local variational proof](five-pair-245691-variational-local-mono-exclusion.md).
