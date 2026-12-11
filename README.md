@@ -2,6 +2,18 @@
 
 Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra. These are working manuscripts, not peer-reviewed publications. The results, proofs, and computational checks are available for independent review.
 
+## Results · 12 December 2026
+
+62. [Both cross matchings and the twelve compulsory palettes](common-matching-both-cross-matchings.md). A two-edge common link forces both cross matchings; every strict subprofile of 241500 is impossible.
+
+63. [Genuine rims at rough roots](241500-rough-dense-rims-and-null-triples.md). The exceptional centers have zero length measure; within profile 241500 this includes roots with exactly one support hue in each of three axes.
+
+64. [A unique separator at an exact three-axis junction](241500-three-axis-junction-separator-and-sectors.md). At an exact three-support junction one label supplies the genuine sectors, excluding ordinary three-interface geometry in the genuine-open representation.
+
+65. [Full cross-axis contact in every unit-scale disk](241500-robust-cross-axis-four-cycles.md). Every closed disk of radius $1/\sqrt3$ and every closed unit square contains a full four-cycle of robust fine contacts.
+
+66. [Large connected traces in the merged closed axes](241500-merged-axis-spanning-continua.md). Some merged closed axis has a continuum of diameter at least $\sqrt3 R$ inside each closed disk of radius $R$, although its genuine open components have diameter at most one.
+
 ## Results · 11 December 2026
 
 1. [A marked monochromatic wheel is forced in triangle profile 245691](five-pair-245691-global-marked-mono-wheel.md). Without any regularity assumption, a six-centered unit wheel with a five on its rim must have a monochromatic alternating rim triangle somewhere. A finite exact implication follows by compactness. [Pair-product transfer](five-pair-245691-hard-center-mono-wheel-transfer.md) · [Local variational proof](five-pair-245691-variational-local-mono-exclusion.md).

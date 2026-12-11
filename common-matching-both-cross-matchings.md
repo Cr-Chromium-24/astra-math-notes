@@ -1,0 +1,48 @@
+# A two-edge common link forces both synchronized cross matchings
+
+*Research note, 12 December 2026. Developed with GPT‑6.2 Astra Ultra and independently checked within the project; not peer reviewed.*
+
+Use a weak planar proper coloring with dense genuine fine opens $O_h$, closed genuine supports $F_h=\overline{O_h}$, and a fixed allowed list of unordered unit-equilateral palettes. If $S$ is a set of root hues, $J_S$ is their common rooted link restricted to the other hues. A support continuum means a nondegenerate compact connected set. Only exact unit constraints and genuine closures are used.
+
+**Theorem.** If $\bigcap_{h\in S}F_h$ contains a support continuum $C$, and $J_S$ consists of the two disjoint edges $ab,cd$, with any isolated vertices allowed, then **both** cross matchings
+$
+                  \{ac,bd\}\qquad\text{and}\qquad\{ad,bc\}
+$
+occur as genuine support-continuum edges. More precisely, each matching has its own compact nondegenerate continuum of six-wheel poses centered in $C$, whose even and odd rim images lie respectively in the two designated cross-support sets (possibly reversed). At least two images of each parity are nondegenerate. The center neighborhoods can be made arbitrarily small about any fixed observed genuine-rim pose on $C$. No independence of labels at different ghost sites is asserted.
+
+This strengthens the earlier one-of-two cross-matching theorem and removes the prior extra hypothesis that both internal support pairs $ab,cd$ are already forbidden.
+
+## 1. No same-block opposite-parity pose continuum
+
+We first record a geometric obstruction. Suppose a nondegenerate compact continuum $\mathcal P$ of exact six-wheel poses has **all six** rim coordinates in $F_h$ for one fixed literal $h$. At least one rim coordinate image $K\subset F_h$ is a nondegenerate compact continuum, since any two distinct rim coordinates determine the rigid pose via their oriented displacement and the center shift. By the established rough-continuum antipodal-direction lemma, some $p\in K$ has nonzero contingent directions $v,-v$ from $K$. Choose a pose from $\mathcal P$ evaluating the chosen rim coordinate at $p$. Its two immediate rim neighbors are in $F_h$, are unit from $p$, and their directions from $p$ are nonparallel. At least one, $q$, satisfies $(q-p)\cdot v\ne0$. The two contingent sequences give opposite signs for
+$
+          |q-p'|^2-1=|p'-p|^2-2(q-p)\cdot(p'-p)\qquad(p'\in K),
+$
+for some $p'$ arbitrarily close to $p$ on each side. Thus the distances from $q$ to $K$ strictly straddle one. The same is true on a whole open neighborhood of $q$. By connectedness each such target has a unit site in $K\subset F_h$, so the neighborhood has no genuine $h$ (open-to-closed same-hue unit noncontact), and therefore misses $F_h$. This contradicts $q\in F_h$.
+
+Consequently a relative boundary continuum carrying limiting words from the two opposite parities of a single matching block $ab$ is impossible: every rim site on that continuum would lie in $F_a\cap F_b$, and the preceding obstruction applies with $h=a$. Likewise parity comparisons within the block $cd$ are impossible on a pose continuum. This is not a prohibition of individual ghost comparison poses.
+
+## 2. The two separate cuts each force one chosen matching
+
+Denote the four possible indexed genuine rim words by $A,A',D,D'$: $A$ is $a,b$ alternating with $a$ at even slots, $A'$ the reverse, and $D,D'$ similarly for $c,d$. True rim poses are open dense in $C\times S^1$, and their words lie in this list by genuine translation into every allowed root at the center. Cycle reindexing by $60^\circ$ exchanges $A,A'$ and $D,D'$. In particular two genuine opposite parity words of some block occur at the same center, by simply reindexing one observed true wheel.
+
+For the matching $\{ac,bd\}$, group the classes by $\{A,D'\}\mid\{A',D\}$. These two sides have observed genuine poses at two angles of the **same** center, by the cyclic shift. Shrink to a small nontrivial compact subcontinuum of $C$ on which the two end-angle words persist with the same genuine margins. Apply the established signed-distance/rectangle separator argument for genuine matching rims. It provides a compact nondegenerate continuum in the relative common closure of the two sides, meeting two different center fibers. This step uses compact small-chain approximations of the root continuum, not path connectedness of $C$. Baire and boundary bumping then select a compact nondegenerate subcontinuum on which one fixed limiting word from each side holds: these finitely many joint support conditions are closed and cover the separator.
+
+A cross-cut comparison of $A,A'$ or of $D,D'$ is impossible by §1. The only remaining cross comparisons are $A,D$ and $A',D'$, which respectively impose $F_a\cap F_c$ on every even slot and $F_b\cap F_d$ on every odd slot, or the reverse. On a nontrivial pose continuum at most one rim coordinate is constant since any two fix the pose. Thus at least two nondegenerate compact images of each parity establish this synchronized matching. For the other matching use the cut $\{A,D\}\mid\{A',D'\}$, with exactly the same argument. The order in which the two sides' end angles are encountered is irrelevant. If the first observed true pose is in the $cd$ block, its own shifted parity supplies the end marks for both cuts.
+
+Dependencies for these two geometric ingredients: antipodal directions on a rough continuum in [Flexible algebraic roots](flexible-algebraic-root.md) §1; genuine rim density in [Common-star continuum veto](common-star-no-genuine-support-continuum.md) §1; the signed-distance compact separator and fixed limiting words in [Synchronized cross contacts](common-matching-synchronized-cross-contacts.md). In particular the old one-of-two matching assertion is not invoked in place of the two-cut proof.
+
+## 3. Exact consequence: no strict subprofile of 241500
+
+Write the three mate axes as $X=\{x,\bar x\},Y=\{y,\bar y\},Z=\{z,\bar z\}$. The twelve allowed palettes of $241500$ are exactly those containing a full mate pair. Every weak coloring under this allowed list has all twelve with positive pose measure, and any ordinary proper coloring under the list realizes all twelve pointwise. In particular **every proper subset of these twelve allowed palettes is impossible**, even on the real-algebraic plane. This statement does not exclude the full list.
+
+In this application we use the conull genuine fine opens given by the four binary NAE sign probes: each unit triangle contains an opposite mate pair, so the [binary regularization theorem](arbitrary-measurable-binary-nae-genuine-opens.md) applies to each probe $(1,\pm1,\pm1)\cdot v$ on the literal vectors $\pm e_i$, and their simultaneous open bit values distinguish the fine hues. This supplies the a.e. open-representative hypothesis in the existing wide-arc veto. The robust support graph joins fine labels whose genuine closures have a shared support continuum. There is at least one edge (indeed it is 2-connected by [genuine-continuum graph connectivity](genuine-continuum-graph-two-connected.md)). No edge can join mates by the [wide-arc support veto](low-face-mono-sqrt3-marked-batch.md): the rooted link of either after deleting its mate is the two other disjoint mate edges, so the individual wide-arc cone veto forbids a shared continuum. For any support edge $xy$ across axes $X,Y$, its common residual rooted link under $241500$ is the matching with blocks $\bar x\bar y$ and $z\bar z$. Section 2 forces all four edges
+$
+                        \bar x z,\quad\bar x\bar z,\quad
+                        \bar y z,\quad\bar y\bar z.
+$
+Iterate this symmetric rule from any one edge. For example $\bar x z,\bar x\bar z$ force every edge from $Z$ to $Y$, and $\bar y z,\bar y\bar z$ force every edge from $Z$ to $X$. Applying the rule to those edges also forces every edge $X$–$Y$. Thus the actual robust support graph is exactly $K_{2,2,2}$.
+
+To force a prescribed palette, say $x\bar x y$, take a nontrivial continuum of the now-established pair $yz$. Its common matching has $x\bar x$ as one block. Both blocks occur in genuine rims by the existing matching argument (if a whole block were omitted, the actual rims on a small subcontinuum lie in a single edge and the common-star obstruction applies); equivalently this follows already from §2. At a genuine wheel for this block, translate the center into $O_y$, retaining the finite genuine rim margins. This yields the actual palette $x\bar x y$ and an open positive family of its poses. Cyclic group relabeling and swapping literal names give every remaining palette.
+
+For an arbitrary weak input hypothetically omitting a specific palette in positive pose measure, use the [same-palette dense-opening theorem](universal-profile-preserving-dense-open.md) with the strict sublist as the allowed family. This obtains a dense genuine sample with the exact additional omission, incompatible with the preceding positive genuine realization. The argument could also use the independent conull fine-opening consequence of the four simultaneous binary NAE partitions in $241500$, without changing the sample. For ordinary input omitting a specific palette, apply the [universal family-preserving ordinary-to-weak transfer](universal-six-palette-transfer.md), with that particular twelve-minus-one list (or the actual smaller list). Its authorized priority-maximum selector preserves the specified family, so the omitted fine palette is still banned in the weak sample. It is not enough here to use the separate arbitrary-support rule preserving only the no-three-macro law; no such claim is made for arbitrary strict sublists.
