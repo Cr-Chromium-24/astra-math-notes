@@ -106,6 +106,11 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 51. [Shifting a primary hexagon stock changes the exact forced-hole graph](detuned-hex-forced-hole-graph.md). Across all C phases covering the primary holes in the stated one-parameter geometry, the graph changes at explicit displacement thresholds from the triangular lattice to the king grid and requires four rather than three C hues. This classifies only the forced holes.
 
+52. [Boundary rotation veto](binary-boundary-unit-pair-rotation-veto.md). Under binary unit-triangle avoidance, smooth boundary arcs at unit-separated points must have parallel tangents; the proof does not assume a common period.
+53. [Local triangle-or-diamonds alternative for six colours](paired-six-colours-local-triangle-or-diamonds.md). For any pairing of six hues, every open disk of radius greater than 2 contains a three-group unit triangle or a rainbow diamond based in each prescribed group.
+54. [A 21-site coarse-triangle veto in profile 131064](131064-coarse-triangle-21-site-veto.md) ([exact replay](verify_131064_coarse_triangle_veto.js)). An exact marked configuration rules out a hue-6 triangle of side $\sqrt3$, giving a shorter proof of the already excluded profile.
+55. [Three-hue obstruction for horizontally detuned hex stocks](detuned-hex-three-c-full-exclusion.md). All specified horizontal detunings rule out a proper six-label selector if the third layer has at most three labels; strict witnesses survive local two-dimensional perturbations.
+
 **Later clarification (11 December).** [Entry 48](arbitrary-measurable-binary-nae-genuine-opens.md) removes the period assumption from the genuine-open step of entry 44. The exact stripe classification continues to require a common unit period.
 
 **Later clarification (11 December).** Entry 43 handles a five-hue primary union; [entry 47](skew-union-six-two-c-full-exclusion.md) completes the obstruction for every primary union with at most two C hues in the same geometry.
