@@ -28,6 +28,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 73. [The last frozen-backbone matching fails](detuned-hex-checkerboard-corner-cycle.md). Exact two-offer corner implications rule out that matching even without freezing its pointwise choices; every low-shift selector would have to change the backbone.
 
+74. [Any six-colouring needs at least thirteen unit-triangle palettes](at-least-thirteen-triangle-palettes.md) ([exact replay](verify_at_least_thirteen_triangle_palettes.py)). Any proper planar six-colouring, if one exists, realizes at least 13 of the 20 possible unordered palettes on unit equilateral triangles.
+
+75. [An odd unit cycle on two circles and elementary separation](two-circle-odd-walk-and-241500-separation.md). Two unit circles with distinct centers at distance at most $1+\sqrt3$ contain a finite odd unit cycle; this also simplifies the circle-lattice argument and gives a seven-site marked veto.
+
 ## Results · 11 December 2026
 
 1. [A marked monochromatic wheel is forced in triangle profile 245691](five-pair-245691-global-marked-mono-wheel.md). Without any regularity assumption, a six-centered unit wheel with a five on its rim must have a monochromatic alternating rim triangle somewhere. A finite exact implication follows by compactness. [Pair-product transfer](five-pair-245691-hard-center-mono-wheel-transfer.md) · [Local variational proof](five-pair-245691-variational-local-mono-exclusion.md).
