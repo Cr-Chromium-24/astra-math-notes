@@ -16,6 +16,18 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 67. [The full 241500 triangle profile is impossible](241500-full-exclusion-circle-lattices.md). For every partition of six labels into three pairs, a proper planar six-coloring must realize a unit equilateral triangle using one label from each pair. The proof forces incompatible lattices of uniformly separated circle centers. This closes the full profile left open by entry 62; unrestricted six-colorability remains open.
 
+68. [Affine probes extend the transverse range](detuned-hex-transverse-affine-extension.md) ([exact replay](verify_detuned_hex_transverse_affine.py)). Strict affine probes cover the central shifts from $9/20$ to $1$ (not including $1$).
+
+69. [All central transverse shifts above the cap threshold are excluded](detuned-hex-transverse-unit-peeling-atlas.md) ([exact replay](verify_detuned_hex_transverse_unit_peeling.py)). An exact 138-case replay, together with the analytic witnesses, excludes $\sqrt5-2<\epsilon<1$ with unrestricted third-stock labels and nonperiodic selectors.
+
+70. [Identical primary palettes fail at every central transverse shift](detuned-hex-transverse-same-four-all-shifts.md). Two-offer charts exclude the entire central family when the two four-hue primary stocks use the same four names.
+
+71. [Small shifts pass the singleton-only test](detuned-hex-small-shift-cap-counterfixture.md). An explicit proper partial coloring meets every strict singleton constraint at $0<\epsilon\le\sqrt5-2$, so a stronger constraint is needed.
+
+72. [A low-shift partial selector and backbone restrictions](detuned-hex-backbone-half-fill-and-corner-handoff.md). A proper partial selector fills a fraction $5/8+\epsilon^2/8$, and the natural frozen backbone forces one remaining stock matching up to symmetries.
+
+73. [The last frozen-backbone matching fails](detuned-hex-checkerboard-corner-cycle.md). Exact two-offer corner implications rule out that matching even without freezing its pointwise choices; every low-shift selector would have to change the backbone.
+
 ## Results · 11 December 2026
 
 1. [A marked monochromatic wheel is forced in triangle profile 245691](five-pair-245691-global-marked-mono-wheel.md). Without any regularity assumption, a six-centered unit wheel with a five on its rim must have a monochromatic alternating rim triangle somewhere. A finite exact implication follows by compactness. [Pair-product transfer](five-pair-245691-hard-center-mono-wheel-transfer.md) · [Local variational proof](five-pair-245691-variational-local-mono-exclusion.md).
