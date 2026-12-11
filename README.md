@@ -111,6 +111,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 54. [A 21-site coarse-triangle veto in profile 131064](131064-coarse-triangle-21-site-veto.md) ([exact replay](verify_131064_coarse_triangle_veto.js)). An exact marked configuration rules out a hue-6 triangle of side $\sqrt3$, giving a shorter proof of the already excluded profile.
 55. [Three-hue obstruction for horizontally detuned hex stocks](detuned-hex-three-c-full-exclusion.md). All specified horizontal detunings rule out a proper six-label selector if the third layer has at most three labels; strict witnesses survive local two-dimensional perturbations.
 
+56. [A straight boundary segment forces flat zebra](straight-boundary-segment-forces-flat-zebra.md). A segment of length at least two forces the exact flat-strip partition without a pre-existing unit period.
+57. [No circular component contained in the binary boundary](no-binary-boundary-circle.md). A regular-open binary partition avoiding monochromatic unit triangles cannot have a full circle of any positive radius in its boundary.
+58. [Three co-row hex stocks with unrestricted third-layer labels](detuned-hex-corow-arbitrary-c.md). The whole positive-width co-row family is excluded even with arbitrary nonperiodic third-layer labels, and the exclusion persists locally under independent transverse shifts.
+
 **Later clarification (11 December).** [Entry 48](arbitrary-measurable-binary-nae-genuine-opens.md) removes the period assumption from the genuine-open step of entry 44. The exact stripe classification continues to require a common unit period.
 
 **Later clarification (11 December).** Entry 43 handles a five-hue primary union; [entry 47](skew-union-six-two-c-full-exclusion.md) completes the obstruction for every primary union with at most two C hues in the same geometry.
