@@ -82,6 +82,14 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 39. [The skew same-four-plus-two family admits no proper selector](skew-four-two-full-exclusion.md). A connected bipartite unit graph forces opposite labels where two unary shadows force the same label, closing the last relative matching from entry 37 throughout the stated phase neighborhood. [Exact unary-shadow replay](verify_skew_four_two_full_exclusion.js).
 
+40. [A common unit macro period gives an unpinched, locally finite stack](unit-period-no-pinch-rational-stack.md). Exact boundary contacts force every macro band to extend globally, with an integer lattice stabilizer and rational common drift.
+
+41. [A common actual unit period forces the exact zebra family](shared-unit-period-full-zebra-classification.md). The boundary has no extra sheets or drift, and the exact adjacent-circle lens excludes any three-hue unit-distance refinement of a macro band system. The common unit period remains a hypothesis.
+
+42. [A shared primary hue forces a genuine unit edge between C tiles](skew-monochrome-c-exclusion.md). This excludes every monochrome C repair in the stated skew phase neighborhood, even if its hue is borrowed from a primary layer. [Exact replay](verify-skew-monochrome-c.js).
+
+43. [Five primary hues admit no skew repair with at most two C hues](skew-union-five-two-c-exclusion.md). Every remaining palette is eliminated even with nonperiodic tile labels and arbitrary pointwise choices, extending the earlier obstruction to overlapping palettes. [Matching and shadow replay](verify-skew-unionfive-extra-shadows.js) · [Tile-triangle replay](verify-skew-unionfive-c-triangles.js).
+
 **Later clarification (11 December).** Entry 37 records the earlier stage: the last matching left open there is excluded in [entry 39](skew-four-two-full-exclusion.md).
 
 **Status update (11 December).** The status of 245691 in the historical 10 December entries 29 and 38 is superseded by the [full exclusion](five-pair-245691-full-exclusion.md) in today's entry 9. This does not exclude 90111.
