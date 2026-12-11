@@ -74,6 +74,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 35. [A 31-site pinwheel forbids five or six guard spokes in profile 131064](131064-five-guard-pinwheel.md). An ordinary hue-6 wheel has at least two rim sites outside the two guard hues. This is a local restriction, not exclusion of the profile. [Exact replay](verify_131064_five_guard_pinwheel.js).
 
+36. [Boundary graphs under a shared unit translation period](unit-period-macro-transition-lamination.md). For a regular-open binary partition with this period that avoids monochromatic unit equilateral triangles, every boundary point lies on a global Lipschitz graph. The graphs are noncrossing and share one drift; neither vanishing drift nor exhaustion by one stack is proved. [Exact small-diamond and cone lemmas](unit-period-macro-diamond-cones.md).
+
+37. [A four-plus-two skew model has just one remaining matching type](skew-four-two-forced-c-graph.md). Seven of nine candidate matchings fail on an explicit phase neighborhood; the remaining equivalent pair fixes the last layer's labels up to hue exchange, but a selector is not known. The [underlying open two-layer region](skew-c-free-backbone-and-directed-cut.md) has its own complete classification. [Geometry replay](verify_skew_c_free_backbone.js) · [Forced contacts replay](verify_skew_four_two_forced_c_edges.js).
+
 **Status update (11 December).** The status of 245691 in the historical 10 December entries 29 and 38 is superseded by the [full exclusion](five-pair-245691-full-exclusion.md) in today's entry 9. This does not exclude 90111.
 
 **Profile identity.** Entry 10 gives an independent proof of the [earlier variable-bit exclusion](five-pair-variable-bit-exclusion.md), not an additional palette orbit. The earlier labels `1,2,3,4,5,6` map to `5,6,2,1,4,3`, respectively, in the canonical profile 243583. Entry 9 excludes the distinct, previously unresolved profile 245691.
