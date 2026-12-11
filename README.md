@@ -64,6 +64,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 30. [No proper selector across an open two-parameter rhombus of hexagonal covers](skew-hex-phase-rhombus-no-selector.md). With two stocks fixed and the third shifted by the prescribed phase, exact unit-distance contradictions exclude all pointwise and weak measurable selectors, not just periodic ones. [Fixed-phase proof](skew-three-stock-no-selector.md) · [Exact integer checks for the fixed phase](verify_skew_three_stock_no_selector.py).
 
+31. [Smooth two-group unit-equilateral avoidance is zebra-like](c1-macro-zebra-classification.md). A global embedded two-sided $C^1$ interface avoiding monochromatic unit equilateral triangles consists of alternating translates of one periodic graph. A three-label refinement of each group is still required for a proper six-coloring.
+
 **Status update (11 December).** The status of 245691 in the historical 10 December entries 29 and 38 is superseded by the [full exclusion](five-pair-245691-full-exclusion.md) in today's entry 9. This does not exclude 90111.
 
 **Profile identity.** Entry 10 gives an independent proof of the [earlier variable-bit exclusion](five-pair-variable-bit-exclusion.md), not an additional palette orbit. The earlier labels `1,2,3,4,5,6` map to `5,6,2,1,4,3`, respectively, in the canonical profile 243583. Entry 9 excludes the distinct, previously unresolved profile 245691.
