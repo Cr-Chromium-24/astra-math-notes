@@ -66,6 +66,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 31. [Smooth two-group unit-equilateral avoidance is zebra-like](c1-macro-zebra-classification.md). A global embedded two-sided $C^1$ interface avoiding monochromatic unit equilateral triangles consists of alternating translates of one periodic graph. A three-label refinement of each group is still required for a proper six-coloring.
 
+32. [No three-color refinement of any smooth zebra macro](all-c1-zebra-no-three-refinement.md). Neither alternating band union is ordinarily three-colorable at unit distance, including the maximal amplitude and slope case. Together with entry 31, this rules out global genuinely two-sided regular interfaces for a complementary three-hue split that forbids unit equilateral triangles wholly within either group. [Continuous lift and strict-slope argument](strict-slope-wavy-zebra-no-three-refinement.md).
+
+33. [Excluding the skew cover even with arbitrarily labeled third-layer tiles](skew-arbitrary-c-tiles-forced-period.md). For fixed first and second layers and an explicit open phase neighborhood, local unit edges force the already excluded label pattern tile by tile, without any periodicity assumption on third-layer labels or on the selector. [Exact replay](verify_skew_arbitrary_C_tiles.js).
+
 **Status update (11 December).** The status of 245691 in the historical 10 December entries 29 and 38 is superseded by the [full exclusion](five-pair-245691-full-exclusion.md) in today's entry 9. This does not exclude 90111.
 
 **Profile identity.** Entry 10 gives an independent proof of the [earlier variable-bit exclusion](five-pair-variable-bit-exclusion.md), not an additional palette orbit. The earlier labels `1,2,3,4,5,6` map to `5,6,2,1,4,3`, respectively, in the canonical profile 243583. Entry 9 excludes the distinct, previously unresolved profile 245691.
