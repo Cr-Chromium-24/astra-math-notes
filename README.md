@@ -78,6 +78,12 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 37. [A four-plus-two skew model has just one remaining matching type](skew-four-two-forced-c-graph.md). Seven of nine candidate matchings fail on an explicit phase neighborhood; the remaining equivalent pair fixes the last layer's labels up to hue exchange, but a selector is not known. The [underlying open two-layer region](skew-c-free-backbone-and-directed-cut.md) has its own complete classification. [Geometry replay](verify_skew_c_free_backbone.js) · [Forced contacts replay](verify_skew_four_two_forced_c_edges.js).
 
+38. [The full triangle-palette profile 131064 is impossible](131064-full-rail-profile-exclusion.md). Two isolated wheel words and the geometry of the intervening rails exclude the entire allowed list without additional marked restrictions, for ordinary as well as weak measurable colorings. [Exact pinwheel replay](verify_131064_five_guard_pinwheel.js).
+
+39. [The skew same-four-plus-two family admits no proper selector](skew-four-two-full-exclusion.md). A connected bipartite unit graph forces opposite labels where two unary shadows force the same label, closing the last relative matching from entry 37 throughout the stated phase neighborhood. [Exact unary-shadow replay](verify_skew_four_two_full_exclusion.js).
+
+**Later clarification (11 December).** Entry 37 records the earlier stage: the last matching left open there is excluded in [entry 39](skew-four-two-full-exclusion.md).
+
 **Status update (11 December).** The status of 245691 in the historical 10 December entries 29 and 38 is superseded by the [full exclusion](five-pair-245691-full-exclusion.md) in today's entry 9. This does not exclude 90111.
 
 **Profile identity.** Entry 10 gives an independent proof of the [earlier variable-bit exclusion](five-pair-variable-bit-exclusion.md), not an additional palette orbit. The earlier labels `1,2,3,4,5,6` map to `5,6,2,1,4,3`, respectively, in the canonical profile 243583. Entry 9 excludes the distinct, previously unresolved profile 245691.
