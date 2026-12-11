@@ -115,6 +115,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 57. [No circular component contained in the binary boundary](no-binary-boundary-circle.md). A regular-open binary partition avoiding monochromatic unit triangles cannot have a full circle of any positive radius in its boundary.
 58. [Three co-row hex stocks with unrestricted third-layer labels](detuned-hex-corow-arbitrary-c.md). The whole positive-width co-row family is excluded even with arbitrary nonperiodic third-layer labels, and the exclusion persists locally under independent transverse shifts.
 
+59. [Hard diamond bases and six monochromatic triangles](241500-hard-diamonds-six-mono-triangles.md). In profile 241500, every open disk of radius greater than $1+\sqrt3$ must contain a side-$\sqrt3$ monochromatic triangle in each fine hue.
+60. [A coarse odd-cycle trigger and a closed straight-rail carrier](131064-coarse-odd-cycle-and-rail-carrier.md) ([odd-cycle replay](verify_131064_coarse_odd_cycle_trigger.js), [rail-carrier replay](verify_131064_coarse9_rail_carrier.js)). An exact 63-site marked gadget forces an activation; straight-rail propagation alone admits a full carrier colouring which a separate diameter constraint rejects.
+61. [A non-co-row hex family with unrestricted third-layer labels](detuned-hex-transverse-central-large-exclusion.md) ([exact replay](verify_detuned_hex_transverse_central.py)). The central transverse family for $7/10\le\epsilon<1$ and a neighborhood of each of its phases admit no six-label selector.
+
 **Later clarification (11 December).** [Entry 48](arbitrary-measurable-binary-nae-genuine-opens.md) removes the period assumption from the genuine-open step of entry 44. The exact stripe classification continues to require a common unit period.
 
 **Later clarification (11 December).** Entry 43 handles a five-hue primary union; [entry 47](skew-union-six-two-c-full-exclusion.md) completes the obstruction for every primary union with at most two C hues in the same geometry.
