@@ -38,6 +38,12 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 78. [Two further exact low-shift shadow rules](detuned-hex-low-non-aligned-primary-shadows.md) ([exact replay](verify_detuned_hex_low_non_aligned.py)). The two rules exclude eight further matchings, leaving 11 of 26 in the same template. They constrain actual third-stock tiles without assuming periodicity.
 
+79. [Exceptional angular rotors and parallel-shell synchronization](paired-rainbow-exceptional-ghost-rotors.md). Fully nongenuine angular charts alternate two support lists; a genuine partial fixture with a complete inherited circle around a pure singleton center shows the limit of local propagation.
+
+80. [Full circles propagate at exact three-support and some four-support contacts](paired-rainbow-exact-three-shadow-propagation.md). A unit neighbor supporting the third literal forces the remaining axis around an exact three-support contact. An equal-sign four-support variant also forces a whole outside-axis circle under both outside-literal hypotheses.
+
+81. [The 2345 low-shift matching fails throughout the interval](detuned-hex-low-2345-ribbon-gate.md). An exact binary ribbon and unit gate rule out this matching even for arbitrary third-stock labels and a nonperiodic selector. This brings the low-central count to 16 of 26 ruled out.
+
 ## Results · 11 December 2026
 
 1. [A marked monochromatic wheel is forced in triangle profile 245691](five-pair-245691-global-marked-mono-wheel.md). Without any regularity assumption, a six-centered unit wheel with a five on its rim must have a monochromatic alternating rim triangle somewhere. A finite exact implication follows by compactness. [Pair-product transfer](five-pair-245691-hard-center-mono-wheel-transfer.md) · [Local variational proof](five-pair-245691-variational-local-mono-exclusion.md).
