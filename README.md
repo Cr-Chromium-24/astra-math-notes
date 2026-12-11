@@ -98,6 +98,16 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 47. [The fixed skew hexagon model admits no two-tone third layer](skew-union-six-two-c-full-exclusion.md). The last primary palette union, using all six hues, is now excluded as well throughout the certified phase neighborhood. [Finite row replay](verify-skew-union-six-regular-rows.js) · [Terminal geometry replay](verify-skew-union-six-terminal.js).
 
+48. [Binary unit-triangle avoidance gives genuine open regions without a period](arbitrary-measurable-binary-nae-genuine-opens.md). Any measurable two-way macro partition with no monochromatic unit triangles almost everywhere agrees almost everywhere with disjoint regular-open regions; no periodicity or boundary regularity is assumed.
+
+49. [Unit-triangle avoidance gives uniform macro seed balls](binary-nae-uniform-macro-balls.md). Small triangle defect in a radius-four disk forces a ball of each macro in the central unit disk with proportionally small wrong-label area, for universal existential constants.
+
+50. [Four shared primary hues cannot be repaired by a three-hue C stock](skew-common-four-three-c-exclusion.md). For the fixed six-hue universe and original skew phase neighborhood, the third layer still fails with any three hues and nonperiodic tile choices. [Exact probe replay](verify-skew-common-four-three-c.js).
+
+51. [Shifting a primary hexagon stock changes the exact forced-hole graph](detuned-hex-forced-hole-graph.md). Across all C phases covering the primary holes in the stated one-parameter geometry, the graph changes at explicit displacement thresholds from the triangular lattice to the king grid and requires four rather than three C hues. This classifies only the forced holes.
+
+**Later clarification (11 December).** [Entry 48](arbitrary-measurable-binary-nae-genuine-opens.md) removes the period assumption from the genuine-open step of entry 44. The exact stripe classification continues to require a common unit period.
+
 **Later clarification (11 December).** Entry 43 handles a five-hue primary union; [entry 47](skew-union-six-two-c-full-exclusion.md) completes the obstruction for every primary union with at most two C hues in the same geometry.
 
 **Later clarification (11 December).** Entry 37 records the earlier stage: the last matching left open there is excluded in [entry 39](skew-four-two-full-exclusion.md).
