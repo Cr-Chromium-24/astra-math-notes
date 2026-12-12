@@ -143,6 +143,19 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 149. [A matching nine-cell coloring](lens-threshold-sharp.md). An explicit coloring settles the three-color threshold of the auxiliary lens graph, not that of the plane.
 150. [The exact two-crescent threshold for three separate component connections](two-crescent-lens.md). The same bound holds for intersections of three fixed hue components, even if the intersection is disconnected.
 
+151. [A compulsory pentagon with a four-valent corner](pentagon-four.md). Six hues force a positive density of pentagons with a four-valent corner. [Verifier](verify_pentagon_four.js)
+152. [A fan obstruction to all-pentagonal tilings](pentagon-fans.md). Even with unit-length chords, a separated tiling of pentagons alone requires seven hues. [Verifier](verify_pentagon_fans.js)
+153. [A positive density of unit-length edge chords](short-edge-mixed.md). Six hues force a positive density of unit chords whose endpoints share a third hue. [Verifier](verify_short_edge_mixed.js)
+154. [A density obstruction for low-valence tilings](mixed-low-valence.md). Six hues force a positive density of junctions of valence at least five. [Verifier](verify_mixed_low_valence.js)
+155. [Forced rhombi at pentavalent junctions](pentavalent-rhombi.md). Each five-way junction has two short spokes in forced rhombi.
+156. [No six-valent junction in a six-hue separated tiling](sixvalent-disk.md). A disk-and-exterior-fan calculation removes valence six. [Verifier](verify_sixvalent_disk.js)
+157. [Pentavalent face excess](pentavalent-face-excess.md). Pentagons and higher-valence long neighbors must offset any adjacent triangle.
+158. [Pentagons must outnumber triangles by positive density](pentagon-surplus.md). The pentagon surplus is forced even by nonperiodic tilings and labels.
+159. [Pentavalent exterior collars](pentavalent-collars.md). The local collar can be normalized without merging away ordinary contact pockets.
+160. [At least two long tips at a five-way junction are nontrivalent](pentavalent-long-tips.md). The exact local fan screen excludes fewer than two long neighbors of valence four or five. [Verifier](verify_pentavalent_long_tips.js)
+161. [Five-way junctions force nearby quadrangles](pentavalent-needs-quad.md). Six hues force quadrangles of positive density. [Verifier](verify_pentavalent_needs_quad.js)
+162. [Triangles cannot touch five-way junctions](pentavalent-no-triangle.md). An exact perimeter and exterior-fan screen rules out triangles incident to a five-way junction. [Verifier](verify_pentavalent_no_triangle.js)
+
 ## Results · 11 December 2026
 
 1. [A marked monochromatic wheel is forced in triangle profile 245691](five-pair-245691-global-marked-mono-wheel.md). Without any regularity assumption, a six-centered unit wheel with a five on its rim must have a monochromatic alternating rim triangle somewhere. A finite exact implication follows by compactness. [Pair-product transfer](five-pair-245691-hard-center-mono-wheel-transfer.md) · [Local variational proof](five-pair-245691-variational-local-mono-exclusion.md).
