@@ -106,6 +106,11 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 117. [The exact-fifteen orbit census](fifteen-palette-frontier.md) ([replay](verify_fifteen_palette_frontier.js)). The pinned census reduces 43 orbits to six before the separate exclusions of 245725 and 98299.
 118. [Four candidates for a fifteen-palette plane six-colouring](four-fifteen-palette-candidates.md). Combining the census with both exclusions leaves four orbits, accounting for 1,020 labeled lists. None is known to be realizable.
 
+119. [A contact incidence circuit on an indispensable component](indispensable-component-incidence-cycle.md). When the robust cycle locus is finite, an indispensable component needs a circuit through genuinely connected contact sets.
+120. [The fifteen-palette profile 245630 is impossible](245630-full-exclusion.md) ([replay](verify_245630_full_exclusion.js)). The tangent-sector constraint and the contact incidence circuit exclude all residual states.
+121. [The fifteen-palette profile 241535 is impossible](241535-full-exclusion.md) ([replay](verify_241535_full_exclusion.js)). Exact six-step walk tests and reciprocal endpoint constraints eliminate the possible incidence circuits.
+122. [Two candidates for a fifteen-palette plane six-colouring](two-fifteen-palette-candidates.md). Only two orbits, totaling 540 labeled lists, remain for exactly fifteen realized palettes. Neither is known to be realizable.
+
 ## Results · 11 December 2026
 
 1. [A marked monochromatic wheel is forced in triangle profile 245691](five-pair-245691-global-marked-mono-wheel.md). Without any regularity assumption, a six-centered unit wheel with a five on its rim must have a monochromatic alternating rim triangle somewhere. A finite exact implication follows by compactness. [Pair-product transfer](five-pair-245691-hard-center-mono-wheel-transfer.md) · [Local variational proof](five-pair-245691-variational-local-mono-exclusion.md).
