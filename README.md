@@ -2,6 +2,22 @@
 
 Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra. These are working manuscripts, not peer-reviewed publications. The results, proofs, and computational checks are available for independent review.
 
+## Results · 13 December 2026
+
+1. [The unit pair can be required to share a supported hue](shared-hue-unit-pair.md). Every proper dense-open six-hue sample has a unit pair of robust cycle sites that share a closed-support label.
+2. [Two robust cycle sites at unit distance, with no finiteness assumption](unrestricted-unit-pair.md). A finite-window class construction forces a unit pair of robust cycle sites without any local-finiteness assumption.
+3. [High-support centers force unit cycle sites without a finiteness assumption](unrestricted-unit-cycle-gaps.md). Four supported hues force at least three unit cycle neighbors, and five or six force at least six.
+4. [A three-hue annulus law and counts of distinct cycle sites](unrestricted-three-hue-annulus.md). A clear unit rim at a triple-support center has literal degree three modulo six and at least five cycle sites on each side.
+5. [A complementary-triple gap without through-contacts](unrestricted-complementary-gap.md). A clear-rim triple center cannot be less than two units from a robust cycle site of complementary type.
+6. [Complementary three-way contacts force a common unit cycle site](complementary-through-contacts.md). For complementary through-contact triples, both common unit-circle intersections have at least four supports and one is a robust cycle site.
+7. [Equal supported triples cannot recur across the outer part of a unit disk](equal-triple-outer-gap.md). Two clear-rim centers with the same triple cannot be separated by a distance in the outer part of the unit disk.
+8. [The degree changes sign between distances one and two](equal-triple-degree-sign.md). Equal triples at distances between one and two have opposite angular degrees.
+9. [Three separated groups of transitions for every complementary pair](three-transition-groups.md). Any complementary label pair needs at least three short-arc groups of genuine component transitions.
+10. [A graph of degree at most three cannot carry planar parity by short faces](cubic-short-face-parity.md). A spatial graph of maximum degree three cannot realize nonzero planar parity with a locally finite boundary-free family of triangle and square faces.
+11. [Charged neighbors of a high-support point](high-support-unit-neighbors.md). Local finiteness strengthens the charged-neighbor count and forces a regular hexagon in an equality case.
+12. [Three remaining hues force a literal circulation of size at least three](three-hue-lifted-degree.md). The three-color degree law forces separated component groups on every used outside hue.
+13. [Repeated colors in a short lifted cycle, and a full-disk barrier](short-lifted-cycle-barrier.md). A six-colored finite disk demonstrates why a seven-component winding cycle need not use seven colors.
+
 ## Results · 12 December 2026
 
 62. [Both cross matchings and the twelve compulsory palettes](common-matching-both-cross-matchings.md). A two-edge common link forces both cross matchings; every strict subprofile of 241500 is impossible.
