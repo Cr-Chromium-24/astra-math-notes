@@ -220,6 +220,30 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 221. [Robust cycle sites meet every disk of radius $1/\sqrt3$](robust-cycle-disk-width.md). A closed disk of radius $1/\sqrt3$ contains a robust cycle site in every dense-open proper sample.
 222. [A nonzero component-lifted circulation on every sufficiently large disk](component-lifted-circulation.md). If cycle sites are locally finite, a unit disk forces a directed cycle of at least seven connected components; these are not necessarily distinct hues.
 
+223. [Seven remaining candidates with exactly sixteen unit-equilateral palettes](seven-sixteen-palette-candidates.md). After eight additional exclusions, 7 of the 21 original relabeling types remain, accounting for 1,695 labeled lists.
+224. [The sixteen-palette frontier: a census with common-contact lists](sixteen-palette-frontier.md). Independent rooted-link and continuum checks and the older 261111 exclusion leave fifteen initial possibilities. [Exact verifier](verify-sixteen-palette-frontier.js).
+225. [The far-arc obstruction in a unit crescent](unit-crescent-obstruction.md). A unit-pair crescent with too few complementary palettes forces a connected monochromatic arc of diameter greater than one.
+226. [At most one center alternating its own hue in a component](own-alternator-component.md). A connected hue component can contain at most one center of an angular alternator of that same hue.
+227. [Two paired robust contacts in every fully witnessed component](two-paired-robust-contacts.md). Opposite signed changes on a contour yield two paired robust contacts in one fully witnessed component.
+228. [A projected guard forces a paired literal transition](projected-guard-paired-transition.md). A projected unit-rim winding gives distinct endpoints joined by the same literal two-hue continuum.
+229. [Exclusion of the sixteen-palette list 122879](122879-full-exclusion.md). The exact omitted-palette pattern 122879 is impossible even for ordinary nonmeasurable colorings.
+230. [Exclusion of the sixteen-palette list 243711](243711-full-exclusion.md). The exact omitted-palette pattern 243711 is impossible even for ordinary nonmeasurable colorings.
+231. [Exclusion of the sixteen-palette list 229359](229359-full-exclusion.md). Paired connected contacts and alternating marks make the residual pattern impossible.
+232. [Exclusion of the sixteen-palette list 245743](245743-full-exclusion.md). Reciprocal unit contacts and the alternative mark patterns produce a contradiction.
+233. [Exclusion of the sixteen-palette list 261117](261117-full-exclusion.md). A projected paired guard transition and own-hue alternation rule out the pattern.
+234. [A charged terminal dichotomy for the sixteen-palette list 131067](131067-terminal-types.md). The projected rim selects a charged pair with a short finite list of possible local configurations. [Exact verifier](verify-131067-terminal-types.js).
+235. [Exclusion of the sixteen-palette list 131067](131067-full-exclusion.md). The two opposite terminal cones force incompatible circular arc contacts.
+236. [Integer turn fields and marked tangent propagation in 520157](520157-turn-fields.md). A tetrahedral projection organizes charged sites into integer square fields and constrains their tangent directions. [Exact verifier](verify-520157-turn-fields.js).
+237. [Four forbidden triangles on a tetrahedron exclude 520157](520157-full-exclusion.md). The three types of tangencies would pair three diameters with no fixed point. [Exact verifier](verify-520157-full-exclusion.js).
+238. [Core-cycle local finiteness survives adding the closing edge of the square](245695-core-local.md). Adding the closing edge preserves local finiteness of robust through-core cycle sites. [Exact verifier](verify-245695-core-local.js).
+239. [A hand opening for 245695 in the 98047-plus-456 coordinates](245695-active-start.md). A paired transition yields an active seam on one of the two carrying hues.
+240. [Strict active-seam length in 245695](245695-strict.md). Closed witness minima and the angular screen make every active seam strictly shorter than sixty degrees. [Exact verifier](verify-245695-strict.js).
+241. [Charged centers, polar exclusion and uniform three-active charts in 245695](245695-charged-polar.md). The two charged rays exclude mixed three-active words even when the projected slot conceals a third hue.
+242. [No saturated charged center in 245695](245695-charged-nonsaturation.md). Seam triples and endpoint alternator packing exclude saturation at a signed carrier. [Exact verifier](verify-245695-charged-nonsaturation.js).
+243. [No three active slots at a signed carrier in 245695](245695-charged-three.md). The paired chart test rules out three active slots at a signed carrier. [Exact verifier](verify-245695-charged-three.js).
+244. [Signed succession and the seventeen arrival rows in 245695](245695-signed-arrivals.md). Every signed arrival has a successor, and the signed cut tests leave exactly seventeen allowed arrival states. [Exact verifier](verify-245695-signed-arrivals.js).
+245. [Excluding 245695: the arrival endgame](245695-endgame.md). The remaining signed arrival graph requires a balanced patch forbidden by the local transition rules. [Exact verifier](verify-245695-endgame.js).
+
 ## Results · 11 December 2026
 
 1. [A marked monochromatic wheel is forced in triangle profile 245691](five-pair-245691-global-marked-mono-wheel.md). Without any regularity assumption, a six-centered unit wheel with a five on its rim must have a monochromatic alternating rim triangle somewhere. A finite exact implication follows by compactness. [Pair-product transfer](five-pair-245691-hard-center-mono-wheel-transfer.md) · [Local variational proof](five-pair-245691-variational-local-mono-exclusion.md).
