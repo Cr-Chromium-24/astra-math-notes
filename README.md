@@ -18,6 +18,29 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 12. [Three remaining hues force a literal circulation of size at least three](three-hue-lifted-degree.md). The three-color degree law forces separated component groups on every used outside hue.
 13. [Repeated colors in a short lifted cycle, and a full-disk barrier](short-lifted-cycle-barrier.md). A six-colored finite disk demonstrates why a seven-component winding cycle need not use seven colors.
 
+14. [Four remaining candidates with exactly sixteen unit-equilateral palettes](four-sixteen-palette-candidates.md). Three more exclusions leave four relabeling types, or 1,125 labeled lists, at the still-unchanged lower bound of sixteen.
+15. [Exclusion of the sixteen-palette list 245758](245758-full-exclusion.md). Signed paired contacts are incompatible with the remaining low-support split-profile terminal states.
+16. [Isolating all robust cycles in the split list 245758](245758-local.md). An angular screen gives local finiteness of robust cycles in all six hues of the split profile. [Exact verifier](verify-245758-local.js).
+17. [No six-label center in the split list 245758](245758-no-six.md). Every possible six-supported angular switch is excluded, including those on tree charts. [Exact verifier](verify-245758-no-six.js).
+18. [In 245758, a cycle site supports at most four hues](245758-no-five-cycle.md). Synchronized endpoint responses rule out five-supported robust cycle sites. [Exact verifier](verify-245758-no-five-cycle.js).
+19. [Literal seam ends without a nontrivial center component](two-sided-literal-endpoints.md). A literal seam has signed ends even when the center has no nontrivial component of either hue.
+20. [The symmetric pentagon: exclusion of 245631](245631-full-exclusion.md). Two paired partners of the remaining pentagon force incompatible unit-circle side constraints.
+21. [A two-circle bypass forces nonzero literal charges](two-circle-bypass.md). A path switching between two genuine-centered circles detects a literal charge using only local finiteness for its own edge.
+22. [The second equilateral apex strengthens an angular row](outside-apex-row.md). The reflected equilateral apex yields a stronger local compatibility test for ordered angular slots.
+23. [A two-palette crescent rigidity lemma and the 241663 chord obstruction](241663-crescent.md). With only two residual palettes, a unit crescent forces an obstruction to a unit pair in a common hub-leaf component.
+24. [The windmill: exclusion of 241663](241663-full-exclusion.md). Thin signed succession reduces to one seam type whose opposite end is incompatible with every remaining state.
+25. [A guard transition and five witnesses in the windmill 241663](241663-active-start.md). A guard projection yields a paired literal transition and the hub’s closed unit witnesses.
+26. [Large components and signed starts in 241663](241663-component-lifts.md). A large-component construction isolates the signed hub transitions without global cycle finiteness.
+27. [Angular tests for a signed hub pair in 241663](241663-hub-activation.md). Angular row constraints and signed cones control the two ends of a hub bridge.
+28. [The two angular defects of a signed windmill square are on opposite sides](241663-square-strip.md). A signed square permits defects in two opposite angular sectors only.
+29. [A unit gap with one missing angular sector on one circle](one-sector-alternator-unit-gap.md). The unit separation rule still holds for a single alternating-hue defect sector of angular length sixty degrees.
+30. [Two signed windmill squares cannot be paired](241663-no-paired-squares.md). Two square-type signed bridge ends cannot share the specified hub components.
+31. [Signed contacts from a clear rim with only large-component isolation](large-component-charge-transfer.md). A clear rim transfers signed contacts using isolation only on sufficiently large components.
+32. [Paired literal cycle sites from one active pair arc, without a local finiteness assumption](one-component-literal-pair.md). One nontrivial center component suffices to obtain paired literal cycle sites along an active common arc.
+33. [Literal endpoint charge on large components without global cycle finiteness](large-component-literal-endpoint-charge.md). Large-component isolation gives exact signed seam endpoints without imposing global cycle finiteness.
+34. [The 22 thin windmill graphs and indefinite succession](241663-thin-nodes.md). Exact local constraints reduce thin signed windmill sites to 22 graph types and give successor existence. [Exact verifier](verify-241663-thin-nodes.js).
+35. [Opposite J slots are impossible on an unmarked windmill chart](241663-antipodal-J.md). The remaining paired charts rule out opposite secondary slots in an unmarked windmill chart.
+
 ## Results · 12 December 2026
 
 62. [Both cross matchings and the twelve compulsory palettes](common-matching-both-cross-matchings.md). A two-edge common link forces both cross matchings; every strict subprofile of 241500 is impossible.
