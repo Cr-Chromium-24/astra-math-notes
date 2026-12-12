@@ -179,6 +179,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 183. [Local synchronization of crossed seam centers](81919-crossed-synchronization.md). Crossed angular words synchronize along each active arrow. [Verifier](verify-81919-crossed-synchronization.js)
 184. [No regular crossed patch in 81919](81919-no-regular-patch.md). Polynomial packing forces a regular patch, but its tangent signs contradict each other.
 
+185. [Seven hues for separated face-to-face Jordan tilings](pentavalent-stitches-independent.md). A complete five-valent exclusion combines with the six-valent and low-valence results; both metric inequalities may be non-strict. [Verifier](verify_pentavalent_stitches_independent.js)
+186. [A near lattice period makes a monochromatic orbit too sparse](near-lattice-orbit.md). A short period forces density strictly below one sixth; combined with the separated result it excludes common-lattice six-hue tilings with one orbit per hue.
+187. [Seven hues for separated Jordan tilings with arbitrary contacts](disconnected-contacts.md). A topological reduction handles even disconnected and isolated tile contacts, without assuming a finite-map structure or strict metric inequalities.
+
 ## Results · 11 December 2026
 
 1. [A marked monochromatic wheel is forced in triangle profile 245691](five-pair-245691-global-marked-mono-wheel.md). Without any regularity assumption, a six-centered unit wheel with a five on its rim must have a monochromatic alternating rim triangle somewhere. A finite exact implication follows by compactness. [Pair-product transfer](five-pair-245691-hard-center-mono-wheel-transfer.md) · [Local variational proof](five-pair-245691-variational-local-mono-exclusion.md).
