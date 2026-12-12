@@ -130,6 +130,19 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 137. [Ordinary-color tests for separation](trivalent-density-ordinary.md). Tile area, inradius, or parallel diameter hypotheses turn the separated bound into a restriction on ordinary open-face colorings.
 138. [Eleven tiles per trivalent junction](eleven-tiles-per-trivalent.md). Six hues in this class require $F_R\le11V_{3,R}+O(R)$, or $F\le11V_3$ per geometric period, even for aperiodic labels.
 
+139. [An integral height on a tricolor guard shadow](guard-shadow-integer-lift.md). A moving unit link transports an integral height through three-hue local charts.
+140. [A closed-walk test for guard components](guard-component-holonomy.md). The winding and signed marked steps of any closed walk must obey an exact inequality.
+141. [An exact three-color criterion for marked-apex unit links](guard-graph-three-criterion.md). Ordinary and Borel three-colorability are equivalent to the closed-walk inequalities.
+142. [The sharp threshold for a marked guard disk](guard-disk-graph-sharp.md). The projected link graph is three-colorable exactly up to guard radius $0.2701486\ldots$.
+143. [Three-colorability of ordinary open annuli](three-color-annuli.md). Any three-colorable open annulus admits a cyclic coloring by equal radial sectors.
+144. [Integer periods and a binary formulation of plane six-colorability](moving-edge-periods.md). An open tricolor region is characterized by spatial loop periods and moving-edge charges.
+145. [A diameter bound from a single tricolor crescent](three-hue-crescent-diameter.md). A moving unit triangle gives an initial bound for intersections of three hue components.
+146. [The square-and-cut bound for a shared continuum](three-hue-square-cut.md). An oriented unit square and a radial cut lower the common-continuum bound.
+147. [The two-crescent diameter bound](two-crescent-diameter.md). A reflected closed walk passes the square obstruction to three separately connected hue components.
+148. [The inner-lens rotation threshold](three-hue-lens.md). A connected set common to three closures has diameter at most $0.6301192196\ldots$.
+149. [A matching nine-cell coloring](lens-threshold-sharp.md). An explicit coloring settles the three-color threshold of the auxiliary lens graph, not that of the plane.
+150. [The exact two-crescent threshold for three separate component connections](two-crescent-lens.md). The same bound holds for intersections of three fixed hue components, even if the intersection is disconnected.
+
 ## Results · 11 December 2026
 
 1. [A marked monochromatic wheel is forced in triangle profile 245691](five-pair-245691-global-marked-mono-wheel.md). Without any regularity assumption, a six-centered unit wheel with a five on its rim must have a monochromatic alternating rim triangle somewhere. A finite exact implication follows by compactness. [Pair-product transfer](five-pair-245691-hard-center-mono-wheel-transfer.md) · [Local variational proof](five-pair-245691-variational-local-mono-exclusion.md).
