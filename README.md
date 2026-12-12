@@ -98,6 +98,14 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 110. [The fifteen-face profile 131065 is impossible](131065-full-exclusion.md) ([replay](verify_131065_full_exclusion.js)). Two distinct forced cycle points yield incompatible unit circles within a diameter-one component.
 111. [The fifteen-face profile 229357 is impossible](229357-full-exclusion.md) ([replay](verify_229357_full_exclusion.js)). A required cycle through hue 1 has no allowable local two-direction state.
 
+112. [A unit gap for one alternating hue](one-alternating-hue-unit-gap.md). Two centers carrying the same alternating hue must be separated by at least one.
+113. [Five fifteen-palette profiles fail the clique-list tests](five-fifteen-clique-exclusions.md) ([replay](verify_five_fifteen_clique_exclusions.js)). The exact replay excludes 90111, 98175, 229087, 98287 and 98301.
+114. [The fifteen-palette profile 245725 is impossible](245725-full-exclusion.md) ([replay](verify_245725_full_exclusion.js)). Componentwise parity excludes every local robust cycle through hue 6.
+115. [Two grouped guard changes on an indispensable component](two-grouped-guard-changes.md). A guarded contour needs two distinct switch points even when the cycle locus is infinite.
+116. [The fifteen-palette profile 98299 is impossible](98299-grouped-guard-exclusion.md) ([replay](verify_98299_grouped_guard_exclusion.js)). Two necessary guard changes violate the alternating-hue gap or the exact unit-contact obstruction.
+117. [The exact-fifteen orbit census](fifteen-palette-frontier.md) ([replay](verify_fifteen_palette_frontier.js)). The pinned census reduces 43 orbits to six before the separate exclusions of 245725 and 98299.
+118. [Four candidates for a fifteen-palette plane six-colouring](four-fifteen-palette-candidates.md). Combining the census with both exclusions leaves four orbits, accounting for 1,020 labeled lists. None is known to be realizable.
+
 ## Results · 11 December 2026
 
 1. [A marked monochromatic wheel is forced in triangle profile 245691](five-pair-245691-global-marked-mono-wheel.md). Without any regularity assumption, a six-centered unit wheel with a five on its rim must have a monochromatic alternating rim triangle somewhere. A finite exact implication follows by compactness. [Pair-product transfer](five-pair-245691-hard-center-mono-wheel-transfer.md) · [Local variational proof](five-pair-245691-variational-local-mono-exclusion.md).
