@@ -72,6 +72,24 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 95. [Any proper six-colouring needs at least fourteen unit-triangle palettes](at-least-fourteen-triangle-palettes.md) ([exact replay](verify_at_least_fourteen_triangle_palettes.js)). All four thirteen-face possibilities fail. This is a necessary condition on any proper six-colouring, not a decision between six and seven.
 
+96. [A missing split constrains robust support cycles](missing-split-side-obstruction.md). A common continuum of one whole missing binary side is impossible. The examples also give alternate proofs of previously excluded profiles.
+
+97. [Reciprocal switch obstructions for 229101 and 98285](reciprocal-switch-profiles-229101-98285.md). Both entire allowed profiles fail; the proof passes from a forced alternating rim to incompatible neighboring switches.
+
+98. [The 98297 reciprocal-carrier obstruction](98297-reciprocal-carriers.md) ([replay](verify_98297_reciprocal_carriers.js)). Its alternating switch states force same-carrier circles at separation $\sqrt3$.
+
+99. [The full 241534 profile is impossible](241534-full-exclusion.md) ([replay](verify_241534_full_exclusion.js)). Translated triangle tests and reciprocal-arc conditions reduce all remaining cyclic states to the same-axis circle veto.
+
+100. [The fourteen-palette frontier census](fourteen-palette-frontier.md) ([replay](verify_fourteen_palette_frontier.js)). The necessary combinatorial tests and exact profile exclusions reduce 17 canonical candidates to four.
+
+101. [Three one-split fourteen-palette profiles fail](one-split-reciprocal-exclusions.md) ([replay](verify_one_split_reciprocal_exclusions.js)). In 81887, 90047 and 98043 no ordered pair of neighboring switch states satisfies both directed conditions.
+
+102. [Three circles cannot share one alternating hue](three-circles-one-alternating-hue.md). Rotation of transverse unit contacts makes the other two phases agree and yields the two-circle contradiction at separation $\sqrt3$.
+
+103. [The last fourteen-palette profile 241503 is impossible](241503-full-exclusion.md) ([replay](verify_241503_full_exclusion.js)). All 589 cyclic states either fail the local tests or force the three-circle configuration.
+
+104. [Any proper six-colouring needs at least fifteen unit-triangle palettes](at-least-fifteen-triangle-palettes.md). All fourteen-face candidates are excluded; unrestricted six-colourability remains open.
+
 ## Results · 11 December 2026
 
 1. [A marked monochromatic wheel is forced in triangle profile 245691](five-pair-245691-global-marked-mono-wheel.md). Without any regularity assumption, a six-centered unit wheel with a five on its rim must have a monochromatic alternating rim triangle somewhere. A finite exact implication follows by compactness. [Pair-product transfer](five-pair-245691-hard-center-mono-wheel-transfer.md) · [Local variational proof](five-pair-245691-variational-local-mono-exclusion.md).
