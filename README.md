@@ -111,6 +111,18 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 121. [The fifteen-palette profile 241535 is impossible](241535-full-exclusion.md) ([replay](verify_241535_full_exclusion.js)). Exact six-step walk tests and reciprocal endpoint constraints eliminate the possible incidence circuits.
 122. [Two candidates for a fifteen-palette plane six-colouring](two-fifteen-palette-candidates.md). Only two orbits, totaling 540 labeled lists, remain for exactly fifteen realized palettes. Neither is known to be realizable.
 
+123. [Arbitrary convex offers and the necessity of a bending far contact](convex-covers-bending-far-contact.md). Proper same-hue interiors in a convex cover reduce to a polygonal map obstruction.
+124. [Polyarc six-color maps of arbitrary valence would need a unit arc pinned to its own hue](bounded-polyarc-pinned-unit-center.md). With bounded radii, a curved six-color map must retain an original pinned unit arc.
+125. [Double pinning rules out trivalent bounded polyarc maps, even with unit seams](polyarc-double-pin-no-trivalent.md). An original unit seam must have both near and far partners; trivalent bounded-radius maps cannot suffice.
+126. [A four-hue center is necessary in a bounded polyarc six-color map](polyarc-four-hue-center.md). An original double pin requires at least four distinct incident open-face hues.
+127. [A four-hue unit-arc pin in every large window, without a global radius bound](unbounded-polyarc-local-pin.md). The local radius-three input gives a recurring original high pin without a global radius cap.
+128. [Synchronized tangents: a recurring four-hue pin for noncircular maps](synchronized-tangent-noncircles.md). A common finite tangent net preserves the near and far inequalities for curved boundaries.
+129. [An exact normal form for periodic curved six-color maps](periodic-double-pin-normal-form.md). A periodic curvature-splittable example would reduce to straight edges and original double pins.
+130. [A seven-color obstruction for lattice copies of one tile](lattice-tile-separation.md). Arbitrary compact lattice covers of diameter at most one with separated same-hue copies need seven hues.
+131. [A one-tile lattice obstruction at every diameter](one-tile-torus-pin-obstruction.md). A one-face translation quotient cannot accommodate a full unit seam with a high double pin.
+132. [Arbitrary labels in the one-tile curvature theorem](one-tile-displacement-pins.md). The regular single-tile obstruction works for arbitrary labels, not just periodic labels.
+133. [Seven colors are required by two single-tile lattice schemes](one-tile-lattice-summary.md). Two single-tile schemes fail; neither result settles unrestricted six-colorability.
+
 ## Results · 11 December 2026
 
 1. [A marked monochromatic wheel is forced in triangle profile 245691](five-pair-245691-global-marked-mono-wheel.md). Without any regularity assumption, a six-centered unit wheel with a five on its rim must have a monochromatic alternating rim triangle somewhere. A finite exact implication follows by compactness. [Pair-product transfer](five-pair-245691-hard-center-mono-wheel-transfer.md) · [Local variational proof](five-pair-245691-variational-local-mono-exclusion.md).
