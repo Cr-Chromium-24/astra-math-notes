@@ -126,6 +126,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 134. [A second distance gap for a single alternating hue](one-alternating-hue-second-gap.md). Distinct centers sharing the hue are exactly one unit apart or farther than the positive quartic root $\rho\approx1.29663$.
 135. [A guard disk of radius 0.2627 is impossible in either pendant profile](guard-disk-02627.md). Neither of the two remaining fifteen-palette candidates can contain such a monochromatic open disk in the distinguished guard hue.
 
+136. [A trivalent-junction density obstruction for separated tilings](separated-trivalent-density.md). In a face-to-face Jordan tiling, non-strict metric separation and six hues force a positive density of trivalent junctions.
+137. [Ordinary-color tests for separation](trivalent-density-ordinary.md). Tile area, inradius, or parallel diameter hypotheses turn the separated bound into a restriction on ordinary open-face colorings.
+138. [Eleven tiles per trivalent junction](eleven-tiles-per-trivalent.md). Six hues in this class require $F_R\le11V_{3,R}+O(R)$, or $F\le11V_3$ per geometric period, even for aperiodic labels.
+
 ## Results · 11 December 2026
 
 1. [A marked monochromatic wheel is forced in triangle profile 245691](five-pair-245691-global-marked-mono-wheel.md). Without any regularity assumption, a six-centered unit wheel with a five on its rim must have a monochromatic alternating rim triangle somewhere. A finite exact implication follows by compactness. [Pair-product transfer](five-pair-245691-hard-center-mono-wheel-transfer.md) · [Local variational proof](five-pair-245691-variational-local-mono-exclusion.md).
