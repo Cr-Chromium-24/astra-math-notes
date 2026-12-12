@@ -62,6 +62,16 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 90. [Finite terminal-mark barriers and two triangular stocks](coface-finite-veto-limits-and-two-stock-extensions.md) ([exact replay](verify_coface_rainbow_in_55_host.js)). Every union of two translated or rotated unit triangular lattices can realize a prescribed exceptional rainbow triangle under the complementary-rainbow profile; the one-rainbow result here only uses the canonical spindle stocks.
 
+91. [A full circle cannot lie in one closed binary NAE phase](binary-nae-no-closed-sign-circle.md). Exact equilateral apex radii produce arbitrarily fine same-sign radial meshes, contradicting an opposite genuine ball.
+
+92. [Two complementary rainbow palettes do not suffice for any pairing](245724-full-exclusion.md) ([exact replay](verify_245724_full_exclusion.js)). Every perfect matching of the six labels has two distinct, noncomplementary transversal unit-triangle palettes in any hypothetical proper six-colouring.
+
+93. [At least eight complementary splits are occupied](eight-occupied-splits.md) ([exact replay](verify_eight_occupied_splits.js)). Three entirely absent splits would yield one of the excluded profiles 131064 or 245724.
+
+94. [The four remaining thirteen-palette candidates](seven-complementary-blocks.md) ([exact census](verify_seven_complementary_blocks.js)). Combining profile restrictions with the previous rooted tests leaves four canonical thirteen-face candidates.
+
+95. [Any proper six-colouring needs at least fourteen unit-triangle palettes](at-least-fourteen-triangle-palettes.md) ([exact replay](verify_at_least_fourteen_triangle_palettes.js)). All four thirteen-face possibilities fail. This is a necessary condition on any proper six-colouring, not a decision between six and seven.
+
 ## Results · 11 December 2026
 
 1. [A marked monochromatic wheel is forced in triangle profile 245691](five-pair-245691-global-marked-mono-wheel.md). Without any regularity assumption, a six-centered unit wheel with a five on its rim must have a monochromatic alternating rim triangle somewhere. A finite exact implication follows by compactness. [Pair-product transfer](five-pair-245691-hard-center-mono-wheel-transfer.md) · [Local variational proof](five-pair-245691-variational-local-mono-exclusion.md).
