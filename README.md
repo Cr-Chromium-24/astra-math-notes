@@ -54,6 +54,14 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 86. [A 55-site edge veto and finite compiler for profile 131064](131064-one-edge-veto-and-finite-compiler.md) ([exact replay](verify_131064_one_edge_veto.js)). A finite alternative to the earlier rail proof: the marked edge cannot carry labels 1 and 2, and attachment to any genuine non-five-colourable core gives an unmarked profile-restricted obstruction. No explicit non-five core is supplied.
 
+87. [Six hexagonal centers cannot share one short-circle carrier](constant-short-circle-carrier-veto.md). Exact unit-edge maps between 36 short arcs give a phase flip and a contracting return, excluding one common two-literal carrier with no common-support arc.
+
+88. [First-ring carrier reduction in the single-rainbow profile](coface-inherited-short-carrier-reduction.md) ([exact replay](verify_coface_inherited_short_carrier.js)). Around an exact two-full-axis center, the whole inherited hexad would carry alternating outside-axis circles in 241501; this conclusion is not asserted for 245724.
+
+89. [Two full same-axis circles at distance √3 are impossible](two-full-axis-circles-sqrt3-veto.md). Under the no-common-arc support hypothesis, a transverse odd triangle and exact angular propagation give the veto. Together with the first-ring reduction this excludes the exact two-full-axis center in 241501, not the entire profile.
+
+90. [Finite terminal-mark barriers and two triangular stocks](coface-finite-veto-limits-and-two-stock-extensions.md) ([exact replay](verify_coface_rainbow_in_55_host.js)). Every union of two translated or rotated unit triangular lattices can realize a prescribed exceptional rainbow triangle under the complementary-rainbow profile; the one-rainbow result here only uses the canonical spindle stocks.
+
 ## Results · 11 December 2026
 
 1. [A marked monochromatic wheel is forced in triangle profile 245691](five-pair-245691-global-marked-mono-wheel.md). Without any regularity assumption, a six-centered unit wheel with a five on its rim must have a monochromatic alternating rim triangle somewhere. A finite exact implication follows by compactness. [Pair-product transfer](five-pair-245691-hard-center-mono-wheel-transfer.md) · [Local variational proof](five-pair-245691-variational-local-mono-exclusion.md).
