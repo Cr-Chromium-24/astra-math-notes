@@ -156,6 +156,29 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 161. [Five-way junctions force nearby quadrangles](pentavalent-needs-quad.md). Six hues force quadrangles of positive density. [Verifier](verify_pentavalent_needs_quad.js)
 162. [Triangles cannot touch five-way junctions](pentavalent-no-triangle.md). An exact perimeter and exterior-fan screen rules out triangles incident to a five-way junction. [Verifier](verify_pentavalent_no_triangle.js)
 
+163. [Exclusion of the 81919 palette list for ordinary six-colorings](81919-ordinary-exclusion.md). One of the two exact-fifteen candidates is impossible for ordinary real and algebraic colorings.
+164. [A double 1-arc at a literal seam terminal in 81919](81919-double-arc-terminals.md). One genuine guard and a single rim group give an initial centered seam. [Verifier](verify-81919-double-arc-terminals.js)
+165. [Local finiteness across all large components of a hue in 81919](large-component-cycle-packing.md). Cycle sites on large core components are locally finite, including both resonances.
+166. [A common two-hue arc isolates its center in 81919](double-arc-center-isolation.md). Exact double arcs give oppositely signed cones at their centers.
+167. [A double arc ends at two literal cycle sites in 81919](double-arc-literal-endpoints.md). A full contact arc has a literal cycle at each endpoint.
+168. [No full sixty-degree 1j seam at a 1-cycle center in 81919](81919-strict-seam-length.md). A node’s two literal endpoints are strictly less than a unit apart. [Verifier](verify-81919-strict-seam-length.js)
+169. [Geometry of the exceptional two-leaf seam in 81919](81919-two-generation-descent.md). The special two-leaf square still has literal arc endpoints.
+170. [A recursive 1-cycle successor or a square exit in 81919](81919-recursive-successor.md). An outgoing seam supplies a successor or a specific square configuration. [Verifier](verify-81919-recursive-successor.js)
+171. [The square exit is impossible: indefinite common-1 seam succession in 81919](81919-square-exit-impossible.md). The exceptional square cannot occur, so succession is indefinite. [Verifier](verify-81919-square-exit-impossible.js)
+172. [Reciprocal switches for one common alternating hue](reciprocal-switch-single-hue.md). An alternating common hue has matching membership at reciprocal bearings.
+173. [Every through-1 cycle is within one seam step of an alternator in 81919](81919-one-step-alternator-packing.md). A uniform quadratic packing bound holds for all through-1 cycle sites. [Verifier](verify-81919-one-step-alternator-packing.js)
+174. [A uniform distance sign for pairs of seam components](81919-reciprocal-degree.md). Every directed seam has a uniform component-pair distance sign.
+175. [Two incoming signs at an active seam center](81919-incoming-signs.md). Each active site receives at most two incidences, of opposite signs.
+176. [Same-phase alternators are more than √3 apart](same-phase-alternator-gap.md). Identical phases cannot occur at any distance in $(1,\sqrt3]$.
+177. [The full diameter gap for same-phase alternators](same-phase-alternator-diameter.md). The identical-phase forbidden interval extends to every distance strictly between one and two.
+178. [Branching within one step in 81919](81919-branching.md). Binary branching choices arise in at most two steps. [Verifier](verify-81919-branching.js)
+179. [Three-way branching or four crossed sectors in 81919](81919-three-way-or-cross.md). Absent three active slots, every active site has four crossed genuine sectors. [Verifier](verify-81919-three-way-or-cross.js)
+180. [No touching outgoing seams, and at least nine seams at a saturated center (81919)](81919-disjoint-outgoing.md). Outgoing seams are disjoint and saturation would require at least nine seams. [Verifier](verify-81919-disjoint-outgoing.js)
+181. [No saturated active center in 81919](81919-no-saturated.md). No center can have three active slots on every generic chart. [Verifier](verify-81919-no-saturated.js)
+182. [No three-active angular chart in 81919](81919-no-three-active.md). No active center has a single chart with three active slots. [Verifier](verify-81919-no-three-active.js)
+183. [Local synchronization of crossed seam centers](81919-crossed-synchronization.md). Crossed angular words synchronize along each active arrow. [Verifier](verify-81919-crossed-synchronization.js)
+184. [No regular crossed patch in 81919](81919-no-regular-patch.md). Polynomial packing forces a regular patch, but its tangent signs contradict each other.
+
 ## Results · 11 December 2026
 
 1. [A marked monochromatic wheel is forced in triangle profile 245691](five-pair-245691-global-marked-mono-wheel.md). Without any regularity assumption, a six-centered unit wheel with a five on its rim must have a monochromatic alternating rim triangle somewhere. A finite exact implication follows by compactness. [Pair-product transfer](five-pair-245691-hard-center-mono-wheel-transfer.md) · [Local variational proof](five-pair-245691-variational-local-mono-exclusion.md).
