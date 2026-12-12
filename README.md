@@ -215,6 +215,11 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 217. [The marked attachments in 98047](98047-marked-attachments.md). Deleting marked arrivals leaves a nonempty plain graph with pointwise outdegree at least indegree. [Exact verifier](verify-98047-marked-attachments.js).
 218. [The plain arrival graph in 98047 cannot contain a balanced patch](98047-no-plain-patch.md). Packing forces a balanced ball of radius eight, while the exact signed transition rules exclude it. [Exact verifier](verify-98047-no-plain-patch.js).
 
+219. [Regularizing a separated cover by connected open pieces](open-tile-regularization.md). A separated cover by compact closures of connected open pieces needs seven hues; the original boundaries need not be Jordan curves or satisfy any accessibility condition.
+220. [The exterior-unit-disk hull and strict routing along its added arcs](unit-disk-hull.md). Empty unit disks define a diameter-preserving envelope whose added circular arcs allow strict rerouting of another open piece.
+221. [Robust cycle sites meet every disk of radius $1/\sqrt3$](robust-cycle-disk-width.md). A closed disk of radius $1/\sqrt3$ contains a robust cycle site in every dense-open proper sample.
+222. [A nonzero component-lifted circulation on every sufficiently large disk](component-lifted-circulation.md). If cycle sites are locally finite, a unit disk forces a directed cycle of at least seven connected components; these are not necessarily distinct hues.
+
 ## Results · 11 December 2026
 
 1. [A marked monochromatic wheel is forced in triangle profile 245691](five-pair-245691-global-marked-mono-wheel.md). Without any regularity assumption, a six-centered unit wheel with a five on its rim must have a monochromatic alternating rim triangle somewhere. A finite exact implication follows by compactness. [Pair-product transfer](five-pair-245691-hard-center-mono-wheel-transfer.md) · [Local variational proof](five-pair-245691-variational-local-mono-exclusion.md).
