@@ -90,6 +90,14 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 104. [Any proper six-colouring needs at least fifteen unit-triangle palettes](at-least-fifteen-triangle-palettes.md). All fourteen-face candidates are excluded; unrestricted six-colourability remains open.
 
+105. [Every indispensable hue lies on a local robust cycle](every-hue-robust-cycle.md). Planar separation localizes a necessary robust contact cycle to an indispensable component, with no smooth-boundary requirement.
+106. [Two distinct robust cycle points on an indispensable component](two-distinct-cycle-points.md). A component containing a genuine site that sees every other hue at unit distance must contain at least two such points.
+107. [A unit separation gap for full two-literal circles](two-full-circles-unit-gap.md). Transverse unit contacts rule out two distinct centers less than one unit apart for the same two-literal supports.
+108. [Three fifteen-face profiles fail](three-fifteen-face-exclusions.md) ([replay](verify_three_fifteen_face_exclusions.js)). Masks 122875, 229103 and 243709 force three circles with a common alternating hue.
+109. [The fifteen-face profile 245693 is impossible](245693-full-exclusion.md) ([replay](verify_245693_full_exclusion.js)). A required cycle through hue 6 reduces the local possibilities to a forbidden circle configuration.
+110. [The fifteen-face profile 131065 is impossible](131065-full-exclusion.md) ([replay](verify_131065_full_exclusion.js)). Two distinct forced cycle points yield incompatible unit circles within a diameter-one component.
+111. [The fifteen-face profile 229357 is impossible](229357-full-exclusion.md) ([replay](verify_229357_full_exclusion.js)). A required cycle through hue 1 has no allowable local two-direction state.
+
 ## Results · 11 December 2026
 
 1. [A marked monochromatic wheel is forced in triangle profile 245691](five-pair-245691-global-marked-mono-wheel.md). Without any regularity assumption, a six-centered unit wheel with a five on its rim must have a monochromatic alternating rim triangle somewhere. A finite exact implication follows by compactness. [Pair-product transfer](five-pair-245691-hard-center-mono-wheel-transfer.md) · [Local variational proof](five-pair-245691-variational-local-mono-exclusion.md).
