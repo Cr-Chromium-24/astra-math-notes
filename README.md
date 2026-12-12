@@ -123,6 +123,9 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 132. [Arbitrary labels in the one-tile curvature theorem](one-tile-displacement-pins.md). The regular single-tile obstruction works for arbitrary labels, not just periodic labels.
 133. [Seven colors are required by two single-tile lattice schemes](one-tile-lattice-summary.md). Two single-tile schemes fail; neither result settles unrestricted six-colorability.
 
+134. [A second distance gap for a single alternating hue](one-alternating-hue-second-gap.md). Distinct centers sharing the hue are exactly one unit apart or farther than the positive quartic root $\rho\approx1.29663$.
+135. [A guard disk of radius 0.2627 is impossible in either pendant profile](guard-disk-02627.md). Neither of the two remaining fifteen-palette candidates can contain such a monochromatic open disk in the distinguished guard hue.
+
 ## Results · 11 December 2026
 
 1. [A marked monochromatic wheel is forced in triangle profile 245691](five-pair-245691-global-marked-mono-wheel.md). Without any regularity assumption, a six-centered unit wheel with a five on its rim must have a monochromatic alternating rim triangle somewhere. A finite exact implication follows by compactness. [Pair-product transfer](five-pair-245691-hard-center-mono-wheel-transfer.md) · [Local variational proof](five-pair-245691-variational-local-mono-exclusion.md).
