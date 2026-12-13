@@ -67,6 +67,22 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 60. [A paired-cluster switch in a trivalent annulus](trivalent-paired-cluster-switch.md). Paired local corrections apply under trivalence without the no-shared-two assumption.
 61. [Closed-disk restrictions under trivalence alone](trivalent-closed-disk.md). Closed-disk comparisons constrain the terminal classes and force private pairs.
 62. [Some robust cycle site supports at least four labels](four-support-cycle-site.md). Trivalence everywhere contradicts cubic short-face parity, so a robust cycle site lies in at least four closed supports.
+63. [At least seventeen palettes in a proper six-coloring of the plane](seventeen-palette-lower-bound.md). Any proper six-coloring realizes at least seventeen unordered unit triangle palettes.
+64. [Exclusion of the sixteen-palette list 229119](229119-full-exclusion.md). The last sixteen-palette orbit is impossible; the proof links all finite replays.
+65. [A clopen two-sided cut for large-component endpoint charges](clopen-two-sided-charge.md). Strict pair cones suffice to recover both signed endpoint charges.
+66. [The projected two-hub bridge in 229119](229119-projected-start.md). The projection yields genuine companion incidences at a signed hub.
+67. [A signed activation alternative in 229119](229119-signed-activation.md). An angular screen constrains the initial activated hub nodes. [Exact verifier](verify-229119-signed-activation.js).
+68. [Strict chromatic chords for 229119](229119-strict-chords.md). The supported seam and chord tests force strict partner separations. [Exact verifier](verify-229119-strict-chords.js).
+69. [A narrow signed 15 node is necessary if 12 never carries a charge](229119-narrow-nodes.md). The no-signed-12 branch reduces to a narrow family of signed 15 sites. [Exact verifier](verify-229119-narrow-nodes.js).
+70. [Every narrow node with an I arc marks 2 in 229119](229119-narrow-marked.md). An angular transfer forces the missing mark in the narrow family.
+71. [The projected 229119 bridge forces a nonzero signed 12](229119-signed-twelve-forced.md). Eliminating the narrow sites forces a signed 12 pair.
+72. [The contracted triangle and a two-sided alternative in 229119](229119-contracted-alternative.md). A signed partner is either complementary or has two crossed active pairs.
+73. [The opposite-45 alternative in 229119 cannot support 5 at its source](229119-complementary-five.md). Successive angular cuts exclude complementary states with five supports. [Exact verifier](verify-229119-complementary-five.js).
+74. [Opposite marks 4 and 5 reduce a signed 12 site to the triangle 123](229119-complementary-square.md). The complementary square reduces to the central three-contact case. [Exact verifier](verify-229119-complementary-square.js).
+75. [Excluding the complementary triangle by paired radial contacts](229119-complementary-triangle.md). Paired radial contacts rule out the residual complementary triangle.
+76. [The two crossed pairs at a signed 12 site in 229119](229119-thin-words.md). The thin branch admits only a short catalogue of angular words. [Exact verifier](verify-229119-thin.js).
+77. [A thin 229119 site marks the remaining leaf](229119-thin-marked.md). Translated triangles restrict the remaining leaf mark.
+78. [No thin signed 12 site in 229119](229119-thin-endgame.md). Radial and terminal incompatibilities close the thin branch.
 
 ## Results · 12 December 2026
 
