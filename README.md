@@ -40,6 +40,33 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 33. [Literal endpoint charge on large components without global cycle finiteness](large-component-literal-endpoint-charge.md). Large-component isolation gives exact signed seam endpoints without imposing global cycle finiteness.
 34. [The 22 thin windmill graphs and indefinite succession](241663-thin-nodes.md). Exact local constraints reduce thin signed windmill sites to 22 graph types and give successor existence. [Exact verifier](verify-241663-thin-nodes.js).
 35. [Opposite J slots are impossible on an unmarked windmill chart](241663-antipodal-J.md). The remaining paired charts rule out opposite secondary slots in an unmarked windmill chart.
+36. [One remaining candidate with exactly sixteen unit-equilateral palettes](one-sixteen-palette-candidate.md). Only the 229119 orbit remains at size sixteen (360 labeled lists).
+37. [Excluding the 98303 palette list](98303-full-exclusion.md). An exceptional chart is incompatible with the signed two-hub bridge.
+38. [A two-hub signed bridge in 98303](98303-bridge.md). The two-hub reduction forces a charged bridge linking thin sites or a thin and a heavy site. [Exact verifier](verify-98303-bridge.js).
+39. [No all-antipodal thin chart in 98303](98303-no-antipodal.md). Antipodal ordinary charts cannot survive the translated restrictions.
+40. [Unmarked thin sites have no exceptional words in 98303](98303-plain-no-exception.md). An unmarked thin site cannot carry exceptional words.
+41. [Every thin 12 site is marked in 98303](98303-thin-marked.md). Every thin charged hub site has a leaf alternator.
+42. [A radial triangle test: every thin 12 site in 98303 needs an exceptional word](98303-radial-triangle.md). A genuine radial response forces an exceptional angular word.
+43. [Strict pair cones by large-component finiteness alone](large-component-pair-cones.md). Large-component finiteness gives strict cones for nontrivial pair contacts.
+44. [Marked unit neighbors seen by a nontrivial component](marked-unit-neighbors.md). A nontrivial component restricts the unit neighbors that can alternate.
+45. [A pair-local bootstrap from cycles to active centers](pair-local-bootstrap.md). Large components suffice to transfer a cycle to an active center locally.
+46. [A crossed two-contact crescent forces a sector](crossed-crescent-sector.md). A configuration of two contact chords forces a nonempty genuine sector.
+47. [The 245727 list is impossible](245727-full-exclusion.md). Signed matching, crossed crescents, and corner charts exclude the full list. [Exact verifier](verify-245727-full-exclusion.js).
+48. [Local finiteness by edge propagation in 245727](245727-local.md). Refining angular edge propagation makes the robust cycle sites locally finite. [Exact verifier](verify-245727-local.js).
+49. [Exclusion of all six supports at one point in 245727](245727-no-six.md). A simultaneous angular test excludes all six supports even at a tree site. [Exact verifier](verify-245727-no-six.js).
+50. [A five-support cycle site in 245727 has one of 28 graphs](245727-marked-five.md). Five-support marked cases reduce to 28 exceptional graphs. [Exact verifier](verify-245727-marked-five.js).
+51. [Every cycle site in 245727 has at most four supported labels](245727-exceptional-five.md). Compatibility of the possible endpoints excludes all 28 remaining graphs. [Exact verifier](verify-245727-exceptional-five.js).
+52. [Excluding 262140 by two sign projections and a pentagon switch](262140-full-exclusion.md). Two binary projections reduce the split list to a pentagon orientation flip, which cannot occur. [Exact verifier](verify-262140-full-exclusion.js).
+53. [A unit pair of robust cycle sites with two common supported labels](two-shared-unit-pair.md). Every proper dense-open six-hue representative forces two unit-separated robust cycle sites with at least two common closed-support labels.
+54. [Switching one cluster at a time across a nonclear annulus](one-shared-annulus-switch.md). A local annular correction constrains possible cycle-site types if no unit pair shares two labels.
+55. [Six simultaneous complementary switches are impossible](six-complementary-switches.md). The six angular constraints cannot cover the directions approaching their center.
+56. [A tree-valued angular trace on a rim meeting the cycle locus](switched-torus-trace.md). A switched annulus gives an integer angular lift even when the rim meets the cycle locus.
+57. [The switched angular lift has degree three modulo six](switched-three-hue-degree.md). The two extremal lift patterns force the excluded six-switch configuration.
+58. [Transport of the switched angular degree and strict event groups](switched-degree-transport.md). Angular lift constraints transfer to well-separated groups of rim events.
+59. [Equal-type degree comparisons on nonclear circles](switched-equal-type-signs.md). The degree comparison controls the number of nearby classes of each trivalent type.
+60. [A paired-cluster switch in a trivalent annulus](trivalent-paired-cluster-switch.md). Paired local corrections apply under trivalence without the no-shared-two assumption.
+61. [Closed-disk restrictions under trivalence alone](trivalent-closed-disk.md). Closed-disk comparisons constrain the terminal classes and force private pairs.
+62. [Some robust cycle site supports at least four labels](four-support-cycle-site.md). Trivalence everywhere contradicts cubic short-face parity, so a robust cycle site lies in at least four closed supports.
 
 ## Results · 12 December 2026
 
