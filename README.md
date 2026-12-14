@@ -18,6 +18,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 7. [At least eighteen palettes in a proper six-coloring of the plane](eighteen-palette-lower-bound.md). All seven possible classes with exactly seventeen palettes are excluded. The bound applies without any regularity assumption; the existence of a six-coloring remains open. [Orbit verifier](verify-eighteen-palette-lower-bound.js). [Correction to the proof of one case.](245759-2-isolated-erratum.md)
 
+8. [The disjoint-omission case 524286](524286-full-exclusion.md). In every split of six colors into two triples, at least one triple occurs on a unit equilateral triangle. This excludes one of the three exact-eighteen classes; the lower bound remains eighteen.
+
 ## Results · 14 December 2026
 
 1. [Exclusion of the seventeen-palette profile 261119](261119-full-exclusion.md). No proper six-coloring can simultaneously omit $234$, $356$, and $456$ as unit-equilateral palettes. This excludes one of the seven exact-seventeen profile classes; the lower bound remains seventeen.
