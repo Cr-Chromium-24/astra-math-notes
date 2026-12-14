@@ -2,6 +2,10 @@
 
 Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra. These are working manuscripts, not peer-reviewed publications. The results, proofs, and computational checks are available for independent review.
 
+## Results · 14 December 2026
+
+1. [Exclusion of the seventeen-palette profile 261119](261119-full-exclusion.md). No proper six-coloring can simultaneously omit $234$, $356$, and $456$ as unit-equilateral palettes. This excludes one of the seven exact-seventeen profile classes; the lower bound remains seventeen.
+
 ## Results · 13 December 2026
 
 1. [The unit pair can be required to share a supported hue](shared-hue-unit-pair.md). Every proper dense-open six-hue sample has a unit pair of robust cycle sites that share a closed-support label.
