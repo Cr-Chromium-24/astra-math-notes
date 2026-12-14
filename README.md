@@ -6,6 +6,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 1. [Exclusion of the seventeen-palette profile 262141](262141-full-exclusion.md). The signed guard winding and the angular switch at a same-side detour rule out simultaneous omission of $124$, $356$, and $456$. Together with 261119, this excludes two of the seven exact-seventeen profile classes; the lower bound remains seventeen.
 
+2. [Exclusion of the seventeen-palette profile 131071](131071-full-exclusion.md). A forced reciprocal seam and an angular phase change rule out simultaneous omission of $346$, $356$, and $456$. Three of the seven exact-seventeen classes are now excluded; the lower bound remains seventeen.
+
 ## Results · 14 December 2026
 
 1. [Exclusion of the seventeen-palette profile 261119](261119-full-exclusion.md). No proper six-coloring can simultaneously omit $234$, $356$, and $456$ as unit-equilateral palettes. This excludes one of the seven exact-seventeen profile classes; the lower bound remains seventeen.
