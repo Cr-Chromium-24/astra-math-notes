@@ -1,0 +1,76 @@
+# 520159, part 3: classifying the charges
+
+[Overview](520159-full-exclusion.md) · [Sector tests](520159-2-sectors.md) · [Next: the square marks](520159-4-squares.md)
+
+The finite implications in §§1–2 and in [part 4, §1](520159-4-squares.md) are checked at the end of the [same replay](verify-520159-full-exclusion.js), from the second-pass families of part 1. A **forced** mark means one guaranteed by the entire retained family. The actual site could have additional marks.
+
+## 1. Two ABC coordinates
+
+If τ₁ and τ₂ are nonzero and τ₄=0, the site marks 4. To check it, the full six-coordinate support is either 1256 or 12356, so the turn set contains 1256. There are 543 second-pass records, exactly 541 with 4 forced. The other two records have all six turns, all six labels supported, graph 13 14 23 24 35 36 45 46, and all of 1,2,5,6 alternating. They are impossible as follows.
+
+At every slot exactly one each of 16,25 occurs since mates cannot occur together. The possibilities are 15 alternating with 26, with optional added 4 on either side, or 12 alternating with 56, with optional added 3. The second pattern gives tangent set contained in 4 on every axis: 1256 are excluded by occupancy and 3 cannot complete all of 12 with either 5 or 6. Adding a third label 3 on a slot simply excludes it. A singleton 4 is impossible by the mate-witness test. Thus each slot contains 15 or 26, alternating, with only possible extra 4. As in [part 2, §4](520159-2-sectors.md), the forced contacts of 1 and 2 give C₃ and C₄ opposite rays: the extra 4 is unusable on the entire common wheel for the 14 contact, so that wheel still forces 5 and 2. The same finish applies: each slot of 15-type contains both labels on a full open arc and hence gives robust 15, even when 4 is added, and likewise for 26. No nonzero τ₄ is used in the hand finish. This proves the mark.
+
+For the unequal case τ₁≠τ₂ the turn set contains 12356. All 152 such records have at least one mark from {1,2} as well.
+
+## 2. The three-edge charges
+
+For a charge with active set 135 (just τ₁ nonzero on ABC), use C₁,C₃,C₅, their nontrivial components through the site, and their endpoint contacts as in [part 2, §1](520159-2-sectors.md). The second-pass screen has 1,173 records with turn set containing 135. The forced marks include both 2 and 4 in 865, just 2 in 149, just 4 in 149, and neither in ten (other labels may also be marked).
+
+### The ten exceptional records
+All force mark 1, have robust edges 12,14,23,45, and lack 13,15. Thus the two 1 contacts are through 2 and 4 respectively, and their limiting directions are the same ray d₁ by alternation at 1. The 3 contact at A is through 2 and the 5 contact at B through 4; let d₃,d₅ be the respective limiting rays. In particular C₂ contains directions d₁,d₃; C₄ contains d₁,d₅. No exact 24 slot is possible because both of its nontrivial center components have direction d₁ and must project with opposite signs there.
+
+Reading the lists in the ten records, after deleting words having an exact 24 slot, only (13/46)³ and (15/26)³ remain, and every record requires all six letters somewhere. Thus both words would be needed. In the first word, d₁ and d₃ must have opposite signs on all three projective axes by the exact 13 arcs. Hence their separation exceeds 120 degrees. In the second, the three 26 slots require equal signs on all three axes since both d₁,d₃ occur in C₂. Their separation would be below 60 degrees. Contradiction.
+
+### Two marks
+If both 2 and 4 are forced, they are opposite. In just ten of the 865 records does any word put them together. The only such word, up to exchanging 2,4 and their mates, is (24/15)³. Since 15 cannot be central, both the 1 and the 5 contacts at B are through 4. Their limiting rays have opposite signs on each 15 slot but must have equal signs on the antipodal 24 slot by C₄. Thus this word is impossible. The entire unit circle is covered by 2 and 4 in this case.
+
+### One of the two
+If only 2 is forced among 2,4, all 149 records have 13,14,45 robust and 15 absent. The slots not containing 2 are among 15,145,46. The B-contacts of 1 and 5 both go through 4. Choose their limiting rays d₁,d₅. On a projective axis at which their projection signs differ, neither slot can contain 4 by nonstraddling on C₄. Hence the slot not containing 2 is exactly 15. Conversely every exact 15 requires the signs to differ. Thus on a generic projective axis of equal signs the slot not containing 2 is 145 or 46. No claim about the antipodal 2 slot follows from this alone. If the actual 4 is not alternating there must be at least one exact 15: otherwise the non-2 slots always carry 4, and adjacent disjointness excludes it on the others. If 4 is an additional actual mark, it cannot occur on the same parity as 2 on any chart: the non-2 positions would then be exact 15, but their antipodes would bear 4, impossible by the opposite signs in C₄. Symmetry covers just 4 forced.
+
+### Component consequence
+Thus every site with τ₁ nonzero marks at least one of 2,4 by the three-edge test and §1. A single component of F₁ has diameter at most one so it contains at most four such sites. The corresponding statement holds for both other ABC coordinates. At a triangle with both complementary marks, every distinct τ₁ partner in the component is exactly unit away.
+
+## 3. Excluding the unequal case
+
+**Claim.** No charged site p has τ₁ and τ₂ different and nonzero and τ₄=0, where 1,2,4 are oriented cyclically around ABC. The two other choices of omitted coordinate follow by symmetry.
+
+### Missing slots and forced common rays
+The six-coordinate active set is exactly 12356. The site marks 4 and at least one of 1,2 by §1. Interchange 1,2 and their mates to mark 1 if necessary. Use K(a,v) and C_a as in [part 2, §1](520159-2-sectors.md), available for every nonzero coordinate a. Thus if ab is the only available robust edge at the end v of a, both C_a and C_b contain a common nontrivial continuum through p. If a and b have nontrivial components and the rim has an exact ab slot, selected secant rays of these components have opposite strict projection signs there. Indeed each has a common strict sign by nonstraddling, and equal signs would delete both labels from that slot on one side of the circle by the radial comparison. All secants of an alternating hue's component agree as rays by the antipodal argument.
+
+There is no exact open slot 123 or 356. At an interior point avoiding all other charge circles, the chamber vectors on the two sides are u and u+(x,y,0) in coordinate order 1,2,4, where x,y are different nonzero numbers. Every supported label is admitted on at least one side by genuine approximation; on each side some label of the slot is admitted. For 123 the equations for admission at sides b₁,b₂,b₃ in {0,1} are respectively
+u₁=−b₁x, u₂=−b₂y, u₁−u₂=−b₃(x−y).
+They imply (b₃−b₁)x=(b₃−b₂)y. The multipliers, when nonzero, have the same sign, so all three bits coincide. Each equality is unique to that side because its jump is nonzero. This leaves the other side empty. For 356 the equations for 5 and 6 instead read u₁=u₄−b₅x, u₂=u₄−b₆y. With the same equation for 3 one obtains the same impossibility. This also excludes any nondegenerate arc carrying either triple, since generic exact lists refine any such arc and no fourth label can persist on an open subarc.
+
+No exact 15 or 26 is possible either. An exact 15 slot prevents central robust 15 by the common wheel. Thus the B-contacts of 1 and 5, both active, are each forced through 4. This supplies a nontrivial 4 component even if none was assumed. Its unique limiting ray since 4 alternates would be a limiting ray of both C₁ and C₅, contradicting their opposite signs on 15. Use the C-contacts of 2 and 6 to exclude 26.
+
+### Three repetitions and the endpoint budget
+Suppose there is any generic chart with 1 and 4 alternating in opposite phases. Each non-4 slot then contains 1 and is exactly 12 or 13: a singleton 1 is impossible, 16 is a mate pair, 15 and 123 were excluded. An exact slot cannot be a central robust edge by the genuine wheel. If 12 occurs, 13 is compulsory at A for active 1; likewise interchanging 2,3. Thus all such slots on all opposite-phase charts are a single fixed pair 1b, with c the third label of 123. The three copies in a chart occur at 120-degree separations.
+
+Neither central endpoint 1 nor b can use the other for its A-contact, so each has to use c. Select limiting secant rays d₁,d_b of these common continua. Both are secants of C_c, and they have strict opposite signs on every exact 1b radius. Because there are three such radii 120 degrees apart, d₁ and −d_b lie in the same open cone of width 60 degrees cut by their three tangent lines.
+
+Take the full connected component L of F₁ intersect F_b containing a nondegenerate exact 1b arc. By [one-component pair isolation](one-component-literal-pair.md), §1, it is a closed arc of the unit circle at p of angular width ℓ in (0,60°]. No subarc carries a third label throughout, since that could only be 123, already excluded. Exact 1b is therefore dense there. Rotation about p by 120 degrees or 240 degrees takes L to another full component of the same kind: the three generic repetitions imply inclusion in the common pair by closedness, and any extension rotates back by the same density argument. Thus there are six distinct ends, two orbits of three.
+
+At any of these ends q, if q belongs to F_c then its bearing is perpendicular to d₁ or d_b. Otherwise the strict opposite signs up to that end persist there, and the distances from q to C_c straddle one. In each orbit at most one end can lie on these exceptional axes: the three projective directions are 60 degrees apart, whereas the perpendicular lines just identified have projective separation strictly less than 60 degrees. At least four of the six ends therefore lack c.
+
+Every end lacking c has nonzero τ₁ and τ_b. Indeed near it a simple robust cycle through 1b necessarily turns at both 1 and b, since no other A-neighbor is available. Its literal cycle locus is thus locally finite there by the first screen. The isolated-end conclusion of [the literal coefficient theorem](two-sided-literal-endpoints.md), §4, applies and gives literal 1b coefficient ±1: the strict opposite cones used there follow from [one-component pair isolation](one-component-literal-pair.md) since both components at the center are nontrivial, and exact pieces are dense as above. On the small local loop each of the two endpoint turn counts agrees up to sign with this literal count.
+
+If b=2, every end lacking 3 consequently marks 4 by the no-ABC result and §1. But p marks 4. The two-step consequence of [the same-phase gap](same-phase-alternator-diameter.md), §4, allows at most two such neighbors, a contradiction.
+
+Suppose b=3. If ℓ=60°, the ends of each component are unit apart in common components of both 1 and 3. Every permitted palette avoiding 13 contains 2: only 245,246,256 remain. The single-forced-hue crescent argument of [the bridge](98303-bridge.md), §5 (using [crescent sectors](241663-crescent.md), §§1–2 restricted to one forced hue), places 2 at both ends. In detail the open unit crescent of one end outside the other's unit disk misses 1,3 by nonstraddling; each genuine triangle wholly inside has exactly one vertex of hue 2. The position of that vertex is locally constant in the interior pose family since a change would require a robust pair with 2 there and a common completing choice avoiding both 1 and 3, impossible. The far role cannot carry 2 as its limit sweeps 120 degrees; the other roles limit on sectors at the end. Apply this to all three components; it contradicts the four or more ends lacking 2.
+
+Thus ℓ<60°, so no two of the six ends are antipodal. For any end q marking 2, a full through-arc of its circle at p must belong to F₂. Indeed a sequence of generic absent 2 flags tending to the reciprocal bearing would put both equilateral apices on pq in F₂ by the 60-degree flip. Their projective directions at p are the two other directions of q's three-element orbit (offsets ±60° agree projectively with ∓120°). On each such line the projection signs of d₁,d₃ remain opposite unless perpendicular, equally on an end's bearing and its negative. They cannot both be exceptional by the preceding count. This proves the through-arc statement.
+
+Since p supports mates 2,5 it has a closed 2 unit witness by the partial field. Every end marking 2 must therefore lie on the line through p and this fixed witness by nonstraddling against the through-arc. There can be at most one such end. Likewise there is at most one end marking 1 and one marking 4, since p marks both and two sharing a mark with p would be antipodal. Three ends cannot cover the at least four charged ends lacking 2: every charge has an ABC mark by the first screen.
+
+### The remaining chart
+Thus on every generic chart 1 and 4 occur together, in slots 14 or 145. The intervening slots must be 23,35,36 or 56: all possible singleton labels there belong to S(p), 25 is a mate pair, 26 and 356 were excluded above. An exact 23 would force both 2 and 3 through 1 at their A-contact. The two limiting directions along these contacts would then equal the unique ray of the alternating 1 component, contrary to their opposite signs on 23. So 23 cannot occur.
+
+If 15 is robust at p, some slot must avoid both labels by the circle-cover veto. Thus 36 occurs. If 15 is not robust, 14 must be robust for the B-contact of 1, so every 4 slot is 145 and the intervening slots cannot contain 5. Again 36 occurs.
+
+Now 36 cannot be a central edge, so 35 and 56 are both compulsory at the D-contacts. All intervening slots must be 36. The component C₅ contains a limiting ray from each of these two contacts, and the rays have opposite signs on each 36 slot. Hence no antipodal slot can contain 5. This eliminates 145.
+
+The sole word is now (14/36)³. The two contact rays from 3 and 6 into C₅ are opposite globally since the 36 slots cover projective axes densely. Both 3 and 6 alternate. Since 13 and 46 each cover the circle as a pair, neither is robust at p. Thus 3 has a true common continuum through p with 2 at A; 6 likewise with 2 at C. Hence C₂ also has the same two opposite rays. Every 2 or 5 unit witness at p must be perpendicular to those rays.
+
+Take a 2 witness, available as above. Its bearing is approached by both 14 and 36 slots: if only 36 occurred near it, a through 36 arc would contradict the strict projection at the perpendicular direction, while if only 14 occurred, its antipodal 36 arc would do the same. Both 14 and 36 are robust at the witness by closedness. Exactly as in [part 2, §4](520159-2-sectors.md), disjointness at common absolute bearings and avoidance of those two central edges force a 2 or 5 at every generic slot of the witness. The equilateral apices over the base belong to F₂ union F₅ but their directions at p are not perpendicular to the rays, the final contradiction.
+
+**Remaining possibilities.** Each nonzero charge vector on the ABC coordinates is a nonzero multiple of a single coordinate vector, or of the sum of two different coordinate vectors. These have active sets 135,236,456 respectively 1256,1346,2345.

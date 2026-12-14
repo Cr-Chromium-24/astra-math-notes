@@ -14,6 +14,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 5. [Exclusion of the seventeen-palette profile 229375](229375-full-exclusion.md). Winding of all selected contours forces a signed contact, ruling out simultaneous omission of $256$, $356$, and $456$. Six of the seven exact-seventeen classes are now excluded; the lower bound remains seventeen.
 
+6. [Exclusion of the seventeen-palette profile 520159](520159-full-exclusion.md). The last exact-seventeen class cannot omit $135$, $236$, and $456$ together. [Exact verifier](verify-520159-full-exclusion.js).
+
+7. [At least eighteen palettes in a proper six-coloring of the plane](eighteen-palette-lower-bound.md). All seven possible classes with exactly seventeen palettes are excluded. The bound applies without any regularity assumption; the existence of a six-coloring remains open. [Orbit verifier](verify-eighteen-palette-lower-bound.js).
+
 ## Results · 14 December 2026
 
 1. [Exclusion of the seventeen-palette profile 261119](261119-full-exclusion.md). No proper six-coloring can simultaneously omit $234$, $356$, and $456$ as unit-equilateral palettes. This excludes one of the seven exact-seventeen profile classes; the lower bound remains seventeen.
