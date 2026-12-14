@@ -8,7 +8,7 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 2. [Exclusion of the seventeen-palette profile 131071](131071-full-exclusion.md). A forced reciprocal seam and an angular phase change rule out simultaneous omission of $346$, $356$, and $456$. Three of the seven exact-seventeen classes are now excluded; the lower bound remains seventeen.
 
-3. [Exclusion of the seventeen-palette profile 245759](245759-full-exclusion.md). Guard winding and hand analysis of the three possible signed crossing types rule out simultaneous omission of $246$, $356$, and $456$. Four of the seven exact-seventeen profiles are now excluded; the lower bound remains seventeen.
+3. [Exclusion of the seventeen-palette profile 245759](245759-full-exclusion.md). Guard winding and hand analysis of the three possible signed crossing types rule out simultaneous omission of $246$, $356$, and $456$. Four of the seven exact-seventeen profiles are now excluded; the lower bound remains seventeen. [Read the correction to the isolated-switch argument.](245759-2-isolated-erratum.md)
 
 4. [Exclusion of the seventeen-palette profile 262135](262135-full-exclusion.md). Two projected guard counts and the last crossed bridge rule out simultaneous omission of $126$, $356$, and $456$. Five of the seven exact-seventeen classes are now excluded; the lower bound remains seventeen.
 
@@ -16,7 +16,7 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 6. [Exclusion of the seventeen-palette profile 520159](520159-full-exclusion.md). The last exact-seventeen class cannot omit $135$, $236$, and $456$ together. [Exact verifier](verify-520159-full-exclusion.js).
 
-7. [At least eighteen palettes in a proper six-coloring of the plane](eighteen-palette-lower-bound.md). All seven possible classes with exactly seventeen palettes are excluded. The bound applies without any regularity assumption; the existence of a six-coloring remains open. [Orbit verifier](verify-eighteen-palette-lower-bound.js).
+7. [At least eighteen palettes in a proper six-coloring of the plane](eighteen-palette-lower-bound.md). All seven possible classes with exactly seventeen palettes are excluded. The bound applies without any regularity assumption; the existence of a six-coloring remains open. [Orbit verifier](verify-eighteen-palette-lower-bound.js). [Correction to the proof of one case.](245759-2-isolated-erratum.md)
 
 ## Results · 14 December 2026
 
