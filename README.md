@@ -45,6 +45,7 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 20. [One component has limiting directions confined to less than 60°](six-component-angular-spread.md). For a proper dense-open six-hue sample, at any point in all six closed supports, at least one attached component has angular width below 60° (an isolated component counts as having no limiting directions).
 
 21. [Signed rim separation at any point](signed-rim-separation.md). Even without assuming a six-supported center, some hue has two signed directions more than 120° apart, when interior directions are taken antipodally and combined with exterior ones. These are constraints on the dense-open model, not a decision between six and seven colors.
+22. [Equal four-label edges cannot exhaust a nonempty high graph](equal-four-edges.md) — In a dense-open six-hue sample satisfying the endpoint leaf rule, a unit edge between two points with at least four closure labels forces some such edge to have unequal lists or a common list of size at least five. The eleven-part hand-proof package does not establish that a high edge exists. It addresses different hypotheses from [Sokolov–Voronov’s map-type theorem](https://arxiv.org/abs/2502.01958).
 
 ## Results · 14 December 2026
 
