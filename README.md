@@ -20,6 +20,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 8. [The disjoint-omission case 524286](524286-full-exclusion.md). In every split of six colors into two triples, at least one triple occurs on a unit equilateral triangle. This excludes one of the three exact-eighteen classes; the lower bound remains eighteen.
 
+9. [The one-common-label omission case 520191](520191-full-exclusion.md). The missing palettes of a proper six-coloring cannot include two triples meeting in exactly one label. Two of the three exact-eighteen classes are excluded; only two omissions sharing a pair remain, and the lower bound stays eighteen.
+
 ## Results · 14 December 2026
 
 1. [Exclusion of the seventeen-palette profile 261119](261119-full-exclusion.md). No proper six-coloring can simultaneously omit $234$, $356$, and $456$ as unit-equilateral palettes. This excludes one of the seven exact-seventeen profile classes; the lower bound remains seventeen.
