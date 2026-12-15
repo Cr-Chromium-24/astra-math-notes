@@ -47,6 +47,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 21. [Signed rim separation at any point](signed-rim-separation.md). Even without assuming a six-supported center, some hue has two signed directions more than 120° apart, when interior directions are taken antipodally and combined with exterior ones. These are constraints on the dense-open model, not a decision between six and seven colors.
 22. [Equal four-label edges cannot exhaust a nonempty high graph](equal-four-edges.md) — In a dense-open six-hue sample satisfying the endpoint leaf rule, a unit edge between two points with at least four closure labels forces some such edge to have unequal lists or a common list of size at least five. The eleven-part hand-proof package does not establish that a high edge exists. It addresses different hypotheses from [Sokolov–Voronov’s map-type theorem](https://arxiv.org/abs/2502.01958).
 
+23. [A five-label high triangle requires a different-list high edge or a local degree failure](equal-five-triangle.md). A unit triangle with the same five closure labels at all three vertices cannot have that list at every high point on their unit circles while satisfying the local active-pair degree condition.
+
+24. [The six-label high-triangle obstruction](equal-six-triangle.md). A unit triangle of six-label sites is impossible if the local degree and full-neighbor conditions hold along its connected cluster of full triangles. Combined with the four- and five-label cases, the high graph is triangle-free if every high edge has equal lists and the endpoint active-pair degree rule holds. These conditional results do not exclude a single high edge or unrestricted six-colorings.
+
 ## Results · 14 December 2026
 
 1. [Exclusion of the seventeen-palette profile 261119](261119-full-exclusion.md). No proper six-coloring can simultaneously omit $234$, $356$, and $456$ as unit-equilateral palettes. This excludes one of the seven exact-seventeen profile classes; the lower bound remains seventeen.
