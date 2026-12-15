@@ -28,6 +28,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 12. [Every proper six-coloring must realize all twenty palettes](524287-full-exclusion.md). Omitting any one three-color combination on unit equilateral triangles is impossible without any regularity assumption. The existence of a six-coloring remains open.
 
+13. [All twenty unit-triangle palettes within radius 8.77](all-twenty-radius.md). In any proper six-coloring, every open disk of radius 8.77 contains an entire unit equilateral triangle of each palette.
+
 ## Results · 14 December 2026
 
 1. [Exclusion of the seventeen-palette profile 261119](261119-full-exclusion.md). No proper six-coloring can simultaneously omit $234$, $356$, and $456$ as unit-equilateral palettes. This excludes one of the seven exact-seventeen profile classes; the lower bound remains seventeen.
