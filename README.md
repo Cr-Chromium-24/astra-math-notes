@@ -42,6 +42,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 19. [At most five components at a point reach its unit circle](six-radial-components.md). In a proper dense-open six-hue sample, at least one hue is absent at any given point or its component through that point stops short of radius one. The through-components leave an open arc of at least 12° on the unit circle. The proof uses the attached-rim exclusion; the general six-color question remains open.
 
+20. [One component has limiting directions confined to less than 60°](six-component-angular-spread.md). For a proper dense-open six-hue sample, at any point in all six closed supports, at least one attached component has angular width below 60° (an isolated component counts as having no limiting directions).
+
+21. [Signed rim separation at any point](signed-rim-separation.md). Even without assuming a six-supported center, some hue has two signed directions more than 120° apart, when interior directions are taken antipodally and combined with exterior ones. These are constraints on the dense-open model, not a decision between six and seven colors.
+
 ## Results · 14 December 2026
 
 1. [Exclusion of the seventeen-palette profile 261119](261119-full-exclusion.md). No proper six-coloring can simultaneously omit $234$, $356$, and $456$ as unit-equilateral palettes. This excludes one of the seven exact-seventeen profile classes; the lower bound remains seventeen.
