@@ -22,6 +22,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 9. [The one-common-label omission case 520191](520191-full-exclusion.md). The missing palettes of a proper six-coloring cannot include two triples meeting in exactly one label. Two of the three exact-eighteen classes are excluded; only two omissions sharing a pair remain, and the lower bound stays eighteen.
 
+10. [The common-pair omission case 262143](262143-full-exclusion.md). A proper six-coloring cannot omit both $356$ and $456$, or any two palettes sharing two labels.
+
+11. [At least nineteen palettes in a proper six-coloring of the plane](nineteen-palette-lower-bound.md). All three exact-eighteen classes are excluded, without imposing any regularity on the coloring. Whether the plane admits a six-coloring remains open.
+
 ## Results · 14 December 2026
 
 1. [Exclusion of the seventeen-palette profile 261119](261119-full-exclusion.md). No proper six-coloring can simultaneously omit $234$, $356$, and $456$ as unit-equilateral palettes. This excludes one of the seven exact-seventeen profile classes; the lower bound remains seventeen.
