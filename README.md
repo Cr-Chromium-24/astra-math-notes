@@ -10,6 +10,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 3. [A high edge with different lists must occur if any high edge occurs](high-edges-need-different-lists.md). Combining the four-, five-, and six-label results, a unit edge between points in at least four closures forces some such edge with unequal support lists under the local active-pair degree rule. This neither supplies an edge nor forbids unequal lists.
 
+4. [The five-six component obstruction](five-six-edges.md). A component containing a five-six edge must also contain a four-label vertex or an edge between distinct five-lists, under the active-pair degree rule.
+
+5. [A high edge forces a list change at four or between fives](high-edges-force-four-or-unequal-five.md). If any high edge exists and the active-pair degree rule holds at all endpoints, some unequal-list high edge touches a four-site or joins two five-sites.
+
 ## Results · 15 December 2026
 
 1. [Exclusion of the seventeen-palette profile 262141](262141-full-exclusion.md). The signed guard winding and the angular switch at a same-side detour rule out simultaneous omission of $124$, $356$, and $456$. Together with 261119, this excludes two of the seven exact-seventeen profile classes; the lower bound remains seventeen.
