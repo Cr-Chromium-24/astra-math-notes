@@ -38,6 +38,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 17. [Exclusion of a regular six-cycle of true contacts](regular-six-cycle-exclusion.md). A second-shell argument also excludes the simultaneous circular contacts when the six selected rays are consecutive at 60°. Irregular six-cycles are not excluded.
 
+18. [Exclusion of an attached six-rim](attached-six-rim-exclusion.md). In a proper dense-open six-hue sample, the six closed hue components through a common point cannot cover its unit circle, even without assuming equally spaced contact directions. [Interior argument](attached-six-rim-interior.md) · [Exact finite verifier](verify-attached-six-rim.js). This does not decide whether six colors suffice.
+
 ## Results · 14 December 2026
 
 1. [Exclusion of the seventeen-palette profile 261119](261119-full-exclusion.md). No proper six-coloring can simultaneously omit $234$, $356$, and $456$ as unit-equilateral palettes. This excludes one of the seven exact-seventeen profile classes; the lower bound remains seventeen.
