@@ -32,6 +32,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 14. [Nine incident palettes and an improved radius of 8.04](nine-incidences-radius.md). A new local contact argument reduces the radius in which every palette must occur from 8.77 to 8.04, without assuming regularity of the original coloring.
 
+15. [Reciprocal square contacts and a radius of 7.04](reciprocal-squares-radius.md). Comparing neighboring contact sites gives a smaller radius within which every unit-triangle palette must occur.
+
+16. [A regular six-cycle must have six circular contacts](regular-six-cycle-pins.md). Six true contact rays spaced exactly 60° apart force six unit-circle contacts with a common orientation, excluding straight contacts in that configuration.
+
 ## Results · 14 December 2026
 
 1. [Exclusion of the seventeen-palette profile 261119](261119-full-exclusion.md). No proper six-coloring can simultaneously omit $234$, $356$, and $456$ as unit-equilateral palettes. This excludes one of the seven exact-seventeen profile classes; the lower bound remains seventeen.
