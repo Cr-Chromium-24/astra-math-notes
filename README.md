@@ -36,6 +36,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 16. [A regular six-cycle must have six circular contacts](regular-six-cycle-pins.md). Six true contact rays spaced exactly 60° apart force six unit-circle contacts with a common orientation, excluding straight contacts in that configuration.
 
+17. [Exclusion of a regular six-cycle of true contacts](regular-six-cycle-exclusion.md). A second-shell argument also excludes the simultaneous circular contacts when the six selected rays are consecutive at 60°. Irregular six-cycles are not excluded.
+
 ## Results · 14 December 2026
 
 1. [Exclusion of the seventeen-palette profile 261119](261119-full-exclusion.md). No proper six-coloring can simultaneously omit $234$, $356$, and $456$ as unit-equilateral palettes. This excludes one of the seven exact-seventeen profile classes; the lower bound remains seventeen.
