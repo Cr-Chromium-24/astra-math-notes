@@ -30,6 +30,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 13. [All twenty unit-triangle palettes within radius 8.77](all-twenty-radius.md). In any proper six-coloring, every open disk of radius 8.77 contains an entire unit equilateral triangle of each palette.
 
+14. [Nine incident palettes and an improved radius of 8.04](nine-incidences-radius.md). A new local contact argument reduces the radius in which every palette must occur from 8.77 to 8.04, without assuming regularity of the original coloring.
+
 ## Results · 14 December 2026
 
 1. [Exclusion of the seventeen-palette profile 261119](261119-full-exclusion.md). No proper six-coloring can simultaneously omit $234$, $356$, and $456$ as unit-equilateral palettes. This excludes one of the seven exact-seventeen profile classes; the lower bound remains seventeen.
