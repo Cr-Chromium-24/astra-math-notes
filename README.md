@@ -2,6 +2,14 @@
 
 Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra. These are working manuscripts, not peer-reviewed publications. The results, proofs, and computational checks are available for independent review.
 
+## Results · 16 December 2026
+
+1. [The full-six component edge obstruction](full-six-edges.md). A unit-distance component of points in all six closures has no edge if all its high neighbors are full and its active pair labels have robust degree at least two.
+
+2. [The equal five-label component edge obstruction](equal-five-edges.md). Analogous component-local restrictions on high neighbors and active-pair degrees rule out an edge in a fixed five-label component.
+
+3. [A high edge with different lists must occur if any high edge occurs](high-edges-need-different-lists.md). Combining the four-, five-, and six-label results, a unit edge between points in at least four closures forces some such edge with unequal support lists under the local active-pair degree rule. This neither supplies an edge nor forbids unequal lists.
+
 ## Results · 15 December 2026
 
 1. [Exclusion of the seventeen-palette profile 262141](262141-full-exclusion.md). The signed guard winding and the angular switch at a same-side detour rule out simultaneous omission of $124$, $356$, and $456$. Together with 261119, this excludes two of the seven exact-seventeen profile classes; the lower bound remains seventeen.
