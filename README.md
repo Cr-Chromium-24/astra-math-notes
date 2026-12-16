@@ -32,6 +32,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 14. [No mixed low primaries at a one-active four-six edge](one-active-ab-exclusion.md). Under the stated fixed-component hypotheses, two low common neighbors must have identical lists consisting of the active pair and one missing color; this leaves repeated singles and cases with a full common neighbor.
 
+15. [Two low primaries force passage at a four-six edge](one-active-aa-passage.md), with the [required order clarification](one-active-aa-17a-orders.md). Under the fixed local hypotheses, the two low common neighbors must have the same single outsider, and the other outsider must pass through the full endpoint on the unit circle of the four-site. This does not exclude such a passage or a full primary.
+
 ## Results · 15 December 2026
 
 1. [Exclusion of the seventeen-palette profile 262141](262141-full-exclusion.md). The signed guard winding and the angular switch at a same-side detour rule out simultaneous omission of $124$, $356$, and $456$. Together with 261119, this excludes two of the seven exact-seventeen profile classes; the lower bound remains seventeen.
