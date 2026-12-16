@@ -20,6 +20,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 8. [Deleting an active pair leaves at most two robust components](active-pair-deletion.md). A replacement of a dense-open sample can enforce this rule everywhere without creating new closed unit links, but need not preserve particular sites. A separate [four-six obstruction](four-six-distinct-outsiders.md) excludes two distinct single-outsider primaries in a fixed sample under the stated local assumptions.
 
+9. [A two-window degree obstruction](two-window-degree.md) and [a bound on signed return intervals](signed-return-intervals.md). Four local geometric hypotheses force a color to have contact degree at most one; an application bounds an entire return set by two open components under the stated partner and coverage hypotheses, without a first-switch assumption.
+
 ## Results · 15 December 2026
 
 1. [Exclusion of the seventeen-palette profile 262141](262141-full-exclusion.md). The signed guard winding and the angular switch at a same-side detour rule out simultaneous omission of $124$, $356$, and $456$. Together with 261119, this excludes two of the seven exact-seventeen profile classes; the lower bound remains seventeen.
