@@ -40,6 +40,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 18. [A low primary at a four–six edge needs both outsiders](four-six-single-exclusion.md). In the fixed local sample of items 16–17, a low common unit neighbor of a four-site and a full site must carry both hues absent at the four-site. One low double and one full neighbor, or two full neighbors, remain possible in the classification. Independently checked AI-assisted hand proof; not peer reviewed.
 
+19. [A low double cannot face a full common neighbor](four-six-low-double.md). Together with items 16 and 18, this forces both common unit neighbors of a four-site and a full site to be full under the fixed hypotheses, and hence six full vertices of the regular unit hexagon around that four-site. The result does not establish that such an edge must exist. Independently checked AI-assisted hand proof; not peer reviewed.
+
 ## Results · 15 December 2026
 
 1. [Exclusion of the seventeen-palette profile 262141](262141-full-exclusion.md). The signed guard winding and the angular switch at a same-side detour rule out simultaneous omission of $124$, $356$, and $456$. Together with 261119, this excludes two of the seven exact-seventeen profile classes; the lower bound remains seventeen.
