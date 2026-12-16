@@ -38,6 +38,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 17. [Passage at a low single primary](four-six-single-passage.md). Under the fixed hypotheses of item 16, if exactly one common unit neighbor is full and the low neighbor has the sole active pair of the four-site plus one outsider, that outsider occurs on both sides of the low neighbor on the unit circle of the full endpoint. The passing case and the other configurations remain open. Independently checked AI-assisted working proof; not peer reviewed.
 
+18. [A low primary at a four–six edge needs both outsiders](four-six-single-exclusion.md). In the fixed local sample of items 16–17, a low common unit neighbor of a four-site and a full site must carry both hues absent at the four-site. One low double and one full neighbor, or two full neighbors, remain possible in the classification. Independently checked AI-assisted hand proof; not peer reviewed.
+
 ## Results · 15 December 2026
 
 1. [Exclusion of the seventeen-palette profile 262141](262141-full-exclusion.md). The signed guard winding and the angular switch at a same-side detour rule out simultaneous omission of $124$, $356$, and $456$. Together with 261119, this excludes two of the seven exact-seventeen profile classes; the lower bound remains seventeen.
