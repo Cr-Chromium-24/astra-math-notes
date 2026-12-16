@@ -28,6 +28,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 12. [A two-slot order obstruction on unit circles](plane6_two_slot_order.md), with the [required geometric correction](plane6_two_slot_order_erratum.md) and [angular order criterion](plane6_two_slot_criterion.md). Under the stated local support and contact-degree hypotheses, the same pair cannot contact on both designated slots. The criterion orders the two through-pair parameter sets and does not require finitely many switches.
 
+13. [A forced passage at a mixed four-six edge](one-active-ab-mixed-edge.md). Under fixed local hypotheses, the common outsider passes through the single-outsider neighbor. If the second outsider passes through the double-outsider neighbor, exact complementary-pair arcs cannot accumulate at the four-site and connected common-outsider rays cannot have opposite strict projections.
+
 ## Results · 15 December 2026
 
 1. [Exclusion of the seventeen-palette profile 262141](262141-full-exclusion.md). The signed guard winding and the angular switch at a same-side detour rule out simultaneous omission of $124$, $356$, and $456$. Together with 261119, this excludes two of the seven exact-seventeen profile classes; the lower bound remains seventeen.
