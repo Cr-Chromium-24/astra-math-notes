@@ -42,6 +42,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 19. [A low double cannot face a full common neighbor](four-six-low-double.md). Together with items 16 and 18, this forces both common unit neighbors of a four-site and a full site to be full under the fixed hypotheses, and hence six full vertices of the regular unit hexagon around that four-site. The result does not establish that such an edge must exist. Independently checked AI-assisted hand proof; not peer reviewed.
 
+20. [A four-site cannot be surrounded by full hexagons](four-six-full-hexagon.md). This excludes every four–full unit edge in one fixed high component satisfying the stated assumptions, by ruling out the final full-hexagon configuration left by item 19. Independently checked AI-assisted hand proof; not peer reviewed.
+
+21. [A change of list away from the full sites](high-edges-need-different-nonfull-lists.md). Under the stated fixed-component hypotheses, an edge incident to a five- or six-site forces an unequal-list edge between two nonfull sites in the same component. The whole-graph corollary also assumes a high edge exists and the hypotheses hold for every component with an edge. Independently checked AI-assisted deduction; not peer reviewed.
+
 ## Results · 15 December 2026
 
 1. [Exclusion of the seventeen-palette profile 262141](262141-full-exclusion.md). The signed guard winding and the angular switch at a same-side detour rule out simultaneous omission of $124$, $356$, and $456$. Together with 261119, this excludes two of the seven exact-seventeen profile classes; the lower bound remains seventeen.
