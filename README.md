@@ -16,6 +16,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 6. [A five-six edge forces different lists off the full vertices](five-six-nonfull.md). Under the active-pair degree rule, any high component with an edge incident to a five-site contains an unequal-list edge with neither endpoint full.
 
+7. [A dual four-six edge forces different nonfull lists](dual-four-six.md). In a fixed dense-open sample satisfying the listed local degree, witness, and no-move assumptions, a dual four-six edge forces an unequal-list edge with neither endpoint full in the same component.
+
 ## Results · 15 December 2026
 
 1. [Exclusion of the seventeen-palette profile 262141](262141-full-exclusion.md). The signed guard winding and the angular switch at a same-side detour rule out simultaneous omission of $124$, $356$, and $456$. Together with 261119, this excludes two of the seven exact-seventeen profile classes; the lower bound remains seventeen.
