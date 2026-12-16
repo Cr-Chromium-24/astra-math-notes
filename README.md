@@ -64,6 +64,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 30. [Different five-lists: a component must contain a mixed order or a passage-free edge](unequal-five-passage-free.md). In a jointly terminal sample, any component with an unequal-list five–five edge contains a four–five edge or an unequal five–five edge with neither private passage. The existence statement is for the same component, not for a prescribed edge. The three remaining targets in the replacement sample are unequal four–four, four–five, and passage-free unequal five–five. Independently checked AI-assisted hand proof; not peer reviewed.
 
+31. [Different five-lists force a matched endpoint or a mixed order](unequal-five-matched-end.md). A jointly terminal component with an unequal five–five edge either contains a four–five edge or some unequal five–five edge with two disjoint active pairs at at least one endpoint. The stronger same-edge statement is item 32. Independently checked AI-assisted hand proof; not peer reviewed.
+
+32. [The matched endpoint can be chosen on a passage-free edge](neither-five-14-same-edge.md). With no four–five edge, every edge-containing component of the passage-free unequal five–five subgraph has an edge with both properties: neither private passage and a matched endpoint. No claim is made about a prescribed edge, nor are these matched configurations excluded. Independently checked AI-assisted hand proof; not peer reviewed.
+
 ## Results · 15 December 2026
 
 1. [Exclusion of the seventeen-palette profile 262141](262141-full-exclusion.md). The signed guard winding and the angular switch at a same-side detour rule out simultaneous omission of $124$, $356$, and $456$. Together with 261119, this excludes two of the seven exact-seventeen profile classes; the lower bound remains seventeen.
