@@ -58,6 +58,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 27. [A one-sided propagation law from two complementary contacts](plane6_complementary_arc_propagation.md). Under the stated local angle and support assumptions, two earlier complementary contacts prevent an interior start of the specified two-hue through locus: it is empty or an initial interval, without a finiteness assumption. Independently checked AI-assisted local proof; not peer reviewed. Neither item excludes an arbitrary unequal edge.
 
+28. [Binary-component preparation](binary-component-preparation.md). A fresh jointly terminal sample may be prepared in which each hue at every exact two-site has a nontrivial closed component through that site. The preparation does not retain a prescribed chart. Independently checked AI-assisted proof; not peer reviewed.
+
+29. [Differing five-lists: a private passage forces a repeated row](unequal-five-repeated-row.md). In one jointly terminal sample, assuming a private hue passes at an unequal five–five edge and the specified rims have no four-sites, the support lists on the unit hexagon are forced except for the two listed choices at the opposite vertex. The repeated rows and the neither-passage branch remain open. Independently checked AI-assisted hand proof; not peer reviewed.
+
 ## Results · 15 December 2026
 
 1. [Exclusion of the seventeen-palette profile 262141](262141-full-exclusion.md). The signed guard winding and the angular switch at a same-side detour rule out simultaneous omission of $124$, $356$, and $456$. Together with 261119, this excludes two of the seven exact-seventeen profile classes; the lower bound remains seventeen.
