@@ -54,6 +54,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 25. [High-site existence via the actual boundary traces of terminal triples](terminal-high-site.md). Every terminal sample in item 23 has a point with at least four supported hues, independently of the older four-support cycle-site theorem. Together with items 21 and 24, this forces an unequal-list edge with both endpoints nonfull in the terminal sample. The possible orders are 4–4, 4–5 and 5–5. This does not rule out that edge or resolve plane six-colorability. Independently checked AI-assisted hand proof; not peer reviewed.
 
+26. [Four alternating switches force a third neighboring hue](plane6_four_alternating_switches.md). Eight specified one-sided through arcs, two supported hub hues and the active-label degree condition at the two middle sites force one middle list to contain a hue outside the four specified hues. Independently checked AI-assisted local proof; not peer reviewed.
+
+27. [A one-sided propagation law from two complementary contacts](plane6_complementary_arc_propagation.md). Under the stated local angle and support assumptions, two earlier complementary contacts prevent an interior start of the specified two-hue through locus: it is empty or an initial interval, without a finiteness assumption. Independently checked AI-assisted local proof; not peer reviewed. Neither item excludes an arbitrary unequal edge.
+
 ## Results · 15 December 2026
 
 1. [Exclusion of the seventeen-palette profile 262141](262141-full-exclusion.md). The signed guard winding and the angular switch at a same-side detour rule out simultaneous omission of $124$, $356$, and $456$. Together with 261119, this excludes two of the seven exact-seventeen profile classes; the lower bound remains seventeen.
