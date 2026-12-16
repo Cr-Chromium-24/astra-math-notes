@@ -50,6 +50,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 23. [Simultaneous preparation for the nonfull-edge theorem](nonfull-edge-preparation.md). Any proper dense-open six-label sample admits a single prepared sample meeting all assumptions of item 21, with no new closed links and every final high list contained in its original list. The prepared high graph is edgeless or has an unequal-list edge with both endpoints nonfull. High-edge existence is not established. Independently checked AI-assisted hand proof; not peer reviewed.
 
+24. [High edges in a six-hue sample: reducing separation to the empty locus](edgeless-high-locus.md). In the terminal prepared sample of item 23, an edgeless high graph implies there are no high sites at all. The 17 linked hand proofs do not require a positive high-site existence theorem; the stronger entry corollary in the overview explicitly takes that separate antecedent as input. The unequal nonfull-edge alternative remains open. Independently checked AI-assisted hand proof; not peer reviewed.
+
 ## Results · 15 December 2026
 
 1. [Exclusion of the seventeen-palette profile 262141](262141-full-exclusion.md). The signed guard winding and the angular switch at a same-side detour rule out simultaneous omission of $124$, $356$, and $456$. Together with 261119, this excludes two of the seven exact-seventeen profile classes; the lower bound remains seventeen.
