@@ -26,6 +26,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 11. [No two low double-outsider primaries at a one-active four-six edge](one-active-double-primaries.md). Under the same fixed local hypotheses as result 10, the two common neighbors cannot both be low and both carry the two colors missing at the four-site, even when those colors fail to continue through the neighbors. Single-outsider and full-primary cases remain.
 
+12. [A two-slot order obstruction on unit circles](plane6_two_slot_order.md), with the [required geometric correction](plane6_two_slot_order_erratum.md) and [angular order criterion](plane6_two_slot_criterion.md). Under the stated local support and contact-degree hypotheses, the same pair cannot contact on both designated slots. The criterion orders the two through-pair parameter sets and does not require finitely many switches.
+
 ## Results · 15 December 2026
 
 1. [Exclusion of the seventeen-palette profile 262141](262141-full-exclusion.md). The signed guard winding and the angular switch at a same-side detour rule out simultaneous omission of $124$, $356$, and $456$. Together with 261119, this excludes two of the seven exact-seventeen profile classes; the lower bound remains seventeen.
