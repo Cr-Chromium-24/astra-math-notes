@@ -1,0 +1,27 @@
+# 2. Repeated mixed shoulders: a whole 12 arm
+
+Part of [Two through double-outsider primaries](one-active-through-doubles.md). Continue [Part 1](one-active-bb-1-shoulders.md). By relabeling assume x₁=x₅=S=13 with omitted mixed pair R=24. Thus near the original phase x₁=x₅=13, x₂=x₄=km. At X one of 2,4 has true sectors about left directions 150 and 210, the other about right directions 30 and 330 (use fixed generic rays on both sides as needed). The sector comparison of Part 1 §§1–2 gives their limiting-support closed left and right half-plane bounds and 24 is active cofinally at x₃ near Y. Neither 2 nor 4 can occur on Γ_X at projective angles in [60,120], by strict straddling. Thus U,V are exactly km, A,B exactly 13; C misses 1,3. X is isolated among nearby full sites.
+
+The 3 directions at X are in the same closed half-plane as 2: at Y, in the tangent sectors in which X has its pure 4 rays, only 3 occurs (Y uses only Q, and translating to X excludes 4). These give true 3 rays at Y confining F₃ at X to the corresponding side of the disk of Y.
+
+## 1. A common forbidden pair of vertical rays
+
+At X, 2 and 4 cannot have additional opposite true vertical rays. Indeed in that case all generic slots x₁,x₂ throughout 0<t<60, or all x₀,x₁ there, lose 2 and 4 by strict straddling against the four fixed sloping rays. These two consecutive slots must be complementary pairs from Z=13km. The assignment changes since x₁ progresses from 13 to km. At an interior change their actual lists contain at least three letters each and no others. Two adjacent low triples are impossible by the shared-two test. A four-site Z with an adjacent low confined to Z violates the low-primary test; two fours violate the prohibited triangle with X. This proves the assertion. The same reasoning applies with just the two slopes for each hue and the indicated limiting directions of true arms.
+
+## 2. A full P arm
+
+Suppose y₀=P on a whole lower arm, allowing extras. Then 1,2 have actual downward rays at X. Since the 24 activations accumulating at Y force strict opposite signs of the entire supports, 2 cannot have the upward limiting direction. Thus an upper y₀ arm has one fixed outsider k by Part 1 §3. All m directions are strictly in (210,330).
+
+If 2 is the right label, then C lacks 2 by the rightward true rays and the downward P arm, whose points are strictly farther than one from C. Hence x₀+=4m, since C lacks 1,3 and the column avoids k. The 4 ray at 150 is on the negative side of this activation, so all m directions are strictly in (270,330): use positive projection on all small positive radii; 270 itself is impossible. Transfer m to 2 in the short wedge bounded by the P arm and a 2 ray near 330, prohibited by the wedge condition of the overview.
+
+Thus 2 is left and 4 right. At generic negative offsets x₀ uses at least two of 4,k,m. If it uses 4,k, then the corresponding upper-right tangent sector at X with direction 90+t can use only 1: 2,3 cannot occur on the right and m cannot occur near vertical. This would give an upward true direction for 1, impossible with its true downward direction against A.
+
+If x₀=km cofinally on that side, the opposite x₃ is an exact central pair by the opposite-union bound. It uses at least one of 1,4 unless it is 23. In the latter case the upper-right sector could use 1,4 and needs an extra check. This case is impossible: the true downward 1 ray puts all 3 directions in (30,150) by the 13 activations at A and B. For 23 active near the direction of Y on negative offsets, the 2 ray at 150 forces 3 strictly negative there. But 3 has only left, upper directions, all with strictly positive projection on any such radius just below 180. Thus the sector allows at most one of 1,4, giving a true upward limiting direction in it. This is impossible for 1 as above and for 4 by §1.
+
+It follows x₀−=4m throughout. By the true 4 ray at 30, every m direction has negative projection on all small negative radii, so lies strictly in (210,270). The forbidden wedge now transfers m to 2 between a 2 ray near 210 and the downward P arm. Reflection handles an upper P arm.
+
+## 3. Remaining recurring case
+
+Cofinal P in y₀ can occur only on one side by the 24 activation and full signs. If it recurs on the lower side (reflecting if needed), the upper arm must have a fixed outsider k. The lower side cannot be a P arm by §2, so low P+h boundaries approach X from below. (A nearby high site on Γ_Y cannot be full, and a four-site 1234 would have a whole P neighborhood, with its own reverse activation forcing X on its axis. Equivalently, for a mixed boundary carrying an outsider no nonfull high site is possible.) At such a boundary z the robust triple has complementary coverage by 34 plus the other outsider h′. Since 3 is absent near C, the transverse intersection z+X must carry 4 and h′. If 2 is the right label, h′ cannot be k: 4 and k near z+X both lie outside the open disk of X by the left 4 rays and the upper k arm. They could not cover the transverse arc. Thus only P+k boundaries are then possible.
+
+The vertical directions in §2 used the full connected lower P arm. They have not been inferred from mere recurrence. We handle recurring P in Parts 3–5, and the two exterior arms in Part 7.

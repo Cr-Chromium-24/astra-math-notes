@@ -22,6 +22,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 9. [A two-window degree obstruction](two-window-degree.md) and [a bound on signed return intervals](signed-return-intervals.md). Four local geometric hypotheses force a color to have contact degree at most one; an application bounds an entire return set by two open components under the stated partner and coverage hypotheses, without a first-switch assumption.
 
+10. [Two through double-outsider primaries at a one-active four-six edge](one-active-through-doubles.md), with the [required marker correction](one-active-bb-6-markers.md). Under the stated fixed-component and local no-move hypotheses, the two colors absent at the four-site cannot both pass through both low common neighbors on the full site's unit circle.
+
 ## Results · 15 December 2026
 
 1. [Exclusion of the seventeen-palette profile 262141](262141-full-exclusion.md). The signed guard winding and the angular switch at a same-side detour rule out simultaneous omission of $124$, $356$, and $456$. Together with 261119, this excludes two of the seven exact-seventeen profile classes; the lower bound remains seventeen.

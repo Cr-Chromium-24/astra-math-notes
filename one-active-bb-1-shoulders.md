@@ -1,0 +1,68 @@
+# 1. Agreement of the shoulder pairs
+
+Part of [Two through double-outsider primaries](one-active-through-doubles.md). Assume both k,m pass through both U,V on Γ_X. Write P=12, Q=34, F=km and
+
+      Wⱼ=e_{60j},  uⱼ=e_{60j+t},  yⱼ=Y+uⱼ,  xⱼ=X+uⱼ,
+      A=X+U,  B=X+V,  C=2X.
+
+Use the conventions in [repeated-P Part 1 §1](one-active-p-1-entry.md) and [the primary and contact tests, §§1–2](dual-four-six-1-rules.md). In particular a direction at a center means a limiting secant direction of the full closed support. A true ray uses a connected arm through the center. A strict comparison by that arm with a witness confines the entire support near the witness to the corresponding closed radial side. At an interior activation radius of an exact pair a true ray of one member forces *all* directions of the other to have strictly opposite projection sign. Limits of true directions at a fixed center in a fixed hue still use a connected set, by taking the union of the arms.
+
+Generic arguments are chosen in the dense open set of locally constant lists for the indicated finite system of moving slots, omitting specified exceptional angles. Cofinality and passage to an endpoint use the convention of repeated-P Part 1 §1. Opposite unions of generic slots have size at most four on a full rim, and use at most two central letters on a four-site rim with a full neighbor. Near a phase, ± on a slot refers to sufficiently small positive and negative offsets respectively.
+
+## 1. Mixed binary sectors
+
+For any four-site Y and full neighbor X in this setup with Y's sole active pair P, suppose two opposite tangent sectors at X, about a nonvertical line, are covered by a mixed pair R, say 24. Then **24 is active at X on exact pair intervals accumulating at Y**. Consequently the sectors are pure and opposite in their two labels, giving true rays of 2,4 at X. At Y each of these two labels is confined respectively to a different closed side of Γ_X by nonstraddling.
+
+Indeed take two distinct lines in the sectors through X, transverse to Γ_Y there; use [the binary projection test, §4](full-six-edges-1-rules.md). Every common 24 continuum sufficiently near Y is confined to Γ_X. Suppose no exact 24 interval occurs arbitrarily near Y on Γ_X. Every nonsingleton involving 2 sufficiently near Y must carry 3: otherwise its robust graph needs 24 since 12 is locally nonrobust, and near this point one can exclude 3. The common 24 continua giving robustness are confined to Γ_X, hence provide actual arcs. Inside these arcs, 1 cannot occur on a whole subarc by the nonrobustness of 12, so an exact 24 subarc occurs. Contradiction. Thus the absence of such intervals would give a single target 3 for 2. This proves the activation. The purity follows by nonrobustness at X; the opposite choices follow by nonstraddling against Y.
+
+## 2. Application to two through double primaries
+
+At W₂=e₁₂₀ and W₄=e₂₄₀ both outsiders are absent by transverse chords to U,V, respectively. Thus y₂,y₄ carry P throughout. In particular U,V have no member of P by transverse chords. The slots y₁,y₅ on Γ_Y near U,V use only k,m: by the central opposite-union bound against y₄,y₂ they cannot have 3 or 4 either at generic arguments.
+
+With X all-label witnessed, x₁,x₅ near A=X+U and B=X+V are exact central pairs at generic arguments: they omit k,m by the through-arc chords and need two labels, and their opposite slots include k,m. The opposite-union bound gives the upper estimate. At any such sample take the projective radius n through the slot. Opposite tangent sectors at X permit only R, the remaining two central letters. Simultaneously the translated sectors at Y permit only Q, since y₂ or y₄ carries P at the same projective radius. Thus:
+
+* For an x₁ or x₅ mixed pair, §1 gives pure opposite sectors at X. Its complementary central pair has exact activation arcs accumulating at Y on Γ_X.
+* If the pair is P, the sectors at X and Y use the same binary Q; hence each is pure. Indeed for corresponding points the two-label neighborhoods at unit distance rule out a nonsingleton by robust connectedness and the two-label ball test. Their choices at corresponding points differ by the unit translation; the two opposite sectors at each site use distinct letters by nonstraddling. Thus these Q labels have opposite disk roles at both centers.
+* If the pair is Q then the sectors at X allow P. They are again pure and opposite whenever P is nonrobust at X. If 12 is robust there this argument alone gives no purity.
+
+Whenever one of the omitted pairs is mixed, X is isolated among nearby full sites: both members have true arms and at their activation all limiting secants in the two supports have strict opposite signs.
+
+## 3. An anchored upper/lower outsider test
+
+In the same setting, if X is isolated among full sites on Γ_Y and P is absent as a pair on a punctured side in y₀, there is an outsider through that whole one-sided arc with the opposite outsider through the matching y₁,y₅ arms. All sufficiently near y₀ arguments using outsiders land at low sites: near an off-axis high site a four-list would be S(Y), with no outsider, and five-sites and other full sites have been excluded. This uses the original component condition of no unequal nonfull edges and no five-sites. Use the low double-outsider comparison of dual-four-six Part 1 §2 on the three consecutive slots. A true upper k arm places every m direction at X strictly between 210 and 330 by the km activations at U,V (use the cofinal exact activations and the tangent gaps of the through-arcs to exclude equality), and reflection gives the other cases.
+
+This is conditional on the indicated isolation and lack of P on that side.
+
+## 4. Low shoulders
+
+Neither A nor B can be high. Indeed k,m are absent by the through chords from U,V. If A carried 1234, the slot A+u₄ near X would omit both outsiders by the x₄ column. Hence A would have an active pair (by the central-only test), and just one by no dual. This pair would pass through X on Γ_A.
+
+Such passage is impossible. On Γ_X outside the XA diameter only the remaining four letters T could occur. Thus generic slots alternate complementary pairs of T. A change of this assignment must occur by the 60° shift; it cannot be at the diameter phase since near A the remaining central pair alone is possible, fixing the whole alternating assignment. At a change every actual list has at least three members of T and no other labels. Neighboring low triples are impossible by the full-rim comparison. Neighboring fours are impossible by the triangle exclusion. A low next to a four with list T is also impossible by the no-outsider primary test. The argument at B is identical.
+
+## 5. No changes at either shoulder
+
+Take the x₁ slot and let its complementary central pair be called the omitted pair. Its tangent at X is 150+t on the left, 330+t on the right. For x₅ use 210+t on the left and 30+t on the right. A pure omission supplies one letter on each side by §§1–2; a given letter never has true rays on opposite sides since Y is its unit witness. A mixed omitted pair has the stronger full direction bounds: each member is confined to the corresponding closed horizontal half-plane in limiting direction. Indeed both members have true rays on their respective sides and the complementary mixed pair itself is active on exact intervals arbitrarily near Y on Γ_X; use the opposite signs for both entire supports at those activations.
+
+At either slot, if two or more distinct pairs are cofinal, all pairs are drawn from a fixed triple by §4. The omitted pairs therefore share a letter i. At least one occurring pair is mixed. Every mixed omission gives i the same horizontal side by the preceding paragraph, and the other letter of each such omission the opposite side. This also applies to any pure nonmixed omission by nonstraddling. An omission not known pure can only be P=12, when the slot is Q. In this case its common letter i has the full direction bound from a mixed omission. Thus the opposite tangent sector to the i side requires the other omitted letter there alone. Consequently **each varying letter, when omitted, supplies an actual ray on the same fixed side**, even without purity of the whole P omission.
+
+Three ordered generic arguments with such a letter omitted at the outer two and used at the middle are impossible: the two true rays project strictly oppositely on the middle radius. Hence each omission choice occurs on an order-convex subset of the generic samples. After shortening, the slot is fixed on each of the two punctured sides. If those choices differ, write them as qp and qr for negative and positive offsets. Their common letter q passes through on Γ_X. The true ray of p from a positive offset has a strict projection toward its negative-offset witness of opposite sign to that of r from a negative offset toward its positive-offset witness, by the same fixed-side rule. The two activations thus require opposite projection signs of q on the two sides, forcing its limiting directions perpendicular to the limiting radius. This contradicts the tangent gap from q passing through. This proves constancy including across the phase for both slots.
+
+## 6. Two different constant choices
+
+If the pairs in x₁,x₅ are disjoint, x₀=km throughout, making y₀=P throughout and giving both P labels through X on Γ_Y. This is the impossible through-pair argument of §4, applied at Y instead of A.
+
+Suppose the pairs intersect, say x₁=qr, x₅=qj, and i is the remaining central letter. At least one complementary pair is mixed. Thus i has a full one-side bound; r and j have true rays on the opposite side by the reasoning in §5. If i is on the left then r at 30 and j at 330 make q project negatively toward both 60 and 300; if i is on the right, r at 210 and j at 150 give the reverse. Here one can take the limiting true rays since connected arms through X can be united; strictness of the limiting q tests follows from the through q arcs at A,B. Thus q has all its directions in the open horizontal wedge (150,210) or (330,390) respectively. If both omitted pairs are pure, the bounding directions carry i. More precisely choose fixed adjacent generic bearings slightly inside the wedge, retaining its compact set of q directions. This gives the forbidden wedge of the overview since km is active. Only a Q slot, with possibly impure P omission, remains.
+
+## 7. A Q slot opposite this difficulty
+
+Reflect and name the letters so x₁=34 and x₅=13. Now i=2, q=3, j=1, r=4. The horizontal wedge for 3 is on the side of 2. The omitted mixed pair 24 has opposite true rays at 210 and 30, with signs to be assigned, and has activation arcs on Γ_X arbitrarily near Y. Thus X is isolated among full sites. The vertex C lacks 1,3,4 by the through-arcs at A,B.
+
+On each sufficiently short side in y₀ either P fills the whole side or there is one fixed outsider. In fact a boundary of P with a missing-P state at a punctured point z near X would be low, since a four-site there would have 1234, hence a whole P neighborhood, and full neighbors are isolated locally about X. It is a robust triple P+h by the low switch (a cofinal triple arc suffices too). Then near z+X on Γ_z only the other outsider could provide the complementary coverage, since near C both Q letters are absent. This gives a through-arc against the transverse full witness X. Thus a P side fills throughout or never occurs arbitrarily close; in the latter case use §3 to fix the outsider. The same argument precludes common P+h intervals on a P side.
+
+Both sides cannot be P by §4. If both are outsiders, the choices are opposite by the through veto at U,V. The true upper and lower arms and the km activations toward U,V confine the outsider directions strictly to (30,150) and (210,330), respectively. Neither can be a robust neighbor of 3 in its horizontal wedge. But 3 also has active neighbors 1,4, leaving only 2, contrary to the degree requirement.
+
+Thus one side is P, the other outsider k. The x₀ slots on the k side are necessarily 2m since C admits only 2,k,m. In particular 2 occurs at C. The P arc from X on Γ_Y has points strictly farther from C, so 2 must have the left ray 210, not the right ray 30. Hence 3 lies in (150,210) and 4 has the right ray at 30. The 1 ray opposite the side of 2 is at 330. If the P arm were upper, the 1 ray at 90 would project negatively at the 13 activation near 300, forcing 3 positive there, impossible. Thus P is lower and k upper.
+
+All m directions lie in (210,330) by the upper k arm. The 2m activations in x₀ on small positive offsets, with the 2 ray at 210, force every m direction to have positive projection at each such radius. Hence m directions lie strictly in (270,330), with 270 ruled out already by a single positive offset. At X the lower arm of Γ_Y carries 1 and the other boundary at 330 has an actual 1 sector (choose a fixed generic bearing arbitrarily close within the compact margin). This is the forbidden wedge in the overview with target 1 and active pair km omitting that target.
+
+Consequently x₁=x₅=S for one fixed central pair S. Their through-arcs bar S also at C, and the x₂,x₄ slots are exactly km: any extra letter would have to duplicate the opposite slot and avoid the identical adjacent one, by opposite union and disjointness. These are the three choices S=P, S=Q, or a mixed pair. When S=Q, in particular, U and V have exactly F by the P chords from W₂,W₄ and the Q chords from A,B.
