@@ -52,6 +52,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 24. [High edges in a six-hue sample: reducing separation to the empty locus](edgeless-high-locus.md). In the terminal prepared sample of item 23, an edgeless high graph implies there are no high sites at all. The 17 linked hand proofs do not require a positive high-site existence theorem; the stronger entry corollary in the overview explicitly takes that separate antecedent as input. The unequal nonfull-edge alternative remains open. Independently checked AI-assisted hand proof; not peer reviewed.
 
+25. [High-site existence via the actual boundary traces of terminal triples](terminal-high-site.md). Every terminal sample in item 23 has a point with at least four supported hues, independently of the older four-support cycle-site theorem. Together with items 21 and 24, this forces an unequal-list edge with both endpoints nonfull in the terminal sample. The possible orders are 4–4, 4–5 and 5–5. This does not rule out that edge or resolve plane six-colorability. Independently checked AI-assisted hand proof; not peer reviewed.
+
 ## Results · 15 December 2026
 
 1. [Exclusion of the seventeen-palette profile 262141](262141-full-exclusion.md). The signed guard winding and the angular switch at a same-side detour rule out simultaneous omission of $124$, $356$, and $456$. Together with 261119, this excludes two of the seven exact-seventeen profile classes; the lower bound remains seventeen.
