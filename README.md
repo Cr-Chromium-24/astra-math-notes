@@ -52,6 +52,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 25. [Exclusion of the exact five-site fork](five-fork-31-sixty.md). In the stated jointly terminal sample and high component without a four–five edge, a five-site cannot have active graph exactly P3 + K2. The [length alternatives](five-fork-26-lengths.md) use [hub-only parity](five-fork-11-hub-only.md) and the [strict switch block](five-fork-25-switch-block.md); the [short block](five-fork-27r-short-block.md), [short exclusion](five-fork-28r-short-exclusion.md), [equal lengths](five-fork-29-equal-lengths.md), [long exclusion](five-fork-30-no-long-overlap.md), and final 60-degree proof exhaust the possibilities. Additional active edges, other noncycle types, and general six-colorings are outside this result.
 
+26. [Turn growth in sparse predecessor chains](two-shared-turn-growth.md), using the [strict backward-step turn](two-shared-back-step.md). If every high edge shares exactly two labels, an indefinitely backward chain with two low-ended opposite intervals per step and a unique predecessor at every transmitter must turn with both handednesses infinitely often. A bounded angular quantity grows strictly forward and controls the same-handed turn errors. No existence of such a sparse chain, or exclusion of chains with infinitely many flips, is asserted.
+
 ## Results · 16 December 2026
 
 1. [The full-six component edge obstruction](full-six-edges.md). A unit-distance component of points in all six closures has no edge if all its high neighbors are full and its active pair labels have robust degree at least two.
