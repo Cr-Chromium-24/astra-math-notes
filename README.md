@@ -56,6 +56,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 27. [No eventually sparse backward transmitter walk](two-shared-no-sparse-chain.md). Under the two-shared-label hypothesis, any indefinitely backward transmitter walk in the fixed prepared sample must contain infinitely many transmitters with nonunique predecessors or a failure of the two-low-ended-opposite-interval condition. Dependencies: [limiting cells](two-shared-limiting-cells.md), [four-site blocks](two-shared-no-third-step.md), [flip bound](two-shared-flip-bound.md), [inheritance](two-shared-inheritance.md), [fourth reversal](two-shared-fourth-reversal.md) and its [mandatory SSF+F erratum](two-shared-fourth-reversal-errata.md). This does not exclude nonsparse walks or the two-shared-label hypothesis itself.
 
+28. [Two opposite intervals at a split transmitter](two-shared-opposite-intervals.md), via the [extreme marker](two-shared-extreme-marker.md) and [boundary colors](two-shared-boundary-colors.md). The opposite state consists of precisely two low-ended intervals, one of each exterior color, with no high points. It follows from item 27 that an indefinitely backward transmitter walk has infinitely many occurrences with at least two predecessors. These need not be distinct sites; the branching walks have not been ruled out.
+
 ## Results · 16 December 2026
 
 1. [The full-six component edge obstruction](full-six-edges.md). A unit-distance component of points in all six closures has no edge if all its high neighbors are full and its active pair labels have robust degree at least two.
