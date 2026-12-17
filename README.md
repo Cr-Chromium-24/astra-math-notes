@@ -98,6 +98,30 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 47. [Corrected high-triangle proof and both downstream restorations](two-shared-edge-types-restoration.md). The [two-mixed-vertex replacement](two-shared-mixed-triangle-replacement.md) repairs the faulty robustness inference. Under ordinary terminality and existence of a high edge, both original conclusions follow with the mandatory corrections: some high edge shares at least three labels; and either some high edge shares at least four or one sharing exactly three admits directed cofinal exact shared-pair entry. The two downstream uses were independently checked. No prescribed edge, reciprocal entry, or six-color impossibility is asserted.
 
+48. [An unmatched endpoint at a low double-private primary: the two flanks](five-spanning-deficient-frame.md). At a low double-private primary, forces the two neighboring flanks of a putative unmatched endpoint.
+
+49. [Eliminating the returns at an unmatched endpoint](five-spanning-deficient-returns.md). Excludes the remaining returns, forcing both ends to span whenever an edge has a low primary under the stated assumptions.
+
+50. [A mixed single-private edge: excluding the far return](five-spanning-single-far.md). Rules out the far return in a mixed single-private chart.
+
+51. [The two low flanks of a mixed single-private edge](five-spanning-single-flanks.md). Shows both outer flanks are low and restricts their short-side returns.
+
+52. [A mixed single-private edge: retention and the first forced sender](five-spanning-single-retention.md). Pins two retained labels and the first sender on the short side.
+
+53. [A mixed single-private edge forces a triangle of three different five-lists](five-spanning-single-triangle.md). Forces a triangle of distinct five-lists within the retained component.
+
+54. [The opposite exterior primary of the owner is always low](five-spanning-single-pins.md). Forces the opposite exterior primary low and gives actual directions on both signs.
+
+55. [Fixed complementary pair and active order at a single-primary owner](five-spanning-single-order.md). Fixes the complementary pair and bounds the active order, with cofinal exact arcs.
+
+56. [In the absence of mixed doubles, exterior ownership cycles](five-spanning-single-cycle.md). Without mixed doubles, forces a cyclic assignment of the three directed edges.
+
+57. [Two low primaries when mixed doubles are unavailable](five-spanning-double-reuse.md). Recovers the two-low comparison even when high primaries are allowed elsewhere.
+
+58. [A middle threshold with a possible missing edge in each cycle](five-spanning-cycle-threshold.md). Obtains the needed threshold without assuming three closed cycles.
+
+59. [A mixed edge forces a mixed double somewhere in the retained component](five-spanning-cycle-lock.md). In any eligible edge-containing retained component, either a matched vertex has an isolated label or a mixed edge has a double-private low common unit neighbor. This combines the lock with [the earlier mixed-entry theorem](five-spanning-entry.md); it does not exclude mixed doubles, choose an edge, or settle six-colorability.
+
 ## Results · 16 December 2026
 
 1. [The full-six component edge obstruction](full-six-edges.md). A unit-distance component of points in all six closures has no edge if all its high neighbors are full and its active pair labels have robust degree at least two.
