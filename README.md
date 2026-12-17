@@ -58,6 +58,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 28. [Two opposite intervals at a split transmitter](two-shared-opposite-intervals.md), via the [extreme marker](two-shared-extreme-marker.md) and [boundary colors](two-shared-boundary-colors.md). The opposite state consists of precisely two low-ended intervals, one of each exterior color, with no high points. It follows from item 27 that an indefinitely backward transmitter walk has infinitely many occurrences with at least two predecessors. These need not be distinct sites; the branching walks have not been ruled out.
 
+29. [A high edge forces an edge with at least three shared labels](high-edge-three-shared.md). In a fixed terminal prepared sample with a high edge, the all-two-shared branch is impossible. New ingredients: [four incoming windows](two-shared-four-windows.md), [back-turn without uniqueness](two-shared-back-turn.md), [incoming flips](two-shared-flip-predecessors.md), and [predecessor uniqueness](two-shared-unique-predecessor.md). The conclusion uses the [mandatory fourth-reversal correction](two-shared-fourth-reversal-errata.md); it neither forces a high edge to exist nor excludes edges with three or more shared labels.
+
 ## Results · 16 December 2026
 
 1. [The full-six component edge obstruction](full-six-edges.md). A unit-distance component of points in all six closures has no edge if all its high neighbors are full and its active pair labels have robust degree at least two.
