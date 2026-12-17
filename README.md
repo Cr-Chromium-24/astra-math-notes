@@ -28,6 +28,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 12. [Generic nonsenders on a spanning active five-path are exact pairs](five-path-2-triples.md). In the jointly terminal sample of item 10, every generic slot at an order-five center with a spanning active path is either an exact active pair or contains the missing sixth label; there is no attachment premise. [Automatic attachment and signs](five-path-1-projection.md) use ordinary and binary terminality, and the final exclusion of central triples uses the witnessed-triple moves. This does not exclude the path itself. Independently checked AI-assisted hand proofs; not peer reviewed.
 
+13. [A high triangle forces genuine shared-pair entry](two-shared-triangle-entry.md). If every high edge shares exactly two labels, an actual high triangle forces exact shared-pair open arcs accumulating at the opposite endpoint of some high edge. The target edge need not be in the triangle. If such genuine entry is absent, [mixed and unmixed endpoints cannot alternate across an individual edge](two-shared-unmixed-edges.md); neither class is excluded. Independently checked AI-assisted hand proofs; not peer reviewed.
+
+14. [A five-site fork bars complementary low primaries](five-fork-3-complementary.md). A passage-free unequal five–five edge in a component with no four–five edge cannot have complementary low common neighbors if one endpoint's active graph is precisely a two-edge path plus a disjoint edge. [Projection and sector lemmas](five-fork-1-projection.md) and [the central-triple obstruction](five-fork-2-triples.md) already apply whenever the three specified active edges exist, with additional active edges allowed. This does not exclude the fork itself. Independently checked AI-assisted hand proofs; not peer reviewed.
+
 ## Results · 16 December 2026
 
 1. [The full-six component edge obstruction](full-six-edges.md). A unit-distance component of points in all six closures has no edge if all its high neighbors are full and its active pair labels have robust degree at least two.
