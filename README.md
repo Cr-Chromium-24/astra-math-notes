@@ -2,6 +2,8 @@
 
 Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra. These are working manuscripts, not peer-reviewed publications. The results, proofs, and computational checks are available for independent review.
 
+> **Proof status (17 December 2026):** The all-two-overlap exclusion and directed entry on a three-shared edge are under repair. See [the high-triangle proof gap and affected results](proof-status-two-shared-triangle.md). The weaker pair-entry-or-four-overlap result is not suspended by this gap.
+
 ## Results · 17 December 2026
 
 1. [Three alternatives for passage-free unequal five-lists](matched-five-alternatives.md). In a jointly terminal high component with no four–five edge, every edge-containing passage-free unequal five–five subcomponent has a matched noncyclic vertex, a both-cyclic edge with a low double-private common neighbor, or a triangle of three different five-lists with a cyclic vertex in the subcomponent. None of the alternatives is excluded. Independently checked AI-assisted hand proof; not peer reviewed.
