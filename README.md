@@ -12,6 +12,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 4. [Local tests for four complementary triple sites](four-site-local-tests-overview.md). With the stated local covers, witnesses force true switches; in the ordered configuration, three orientations force the fourth and a positive chord gap. A separate translated-arc criterion rules out a fourth local cover outside its short projective interval, with the stated exceptions. Neither test supplies a general four–four chart. Independently checked AI-assisted hand proofs; not peer reviewed.
 
+5. [A matched noncyclic vertex in each passage-free five-list component](matched-five-noncycle.md). In the setting of item 3, every eligible subcomponent with an edge contains a vertex whose active graph has two disjoint edges but is not a five-cycle. This narrows the target without excluding unequal five–five edges. Independently checked AI-assisted hand proof; not peer reviewed.
+
 ## Results · 16 December 2026
 
 1. [The full-six component edge obstruction](full-six-edges.md). A unit-distance component of points in all six closures has no edge if all its high neighbors are full and its active pair labels have robust degree at least two.
