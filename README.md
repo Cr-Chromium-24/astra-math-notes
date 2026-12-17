@@ -62,6 +62,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 30. [Matched isolates from mixed low primaries on unequal five–five edges](five-path-8-mixed-cycle.md). Under joint preparation, in the specified passage-free no-4–5 component and mixed single-/double-private low-primary pattern, one endpoint has a matched active graph with an isolate. The proof covers the [path](five-path-7-middle-close.md) and cycle cases and joins the [middle-hub rule](five-path-4-mixed-hub.md), [common arc](five-path-5-common-arc.md), and [middle signs](five-path-6-middle-signs.md). A separate [repeated-primary test](five-path-3-repeated.md) excludes a spanning path at the endpoint missing the repeated private hue. Nothing here forces a mixed edge to occur.
 
+31. [Active pairs at every four-label site under the three-shared bound](three-shared-active-entry.md). In an ordinarily prepared sample where every high edge shares at most three labels, every four-site has an active pair, even if it has no high neighbor. The [five-label triangle rule](three-shared-triangle.md) and [spare-label test](three-shared-spare.md) separately constrain the two equilateral poles of a three-shared four–four edge. Neither a high edge nor a four-shared edge is asserted to exist. Independently checked AI-assisted hand proofs; not peer reviewed.
+
 ## Results · 16 December 2026
 
 1. [The full-six component edge obstruction](full-six-edges.md). A unit-distance component of points in all six closures has no edge if all its high neighbors are full and its active pair labels have robust degree at least two.
