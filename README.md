@@ -164,6 +164,18 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 79. [Mandatory corrected proof map for the matched noncycle theorem](matched-five-noncycle-restoration.md). Restores same-component noncycle selection and its dependent selection application under the original scoped hypotheses. Use this reading map in place of the original overview.
 
+80. [A five-site cannot flank a pure–mixed edge without four-site entry](three-shared-five-pure-mixed.md). Excludes a five-site common tip of a pure–mixed edge if there is no four-site entry on three-shared edges.
+
+81. [Two five-site tips: the shared activation cannot occur at both ends](three-shared-five-both-tips.md). Excludes two five-site tips when the two pure ends both activate their shared pair.
+
+82. [Two five-site tips: the private-only end](three-shared-five-private-tip.md). Excludes the remaining two-five-tip pure case with a private-only end.
+
+83. [Splitting two covers through an activated point](three-shared-split-projection.md). Splits two transverse covers into actual arms via a matched projection test.
+
+84. [The opposite high corner of a five-site triangle](three-shared-five-four-tip.md). Excludes an opposite four-site tip in the fixed 5–4–4 triangle under T3 and R4.
+
+85. [The low opposite tip: the private end cannot be dual](three-shared-five-low-dual.md). Under ordinary terminality, overlap at most three, and no four-site entry across a three-shared high edge, any unit triangle with a five-site and two four-sites has the displayed remaining pure–pure form, up to relabeling and reflection. The opposite tip has order two or three, neither four-site is dual, and the translated pair intervals are cofinal, not necessarily full arms. The form is not excluded or claimed realizable. AI-assisted hand proofs independently checked; not peer reviewed.
+
 ## Results · 16 December 2026
 
 1. [The full-six component edge obstruction](full-six-edges.md). A unit-distance component of points in all six closures has no edge if all its high neighbors are full and its active pair labels have robust degree at least two.
