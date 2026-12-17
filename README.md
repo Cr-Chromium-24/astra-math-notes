@@ -14,6 +14,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 5. [A matched noncyclic vertex in each passage-free five-list component](matched-five-noncycle.md). In the setting of item 3, every eligible subcomponent with an edge contains a vertex whose active graph has two disjoint edges but is not a five-cycle. This narrows the target without excluding unequal five–five edges. Independently checked AI-assisted hand proof; not peer reviewed.
 
+6. [Two shared labels force active endpoints](two-shared-active-entry.md). If all high edges in a terminal sample share exactly two labels, each of their endpoints has an active pair. A nonactivating endpoint instead forces a high edge sharing at least three labels somewhere in the same sample. Independently checked AI-assisted hand proof; not peer reviewed.
+
+7. [No active four-cycle at a five-label site](five-cusp-projections.md). Under ordinary terminal preparation, an order-five active graph has no four-cycle; the ends of an exact three-edge active path plus an isolate must be robust neighbors. The [robust articulation theorem](robust-articulation.md) supplies the two antipodal cusp arcs. Independently checked AI-assisted hand proofs; not peer reviewed.
+
 ## Results · 16 December 2026
 
 1. [The full-six component edge obstruction](full-six-edges.md). A unit-distance component of points in all six closures has no edge if all its high neighbors are full and its active pair labels have robust degree at least two.
