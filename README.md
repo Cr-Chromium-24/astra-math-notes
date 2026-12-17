@@ -218,6 +218,16 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 106. [A five-site on a high triangle forces a four-site emitter](three-shared-five-emitter.md). Under ordinary terminality and a global overlap bound of three on high edges, any high triangle containing an order-five site forces an order-four emitter on some exactly three-shared high edge, not necessarily on the triangle. The result does not assert such a triangle exists or resolve six-colorability. AI-assisted hand proofs independently checked; not peer reviewed.
 
+107. [A mixed double: the two inward pairs share a letter](five-spanning-double-disjoint.md). Proves that the two inward nonsender pairs share exactly one label.
+
+108. [Mixed double: signs when the shared inward label is the common primary hue](five-spanning-double-common-signs.md). Restricts the signs in the case where the inward pairs share the common primary label.
+
+109. [Mixed double with a common inward hue: fixed returns on both flanks](five-spanning-double-common-returns.md). Pins the flanking returns under the common-primary assumption.
+
+110. [Mixed double: the shared inward letter cannot be the common primary hue](five-spanning-double-common-close.md). Excludes the common primary label from the intersection of the inward pairs.
+
+111. [A mixed double must have negative primary signs](five-spanning-double-negative.md). In the stated fixed retained five-list component with every matched vertex spanning, the full limiting directions of the common primary label have negative comparison signs at both endpoints of every mixed double, in the normalized frame. This leaves the negative case, not a contradiction. AI-assisted hand proofs independently checked; not peer reviewed.
+
 ## Results · 16 December 2026
 
 1. [The full-six component edge obstruction](full-six-edges.md). A unit-distance component of points in all six closures has no edge if all its high neighbors are full and its active pair labels have robust degree at least two.
