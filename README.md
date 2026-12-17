@@ -146,6 +146,16 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 70. [Mixed neighbors of a five-site: one dual end already forces entry](three-shared-five-one-dual.md). Under ordinary terminality and an overlap bound of three for every high edge, a five-site triangle with two mixed four-neighbors forces four-emitter entry on an exact-three edge if at least one of those neighbors is dual. The edge need not be in the triangle. The both-single case is not covered. AI-assisted hand proofs independently checked; not peer reviewed.
 
+71. [A transverse switch on the five-site circle row](three-shared-five-single-switch.md). Uses exact pair constraints and circle projections to pin the approaching intervals to the five-site.
+
+72. [The two single ends cannot both have split covers](three-shared-five-single-sign.md). Excludes two split covers, leaving cofinal switches in the fixed both-single chart.
+
+73. [The two-switch rows at two single mixed ends](three-shared-five-single-rows.md). Restricts the translated lists and active pairs at the remaining switch sites.
+
+74. [Elimination of the two-switch rows](three-shared-five-single-end.md). Eliminates all three behaviors of the neighboring cover, closing the both-single mixed case under T3 and R4.
+
+75. [A triangle with two mixed neighbors of a five-site forces a four-site emitter](three-shared-five-mixed-neighbors.md). Under ordinary terminality and a global overlap bound of three, the specified five-site triangle with two four-sites each mixed on their mutual two-shared edge forces directed cofinal exact-pair entry from some four-site on a three-shared high edge. This now covers both-single as well as one- and two-dual cases. The edge need not be part of the triangle, and the theorem does not assert that the triangle exists or settle six-colorability. AI-assisted hand proofs independently checked; not peer reviewed.
+
 ## Results · 16 December 2026
 
 1. [The full-six component edge obstruction](full-six-edges.md). A unit-distance component of points in all six closures has no edge if all its high neighbors are full and its active pair labels have robust degree at least two.
