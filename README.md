@@ -122,6 +122,20 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 59. [A mixed edge forces a mixed double somewhere in the retained component](five-spanning-cycle-lock.md). In any eligible edge-containing retained component, either a matched vertex has an isolated label or a mixed edge has a double-private low common unit neighbor. This combines the lock with [the earlier mixed-entry theorem](five-spanning-entry.md); it does not exclude mixed doubles, choose an edge, or settle six-colorability.
 
+60. [The two radial sides at a three-shared dual edge](three-shared-dual-sides.md). At a three-shared edge with a dual four-site, fixes the radial sides and gives reverse entry or the stated two-exterior cover.
+
+61. [Saturated contacts and a one-way four–five edge](three-shared-dual-saturation.md). Gives a saturation test and restricts the common-neighbor lists in a one-way four–five chart.
+
+62. [A five-site and two mixed dual neighbors: the common sign](three-shared-five-sign.md). Determines the true arms and low-single alternative at a five-site between two mixed dual neighbors.
+
+63. [Two dual mixed neighbors of a five-site need an additional double](three-shared-five-second-ring.md). Forces an exterior common neighbor to carry both of the relevant private labels.
+
+64. [Positive sign with an exterior double](three-shared-five-positive.md). Excludes the positive orientation when an exterior double occurs.
+
+65. [The only possible exterior double at a mixed dual triangle with a five-site](three-shared-five-double.md). In the remaining orientation fixes the exterior double list and proves its exterior pair is nonrobust.
+
+66. [No mixed dual–dual triangle at a five-site without four-emitter entry](three-shared-five-dual-mixed.md). In an ordinarily terminal sample where high edges share at most three labels, the specified five-site triangle with two four-sites dual and mixed on their mutual two-shared edge forces some four-site to emit directed cofinal exact-pair entry across an exactly three-shared high edge. The edge need not belong to the given triangle. This is not an exclusion of all such triangles without the no-entry hypothesis, nor a solution to six-colorability. AI-assisted hand proofs independently checked; not peer reviewed.
+
 ## Results · 16 December 2026
 
 1. [The full-six component edge obstruction](full-six-edges.md). A unit-distance component of points in all six closures has no edge if all its high neighbors are full and its active pair labels have robust degree at least two.
