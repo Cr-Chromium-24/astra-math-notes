@@ -8,6 +8,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 2. [No four prescribed alternating triple switches in an open semicircle](semicircle-no-degree.md). The specified signed arrangement of four robust complementary triple switches is impossible, without supplementary order or active-degree assumptions at the two translated intersections. [Geometric proof](semicircle-triple-switches.md) · [Signed intersection](signed-four-circle-intersection.md) · [Opposite signs](opposite-four-circle-intersection.md). Independently checked AI-assisted hand proof; not peer reviewed.
 
+3. [Two outcomes suffice for passage-free unequal five-lists](matched-five-two-outcomes.md). In the exact setting of item 1, the three-distinct-list triangle cannot be the only outcome: the same subcomponent contains either a matched noncyclic vertex or a both-cyclic edge with a low double-private common neighbor. Neither of these is excluded. Independently checked AI-assisted hand proof; not peer reviewed.
+
 ## Results · 16 December 2026
 
 1. [The full-six component edge obstruction](full-six-edges.md). A unit-distance component of points in all six closures has no edge if all its high neighbors are full and its active pair labels have robust degree at least two.
