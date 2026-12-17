@@ -136,6 +136,14 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 66. [No mixed dual–dual triangle at a five-site without four-emitter entry](three-shared-five-dual-mixed.md). In an ordinarily terminal sample where high edges share at most three labels, the specified five-site triangle with two four-sites dual and mixed on their mutual two-shared edge forces some four-site to emit directed cofinal exact-pair entry across an exactly three-shared high edge. The edge need not belong to the given triangle. This is not an exclusion of all such triangles without the no-entry hypothesis, nor a solution to six-colorability. AI-assisted hand proofs independently checked; not peer reviewed.
 
+67. [One mixed dual neighbor suffices for the sign test](three-shared-five-one-sign.md). Adapts the sign and arm comparisons to the case where only one of the two mixed four-sites is dual.
+
+68. [A projected switch excludes a missing arm at the five-site](three-shared-five-one-switch.md). Rules out switches between the candidate letters on the relevant arc by projecting to a translated unit circle.
+
+69. [The dual flank with only cofinal tests on the opposite side](three-shared-five-dual-flank.md). Classifies the exterior flank next to the dual neighbor without treating cofinal arcs at the opposite flank as actual arms.
+
+70. [Mixed neighbors of a five-site: one dual end already forces entry](three-shared-five-one-dual.md). Under ordinary terminality and an overlap bound of three for every high edge, a five-site triangle with two mixed four-neighbors forces four-emitter entry on an exact-three edge if at least one of those neighbors is dual. The edge need not be in the triangle. The both-single case is not covered. AI-assisted hand proofs independently checked; not peer reviewed.
+
 ## Results · 16 December 2026
 
 1. [The full-six component edge obstruction](full-six-edges.md). A unit-distance component of points in all six closures has no edge if all its high neighbors are full and its active pair labels have robust degree at least two.
