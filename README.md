@@ -54,6 +54,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 26. [Turn growth in sparse predecessor chains](two-shared-turn-growth.md), using the [strict backward-step turn](two-shared-back-step.md). If every high edge shares exactly two labels, an indefinitely backward chain with two low-ended opposite intervals per step and a unique predecessor at every transmitter must turn with both handednesses infinitely often. A bounded angular quantity grows strictly forward and controls the same-handed turn errors. No existence of such a sparse chain, or exclusion of chains with infinitely many flips, is asserted.
 
+27. [No eventually sparse backward transmitter walk](two-shared-no-sparse-chain.md). Under the two-shared-label hypothesis, any indefinitely backward transmitter walk in the fixed prepared sample must contain infinitely many transmitters with nonunique predecessors or a failure of the two-low-ended-opposite-interval condition. Dependencies: [limiting cells](two-shared-limiting-cells.md), [four-site blocks](two-shared-no-third-step.md), [flip bound](two-shared-flip-bound.md), [inheritance](two-shared-inheritance.md), [fourth reversal](two-shared-fourth-reversal.md) and its [mandatory SSF+F erratum](two-shared-fourth-reversal-errata.md). This does not exclude nonsparse walks or the two-shared-label hypothesis itself.
+
 ## Results · 16 December 2026
 
 1. [The full-six component edge obstruction](full-six-edges.md). A unit-distance component of points in all six closures has no edge if all its high neighbors are full and its active pair labels have robust degree at least two.
