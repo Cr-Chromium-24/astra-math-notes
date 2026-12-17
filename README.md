@@ -24,6 +24,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 10. [No central triple arc on the specified attached five-path](attached-five-path-triples.md). In the jointly terminal sample of the [new witnessed-triple preparation](witnessed-triple-preparation.md), an active five-vertex path with its first, middle and last labels attached has only exact pairs at generic nonsending positions. The [angular sign test](two-sided-triple-test.md) and [binary-sector lemma](binary-sector-extremes.md) are the main local steps. This does not supply the attachment hypothesis or exclude all five-paths. Independently checked AI-assisted hand proofs; not peer reviewed.
 
+11. [A high edge needs three common labels or a shared activation](two-shared-activation.md). If the high graph in an ordinary terminal sample has an edge, some edge in that same sample either shares at least three labels, or shares exactly two with the common pair active at an endpoint. The [dual-pole reduction](two-shared-dual-entry.md) removes dual endpoints if neither holds. This does not select a prescribed edge or exclude the shared-active case. Independently checked AI-assisted hand proofs; not peer reviewed.
+
+12. [Generic nonsenders on a spanning active five-path are exact pairs](five-path-2-triples.md). In the jointly terminal sample of item 10, every generic slot at an order-five center with a spanning active path is either an exact active pair or contains the missing sixth label; there is no attachment premise. [Automatic attachment and signs](five-path-1-projection.md) use ordinary and binary terminality, and the final exclusion of central triples uses the witnessed-triple moves. This does not exclude the path itself. Independently checked AI-assisted hand proofs; not peer reviewed.
+
 ## Results · 16 December 2026
 
 1. [The full-six component edge obstruction](full-six-edges.md). A unit-distance component of points in all six closures has no edge if all its high neighbors are full and its active pair labels have robust degree at least two.
