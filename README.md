@@ -43,6 +43,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 20. [A mixed receiver at a dual site, under two shared labels](two-shared-forces-mixed.md). In a fixed prepared sample with a high edge and exactly two shared labels on every high edge, some dual four-site has exact shared-pair arcs approaching a mixed four-site. The proof uses [the forced dual endpoint](two-shared-forces-dual.md), [high-tip tangent tests](two-shared-high-tips.md), [edge types](two-shared-edge-types.md), and [primary boundary restrictions](two-shared-primary-boundary.md). The receiver can still be single or dual; see the [single-receiver test](two-shared-mixed-bare.md) and [dual-receiver table](two-shared-mixed-order.md). No complete six-color exclusion is claimed.
 
+21. [Two shared labels force a mixed edge between two dual sites](two-shared-forces-dual-mixed.md). In the hypotheses of item 20, one can select both endpoints to have two active pairs. With the lists ordered as ijcd and ijhg, the pairs are ij/cd and ih/jg; an actual short one-sided exact ij arc reaches the mixed endpoint. This excludes a single receiver as the only possible witness; the mixed-dual configuration itself and general six-colorings are not excluded.
+
 ## Results · 16 December 2026
 
 1. [The full-six component edge obstruction](full-six-edges.md). A unit-distance component of points in all six closures has no edge if all its high neighbors are full and its active pair labels have robust degree at least two.
