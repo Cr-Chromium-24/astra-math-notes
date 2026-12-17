@@ -68,6 +68,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 33. [No opposite single-private primaries sharing one letter at two spanning paths](five-path-13-overlap.md). In the stated jointly terminal component without a four–five edge, the specified passage-free unequal five–five edge cannot have two opposite low single-private primaries sharing exactly one label if both endpoints have spanning active paths. The [path orientations](five-path-9-opposite.md), [low rim](five-path-10-low-rim.md), [forced events](five-path-11-events.md) and [synchronization](five-path-12-synchronize.md) leave two forms, both excluded. Disjoint primary lists and other types are outside the result. Independently checked AI-assisted hand proof; not peer reviewed.
 
+34. [Only three five-site active graphs without high-to-high pair entry](three-shared-five-path.md). In an ordinarily prepared sample with high-edge overlaps at most three and no exact central-pair entry to a high neighbor, every five-site has active graph P4 plus an isolate, P5, or C5. The [common-neighbor lists](three-shared-five-poles.md) and [active-pair list-deletion rule](active-pair-list-deletion.md) support the classification. The hypotheses do not imply that a five-site exists. Independently checked AI-assisted hand proofs; not peer reviewed.
+
 ## Results · 16 December 2026
 
 1. [The full-six component edge obstruction](full-six-edges.md). A unit-distance component of points in all six closures has no edge if all its high neighbors are full and its active pair labels have robust degree at least two.
