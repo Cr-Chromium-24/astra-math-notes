@@ -34,6 +34,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 15. [A high primary at the same five-site fork](five-fork-high-primary.md). In the eligible passage-free component, every exact fork vertex has an incident edge in the same component with a common neighbor of order five or six. If the given edge has two low common neighbors, it may be replaced by a private-leaf edge at the same fork sharing a low double-private primary. This does not exclude the high-primary case or the fork itself. Independently checked AI-assisted hand proof; not peer reviewed.
 
+16. [Two shared labels: approach or activation at both ends](two-shared-double-entry.md). If the high graph in one ordinary terminal sample has an edge, some edge either shares at least three labels, has exact shared-pair arcs accumulating at the other endpoint, or activates its shared pair at both endpoints. With none of these, a finite even-wall argument excludes both the pure and mixed components. The edge is not preassigned, and neither shared-pair alternative has been ruled out here. Independently checked AI-assisted hand proof; not peer reviewed.
+
 ## Results · 16 December 2026
 
 1. [The full-six component edge obstruction](full-six-edges.md). A unit-distance component of points in all six closures has no edge if all its high neighbors are full and its active pair labels have robust degree at least two.

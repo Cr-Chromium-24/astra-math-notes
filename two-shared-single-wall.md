@@ -1,0 +1,56 @@
+# A repaired angular lift and a finite bipartite set of doubles
+
+Working mathematical manuscript. Hand proof, not peer reviewed.
+
+Assume the hypotheses (T), (R), (S) of [the single-activation reduction](two-shared-single-reduction.md) in a terminal sample. We use its conclusions and direction convention. Fix any high-edge endpoint \(C=0\); name its sole active pair ij, its other letters c,d, and the two exteriors h,g. Each outgoing high neighbor on \(\Gamma_C\) has list ijhg and sole activation hg. Its two 60-neighbors on that circle have hg with at most one of c,d.
+
+**Claim.** There is a compact connected set \(B\subset F_c\cup F_d\) in \(1\le |z|\le 2\), crossing from any ray to its opposite in each of the two corresponding closed half-planes. The set D of points in B carrying both c,d is nonempty and finite. All its sites are high and cd is nonrobust at each. Its unit graph has a bipartition into shared-activation and private-activation sites, every edge directed from the former to the latter. Every vertex has a neighbor on each open side of its radial line. In particular a nonempty high graph with (T),(R),(S) forces a finite even cycle of these edges.
+
+The new issue for the [binary wall](equal-four-2-entry.md) is that two exterior doubles **can** occur at 60 degrees apart on the starting circle. We interpolate a third state at certain changes and check the resulting shadow, including artificial states.
+
+## 1. A local replacement in the grid
+
+On \(\Gamma_C\) let P be the closure of exact ij, and H,G the closures of the h,g occurrences outside P. The three closed states cover by the central-pair rule. Each P point retains ij and is low by (R). Hence no three states meet, and repeated P,H or P,G intersections at spacing 60 are impossible by complementary triple coverage. H,G intersections at that spacing are precisely the repetitions of the single-activation reduction: one site is an outgoing high neighbor, the other low. In particular at an outgoing site and its two shifted positions P is absent (at the site by (R), at its neighbors by their lists).
+
+The set U of outgoing sites is compact. For a convergent sequence of them the limit has list ijhg. Any activation there persists at nearby sites with that list by the exact-pair ball and singleton tests. Thus the limit also has just the hg activation. In fact every point sufficiently near U on the circle carrying h,g belongs to U: the same activation persists at any such point, since a short portion of the moving circle runs in an hg-only ball. The point cannot be low by connectedness at an exact pair or by the prepared triple rule, since activation gives nonparallel witnesses but precludes robustness. Thus every such point is high with the original list, and compactness gives a uniform neighborhood with no other exterior doubles. Choose a small open neighborhood of U whose closure and both shifts by 60 are disjoint from P, whose closure misses its own shifts by 60, and with no exterior doubles off U even in its closure. This is possible by compactness and the absence of high triangles. Take the neighborhood empty if U is empty.
+
+Use the cyclic grids of \(6N\) points with generic starting angle in [entry, §2](equal-four-2-entry.md): at all grid points the closed lists and memberships are locally constant. Select any state at each. Choices at spacing 60 are different by transversality. In each grid step with ends H,G in either order whose starting angle lies in the selected neighborhood, insert a detour via P. To synchronize, subdivide every grid step into three equal parts. Detours move to P in the first part, stay there in the middle, move to the destination in the last. Ordinary steps make their sole change, if any, in the middle.
+
+For all sufficiently fine grids, two positions shifted by 60 cannot both use a detour in the same step, and the two neighbors of a detour have no P at either original end of that step. Thus shifted states still differ at all subdivision vertices. Nor can two shifted changes swap the same two states in one substep. For detours this is immediate by synchronization. For two ordinary changes a sequence of swaps on finer grids would limit to a repeated intersection. The only possible repeated intersection is H,G, and one limit is in U; the corresponding step would have been a detour.
+
+Lift the cyclically ordered three states to integers by increments \(0,\pm1\) along the subdivided grid. As in entry §2, the differences over 60 degrees at all subdivision vertices avoid multiples of three and cannot cross one, by the no-swap rule. Reverse signs if needed, so all those differences are positive. Interpolate linearly.
+
+## 2. The wall and its shadow
+
+Use the level \(b(s+u)-b(s)=3/2\) of the lift on the cylinder \(s\bmod 360,\ 0\le u\le120\). At the bottom the difference is zero and at the top it is at least two. The same integer-grid triangulation and parity argument as in [entry, §4](equal-four-2-entry.md) gives a polygonal loop of nonzero winding. Map it by \((s,u)\mapsto e_s+e_{s+u}\) and take a subsequential Hausdorff limit B. This makes sense even when a linear mesh edge lies horizontally in one coordinate: subdividing by the two endpoint angles uses triangles with integral vertex differences so the half-integral level contains no mesh vertex.
+
+At every limiting point write \(z=x+y\), with x,y limiting unit vectors from the two angular coordinates. Pass to a subsequence fixing the states at the two ends of the interpolating **substep** in each coordinate, including possible detours. Their two sets of states jointly include P,H,G, since otherwise the interpolations use only a common unit edge modulo three and cannot have difference \(3/2\). The following rules describe the limiting states.
+
+* At an ordinary step each endpoint state belongs to the actual closed state at the source.
+* At a detour limiting to x, the original endpoints are H,G, hence both actual states hold at x. Thus x lies in U by the choice of neighborhood. It can supply P, or P and one exterior, but no substep of the detour supplies H and G together.
+
+If the two sources coincide at x, at least one comes from a detour, so \(x\in U\). We then have \(2x\in F_c\cup F_d\). Otherwise the circle \(\Gamma_x\) near \(2x\) would admit only its central letters, yielding exact hg arcs arbitrarily close to \(2x\) by the single-activation rule. Their translation to \(\Gamma_C\) forces ij intervals approaching x, contrary to (R). In particular every radius-two point of B is of this form, and **its half is not in** \(F_c\cup F_d\).
+
+Assume next that x,y are distinct, hence nonparallel. If one substep is a detour with limit x, then y supplies at least one of H,G (not an artificial state), hence actually carries h or g. In the absence of c,d at z, the circle \(\Gamma_x\) near z would have hg through by the single-activation rule, impossible against y. This also covers a repeated P at both vertices of the middle substep.
+
+If both steps are ordinary, at least one source x carries two states. For P,H at x and G at y, the exact ijh triple forces g through at z on \(\Gamma_x\) if c,d are absent, impossible against y. The P,G case is symmetric. For H,G supplied by an ordinary change at x with P at y, x is not in U, since any such change sufficiently near U would be a detour. Suppose c,d are absent at z. Approximate y by interiors of exact ij intervals; transversality leaves only h,g at the corresponding sums, both compulsory against x. For high x, this activates hg there (take a small interval at one approximating sum), contrary to x being mixed or incoming. For low x the robust edge at such a sum forces a central hue through on its circle near x, impossible against C. This completes the shadow \(B\subset F_c\cup F_d\).
+
+## 3. Protection and type of the doubles
+
+The half-plane crossings from each ray to its opposite follow by passing to limits of the winding loops as in entry §4. The crossing comparisons of entry §5 still hold: two points on the same ray are strictly within one by \(1\le|z|\le2\) and the half-point exclusion at radius two. Opposite rays are strictly farther than one. Therefore cd is nonrobust at every point of B; D is nonempty, and each double has another double at unit distance on each open side of its radial line. Specifically a nearby robust continuum would be pinned to a circle with center on each crossing, using the closed subsets where all comparisons to the continuum are weakly of one sign; their limiting centers on the two sides cannot coincide. If a crossing had no double in a thin band about distance one from the given double, a compact connected part across the band would be monochromatic, an impossible strict bracket. Without any doubles the whole wall would be monochromatic.
+
+Suppose there is a low double z, necessarily cdk by connectedness. In a source representation as above, choose a source x supplying the state of k (P if k is i or j). The letter k is actually present even if that P is artificial, since every detour limit has list ijhg. On each of the two double-neighbor circles near z the letter k is compulsory by local nonrobustness of cd and the singleton test. Thus the two neighbors must lie on the line zx, so one equals x. This requires c,d at x.
+
+For coincident sources this is impossible since \(x\in U\). Otherwise x cannot be an actual single-state point (its k through-arc would exclude z), nor a detour limit. A P switch is low with ij, so not a cd double. A low H,G switch cannot carry cd either. Thus x must be high with list cdhg, an incoming neighbor of C by the edge types. Its only activation is cd. The circle of x near z has only central labels since \(k\in hg\); consequently cd is through there, contrary to nonrobustness at z. This proves all doubles high.
+
+## 4. Finiteness
+
+Two adjacent doubles share exactly cd. Their edge is not mixed, since a shared pair on a mixed edge is robust by the activated degree condition. Hence one activates cd, the other its own private pair, and the two classes form a bipartition. Both are compact: activation at a limit point persists at all sufficiently close sites with its same list, and all nearby high sites have that same four-list.
+
+Take a private site w adjacent to a shared site z in D. Choose an interior radius of the private activation at w nonparallel to the edge. The tangent sectors miss the private pair and therefore are pure c and d, one each by the [active-pair deletion rule](active-pair-deletion.md) because cd is nonrobust. Their projections toward z are strictly opposite. Hence c,d near z are confined to opposite closed radial sides of \(\Gamma_w\). Using both distinct private neighbors of z shows z isolated even among planar cd doubles: they must lie in the intersection of the two circles, locally just z. Compactness makes the shared class finite, and every private vertex lies on two distinct circles centered in that finite class, proving finiteness. The finite bipartite graph has minimum degree at least two, so contains an even cycle.
+
+The argument does not exclude such a finite cycle or assert that the wall itself is a simple curve.
+
+---
+
+Prepared with GPT-6.3 Astra Persistent. Independently checked hand proof; not peer reviewed.
