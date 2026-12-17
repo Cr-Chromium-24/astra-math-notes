@@ -200,6 +200,24 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 97. [A mixed double cannot have a second nonsender](five-spanning-double-second-close.md). In the stated jointly terminal retained five-list component with every matched vertex spanning, at each end of a mixed double one short side has a fixed nonsender pair on generic samples, and the opposite side always sends on sufficiently short generic samples. This does not rule out additional labels on the sending side or eliminate mixed doubles. AI-assisted hand proofs independently checked; not peer reviewed.
 
+98. [The single-activation five-tip residual: the two further neighbors](three-shared-five-single-tips.md). Synchronizes the three translated pair intervals at two directions and restricts the additional neighbor lists.
+
+99. [A mandatory synchronized boundary in the single-activation five-tip triangle](three-shared-five-single-boundary.md). Forces a genuine boundary at the opposite synchronized approach and constrains its neighboring lists.
+
+100. [A tangent restriction and a shutdown of the second private activation](three-shared-five-single-tangent.md). Locates the low-tip component by external tangency and excludes one active pair at the five-site.
+
+101. [The low opposite neighbor is forced to use the missing letter](three-shared-five-single-missing.md). Eliminates one of the three possible lists at the opposite neighbor.
+
+102. [Four excluded activations at the five-site](three-shared-five-single-graph.md). Reduces the five-site active graph to two required pairs, at most one cross-pair, and an isolated label.
+
+103. [A second high four-site opposite the private end](three-shared-five-single-opposite.md). Forces the opposite four-site and two cofinal local states without assuming isolated switches.
+
+104. [Opposite half-covers rule out the second high end](three-shared-five-single-half.md). Uses two opposed cover germs to exclude the order-four opposite neighbor.
+
+105. [The final low end: two projections and a tangent comparison](three-shared-five-single-close.md). Eliminates the final order-three case by shifted-center projections and a tangent comparison.
+
+106. [A five-site on a high triangle forces a four-site emitter](three-shared-five-emitter.md). Under ordinary terminality and a global overlap bound of three on high edges, any high triangle containing an order-five site forces an order-four emitter on some exactly three-shared high edge, not necessarily on the triangle. The result does not assert such a triangle exists or resolve six-colorability. AI-assisted hand proofs independently checked; not peer reviewed.
+
 ## Results · 16 December 2026
 
 1. [The full-six component edge obstruction](full-six-edges.md). A unit-distance component of points in all six closures has no edge if all its high neighbors are full and its active pair labels have robust degree at least two.
