@@ -1,0 +1,37 @@
+# Incoming directions with both high tips and five-neighbors allowed
+
+Working mathematical manuscript. Prepared with GPT-6.3 Astra Persistent. Hand proof, not peer reviewed.
+
+Use one ordinary terminal sample with (T3),(R3) of [local triangles](three-shared-local-triangles.md) ([emitter qualification](three-shared-local-triangles-errata.md)). Thus high edges share at most three letters and on three-shared ones neither direction has entry, meaning approach of exact intervals of central pairs. We use the [local passage](three-shared-local-passage.md) and [no-dual](three-shared-local-no-dual.md) conclusions. High sites have at least four memberships in closed supports. No wholesale prohibition of entry or of high triangles is assumed.
+
+## 1. Double-edge types
+
+Take a sourced wall in the sense of [eligible sites](three-shared-eligible-sites.md): a compact \(B\subset F_c\cup F_d\) with origin \(O\), such that
+
+* \(D=B\cap F_c\cap F_d\) is nonempty, all its sites high of radii in \([1,2]\), with \(cd\) nonrobust there; at each four-site of \(D\), each of its two further letters has a unit witness on \(\Gamma_O\);
+* for every \(w\in D\) each of the two closed half-planes bounded by the line \(Ow\) contains a continuum of \(B\) strictly crossing the unit distance to \(w\), meeting \(\Gamma_w\) only off that line. Each open side contains a unit neighbor of \(w\) in \(D\).
+
+We do not yet assert existence. The conclusions of [radial reflection, §2](three-shared-radial-reflection.md) still hold. Indeed, use the unique activation at four-sites and the radial identity from local passage, which gives the same exclusions of three-shared four–four edges in \(D\), at most one five-neighbor in \(D\) at any four-site, and the radius bound \(\sqrt{3/2}\) for a four-site with such a neighbor. In place of the last common-tip test there, every four–four edge in \(D\) shares just \(cd\) and both ends activate pure pairs: a mixed activation would leave a wall letter of robust degree at most one. Thus local triangles §3 applies even if a common tip is high. One end is shared (activates \(cd\)), the other private (activates its extra pair). There are no five–five edges or higher endpoints by (T3). Therefore a private vertex exists. Every neighbor of a private vertex in \(D\) is a shared four-site with complementary extras, since the one label at a four-end missing at a five-end cannot activate by local passage.
+
+## 2. Eligible pairs
+
+Name the letters locally at a four-site \(w\), with list \(ijcd\), sole activation \(ij\), and \(cd\) nonrobust. An incoming neighbor is a unit neighbor with list \(cdhg\) activating only \(cd\), where \(h,g\) are exterior at \(w\). Call a pair of distinct incoming neighbors **eligible at \(w\)** if either
+
+1. \(w\) is isolated among planar \(cd\) doubles; or
+2. \(w\) is a private site in some sourced wall for \(cd\), and both neighbors are in its \(D\).
+
+Call \(w\) eligible if it has such a pair. In the second case §1 guarantees such a pair. An eligible \(w\) has only four-site high neighbors sharing two letters with it: all four letters at \(w\) have multiple witnesses by the incoming pair and the activation, incompatible with local passage on a three-shared edge.
+
+At either kind of eligible pair \(w+n_r\) the projective separation of \(n_1,n_2\) is strictly between 0 and 60 degrees. For any finite selection of these wall neighbors, enlarge the selection first in case 2: take both inward- and outward-restricting neighbors on each open side of \(Ow\) by [signed band, §§1–2](binary-wall-signed-band.md). This uses the crossings in §1 and the pure tangent sector test there, pinning nearby planar doubles to \(\Gamma_w\) near each unit double. No finiteness of \(D\) is required.
+
+Here is the exact scope check for [the high-tip comparison](two-shared-high-tips.md) on the resulting finite collection, or on the given pair in case 1. The edges to all selected incoming sites are two-shared. At each low tip of such an edge we have cofinal exact \(ij\) intervals on \(\Gamma_w\) by local triangles §3 and the directed low-tip test. At a high tip the triangle is cyclic by the same classification, giving list \(ijhg\) with sole activation \(hg\); \(c,d\) therefore cover on the circle of that tip near \(w\), since \(hg\) is absent there. These suffice for §1 of the comparison, using isolation or the two inward restrictions to obtain actual arms at high tips. In §2, identical adjacent four-lists are still impossible by (T3), and translation of exact \(ij\) intervals to \(cd\) on the other incoming circle holds by local triangles §2. A translated limit at \(w\) would give robust \(cd\) there. Thus the 60, 180 and 120 degree exclusions and §3 of that comparison apply. We have projectively distinct directions, liftable as \(n_r=\epsilon_r e_{\phi_r}\) in a single angular interval of width below 60, and an interior activation radius \(a\) with all \(a\cdot Je_{\phi_r}\) of the same strict sign. Here \(\epsilon_r\in\{1,-1\}\), \(J\) is positive quarter-turn and the \(e_\phi\) are unit vectors in degrees. It suffices to choose \(a\) nonparallel to the finitely many radii.
+
+## 3. Actual arms and a forbidden interval
+
+On the circle of **any** \(cd\) double unit from \(w\), the letters \(i,j\) cover near \(w\): a list confined to \(cd\) cannot be a singleton by the unit witness or the exact pair by local nonrobustness and connectedness of robust graphs. In case 1 every sufficiently near point retaining \(ij\) has at least four letters by activation persistence, hence retains \(cd\). Thus on each short punctured side on the incoming circles just one of \(i,j\) holds, constant there. They differ on the two sides by transverse activation witnesses.
+
+In case 2 apply [eligible sites, §2](three-shared-eligible-sites.md) on the enlarged finite collection using the coherent \(a\) above instead of a limiting tip. Its annular inequality gives equal \(\epsilon_r\) on each open radial side. Its \(i,j\) cover is now supplied by nonrobustness as just shown. If one component were missing, approaching \(ij\) doubles on the indicated tangent sides would also have \(cd\). The inward and outward restrictions force each open radial side to attain both extreme lifted bearings, impossible by distinctness. We obtain both actual components.
+
+In either case §3 of that same proof now applies: at \(w\) the two activated letters have opposite strict signs on all limiting support directions relative to \(a\). On each incoming neighbor's circle they occupy opposite short punctured sides. Near **every** common unit witness of \(ij\), the two letters are confined to opposite closed radial sides relative to \(w\), by a transverse incoming circle. The same conclusion holds for \(cd\) by signed band §1.
+
+Finally the open shorter interval of projective bearings between the two eligible directions excludes unit witnesses of **either** \(i\) or \(j\) at \(w\). Indeed the \(i\) arms just obtained have directions \(Je_{\phi_r}\) on both circles or their negatives on both, by coherence and the strict signs relative to \(a\). A radius in that interval would strictly straddle these arms. Likewise for \(j\). This argument uses no assumption that the tips supplying coherence are low.

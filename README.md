@@ -92,6 +92,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 45. [A single low primary forces a matching across a spanning endpoint](five-spanning-triple-arm.md). In the specified jointly terminal passage-free unequal five–five setting, a spanning path at the endpoint missing the single low primary's private hue forces a matching at the other end, regardless of the other primary. It does not force a spanning path there. Independently checked AI-assisted hand proof; not peer reviewed.
 
+46. [Directed pair entry on a three-shared high edge, unless some edge shares four](three-shared-directed-entry.md). Any ordinarily terminal sample with a high edge has either an edge sharing at least four closed-support labels or cofinal exact shared-pair arcs on a directed edge sharing exactly three. The proof allows two-shared entries and uses [local triangles](three-shared-local-triangles.md) with its [mandatory high-emitter erratum](three-shared-local-triangles-errata.md), [private passage](three-shared-local-passage.md), [localized transmitters](three-shared-local-transmitters.md), [no dual](three-shared-local-no-dual.md), [incoming tips](three-shared-incoming-tips.md), [sourced walls](three-shared-entry-walls.md) and [wall cuts](three-shared-entry-cut.md). It does not prescribe an edge, require reciprocal entry, or settle six-colorability. Independently checked AI-assisted hand proofs; not peer reviewed.
+
 ## Results · 16 December 2026
 
 1. [The full-six component edge obstruction](full-six-edges.md). A unit-distance component of points in all six closures has no edge if all its high neighbors are full and its active pair labels have robust degree at least two.
