@@ -78,6 +78,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 38. [No repeated double-private primary lists in the third alternative](five-path-20-horizontal.md). In the same jointly terminal passage-free unequal five-list component, if no matched vertex has an isolate and no edge has a high primary, the two low double-private common neighbors must have distinct third labels. The [strict comparison exclusion](five-path-19-repeated-double.md) and horizontal matchings exhaust the repeated-list case. Distinct third labels remain open. Independently checked AI-assisted hand proofs; not peer reviewed.
 
+39. [Two outcomes in an eligible unequal-five component](five-path-26-first.md). In the stated jointly terminal high component with no four–five edge, every edge-containing component of passage-free unequal five–five edges contains either a matched active graph with an isolate or an edge with a high common unit neighbor. The [two-split](five-path-21-two-split.md), [one-split](five-path-22-one-split.md), [short-arm](five-path-23-outer.md), [outer position](five-path-24-events.md), [threshold](five-path-25-thresholds.md), and [first-change](five-path-26-first.md) arguments close the last double-primary alternative. No prescribed-edge or general five–five exclusion is claimed. Independently checked AI-assisted hand proofs; not peer reviewed.
+
+40. [A single common neighbor forces the short path at a five-site](three-shared-short-single.md). Under ordinary terminal preparation, all overlaps at most three, and no high-to-high pair entry, any four–five edge with a single primary has two identical single primaries and the entire five-site active graph is P4 plus an isolate. The proof uses the [adjacent-arc exchange](three-shared-adjacent-exchange.md), with no added binary-component preparation. Independently checked AI-assisted hand proofs; not peer reviewed.
+
 ## Results · 16 December 2026
 
 1. [The full-six component edge obstruction](full-six-edges.md). A unit-distance component of points in all six closures has no edge if all its high neighbors are full and its active pair labels have robust degree at least two.
