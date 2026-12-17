@@ -82,6 +82,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 40. [A single common neighbor forces the short path at a five-site](three-shared-short-single.md). Under ordinary terminal preparation, all overlaps at most three, and no high-to-high pair entry, any four–five edge with a single primary has two identical single primaries and the entire five-site active graph is P4 plus an isolate. The proof uses the [adjacent-arc exchange](three-shared-adjacent-exchange.md), with no added binary-component preparation. Independently checked AI-assisted hand proofs; not peer reviewed.
 
+41. [No dual four-sites without pair entry](three-shared-no-dual.md). In an ordinarily terminal sample with high-edge overlaps at most three and no high-to-high cofinal exact active-pair entry, complementary partnerships are impossible and every four-site has exactly one active pair. Independently, [every five-site has active graph P4 plus an isolate](three-shared-short-path.md). The proof uses the [local dual-overlap test](three-shared-dual-overlap.md), [exterior-free states](three-shared-exterior-free-states.md), [local pure-edge tests](three-shared-local-pure.md), [dual rim](three-shared-dual-rim.md), and [five-pole count](three-shared-five-pole-count.md). It does not exclude the entire no-entry branch. Independently checked AI-assisted hand proofs; not peer reviewed.
+
 ## Results · 16 December 2026
 
 1. [The full-six component edge obstruction](full-six-edges.md). A unit-distance component of points in all six closures has no edge if all its high neighbors are full and its active pair labels have robust degree at least two.
