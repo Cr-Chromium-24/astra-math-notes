@@ -20,6 +20,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 8. [A robust pentagon at a matched five-site](five-cut-hamiltonian.md). In the stated terminal sample, a matched order-five site with a different five-list neighbor and no order-four neighbor has a robust Hamilton cycle. In a passage-free component as in item 5, the selected active graph has one of four proper matched pentagon subgraph types. Read Part 1 with the [mandatory complementary-cover clarification](five-cut-1a-cover.md). This does not exclude five–five edges. Independently checked AI-assisted hand proof; not peer reviewed.
 
+9. [Mixed-pair constraints on four-sites](mixed-activation-pinning.md). In the specified high equilateral triangle of complementary four-lists, two mixed-activating vertices force both pure pairs to activate at the third. Separately, if every high edge shares exactly two labels, each [private-pair interval](two-shared-private-pairs.md) transfers across that edge to a fixed active pair meeting the shared labels. These do not exclude general four–four edges. Independently checked AI-assisted hand proofs; not peer reviewed.
+
+10. [No central triple arc on the specified attached five-path](attached-five-path-triples.md). In the jointly terminal sample of the [new witnessed-triple preparation](witnessed-triple-preparation.md), an active five-vertex path with its first, middle and last labels attached has only exact pairs at generic nonsending positions. The [angular sign test](two-sided-triple-test.md) and [binary-sector lemma](binary-sector-extremes.md) are the main local steps. This does not supply the attachment hypothesis or exclude all five-paths. Independently checked AI-assisted hand proofs; not peer reviewed.
+
 ## Results · 16 December 2026
 
 1. [The full-six component edge obstruction](full-six-edges.md). A unit-distance component of points in all six closures has no edge if all its high neighbors are full and its active pair labels have robust degree at least two.
