@@ -45,6 +45,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 21. [Two shared labels force a mixed edge between two dual sites](two-shared-forces-dual-mixed.md). In the hypotheses of item 20, one can select both endpoints to have two active pairs. With the lists ordered as ijcd and ijhg, the pairs are ij/cd and ih/jg; an actual short one-sided exact ij arc reaches the mixed endpoint. This excludes a single receiver as the only possible witness; the mixed-dual configuration itself and general six-colorings are not excluded.
 
+22. [No high neighbor in the open separate-edge span of an exact fork](five-fork-24-away-tie.md). In the same fixed prepared component with no four–five edge, no high neighbor has perpendicular bearing strictly inside the separate-edge span, in either lift. This removes the strict hub-arc restriction from item 19 for interior bearings; boundary and outside bearings are open. Supporting checks: [overlap](five-fork-10-overlap.md), [low endpoint](five-fork-18-endpoint-low.md), [missing hub](five-fork-19-missing-hub.md), [negative](five-fork-20-negative-end.md) and [positive](five-fork-21-positive-end.md) endpoints, [tied endpoint](five-fork-22-tied-end.md), [unique hub tie](five-fork-23-hub-tie.md).
+
 ## Results · 16 December 2026
 
 1. [The full-six component edge obstruction](full-six-edges.md). A unit-distance component of points in all six closures has no edge if all its high neighbors are full and its active pair labels have robust degree at least two.
