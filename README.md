@@ -66,6 +66,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 32. [A high triangle forces an exact-pair entry](three-shared-five-triangle.md). In an ordinarily prepared sample where all high edges share at most three labels, a unit equilateral triangle of high sites guarantees an exact-pair entry somewhere in that same sample. The [all-four case](three-shared-triangle-entry.md) uses the [six-arc alternation rule](three-shared-local-hexagon.md); the other case has two four-sites and one five-site. No high triangle is proved to exist and the triangle-free case remains open. Independently checked AI-assisted hand proofs; not peer reviewed.
 
+33. [No opposite single-private primaries sharing one letter at two spanning paths](five-path-13-overlap.md). In the stated jointly terminal component without a four–five edge, the specified passage-free unequal five–five edge cannot have two opposite low single-private primaries sharing exactly one label if both endpoints have spanning active paths. The [path orientations](five-path-9-opposite.md), [low rim](five-path-10-low-rim.md), [forced events](five-path-11-events.md) and [synchronization](five-path-12-synchronize.md) leave two forms, both excluded. Disjoint primary lists and other types are outside the result. Independently checked AI-assisted hand proof; not peer reviewed.
+
 ## Results · 16 December 2026
 
 1. [The full-six component edge obstruction](full-six-edges.md). A unit-distance component of points in all six closures has no edge if all its high neighbors are full and its active pair labels have robust degree at least two.
