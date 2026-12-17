@@ -4,7 +4,7 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 > **Proof status (17 December 2026):** Both results suspended in the [earlier gap notice](proof-status-two-shared-triangle.md) have been restored after independent checks of the [mixed-triangle replacement](two-shared-mixed-triangle-replacement.md) and [corrected edge classification and downstream arguments](two-shared-edge-types-restoration.md). These corrections are mandatory when reading the original proofs. The result is structural; it does not settle six-colorability.
 
-> **Proof status (17 December 2026):** The matched noncyclic vertex proof for passage-free five-list components is under repair, together with the existence application of the robust-pentagon theorem. See [the circle-side correction notice](proof-status-matched-five-noncycle.md).
+> **Proof status (17 December 2026):** The matched noncyclic vertex theorem and its dependent selection application are restored with the [mandatory corrected proof map](matched-five-noncycle-restoration.md). The [earlier circle-side notice](proof-status-matched-five-noncycle.md) is retained as the record of the gap; use the three replacements linked in the corrected map.
 
 ## Results · 17 December 2026
 
@@ -16,13 +16,13 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 4. [Local tests for four complementary triple sites](four-site-local-tests-overview.md). With the stated local covers, witnesses force true switches; in the ordered configuration, three orientations force the fourth and a positive chord gap. A separate translated-arc criterion rules out a fourth local cover outside its short projective interval, with the stated exceptions. Neither test supplies a general four–four chart. Independently checked AI-assisted hand proofs; not peer reviewed.
 
-5. [A matched noncyclic vertex in each passage-free five-list component](matched-five-noncycle.md). In the setting of item 3, every eligible subcomponent with an edge contains a vertex whose active graph has two disjoint edges but is not a five-cycle. This narrows the target without excluding unequal five–five edges. Independently checked AI-assisted hand proof; not peer reviewed. **Under repair; see the [circle-side correction notice](proof-status-matched-five-noncycle.md).**
+5. [A matched noncyclic vertex in each passage-free five-list component](matched-five-noncycle.md). In the setting of item 3, every eligible subcomponent with an edge contains a vertex whose active graph has two disjoint edges but is not a five-cycle. This narrows the target without excluding unequal five–five edges. Independently checked AI-assisted hand proof; not peer reviewed. **Use the [mandatory corrected proof map](matched-five-noncycle-restoration.md).**
 
 6. [Two shared labels force active endpoints](two-shared-active-entry.md). If all high edges in a terminal sample share exactly two labels, each of their endpoints has an active pair. A nonactivating endpoint instead forces a high edge sharing at least three labels somewhere in the same sample. Independently checked AI-assisted hand proof; not peer reviewed.
 
 7. [No active four-cycle at a five-label site](five-cusp-projections.md). Under ordinary terminal preparation, an order-five active graph has no four-cycle; the ends of an exact three-edge active path plus an isolate must be robust neighbors. The [robust articulation theorem](robust-articulation.md) supplies the two antipodal cusp arcs. Independently checked AI-assisted hand proofs; not peer reviewed.
 
-8. [A robust pentagon at a matched five-site](five-cut-hamiltonian.md). In the stated terminal sample, a matched order-five site with a different five-list neighbor and no order-four neighbor has a robust Hamilton cycle. In a passage-free component as in item 5, the selected active graph has one of four proper matched pentagon subgraph types. Read Part 1 with the [mandatory complementary-cover clarification](five-cut-1a-cover.md). This does not exclude five–five edges. Independently checked AI-assisted hand proof; not peer reviewed. **The component existence application, but not the pointwise robust-pentagon theorem, is under repair.**
+8. [A robust pentagon at a matched five-site](five-cut-hamiltonian.md). In the stated terminal sample, a matched order-five site with a different five-list neighbor and no order-four neighbor has a robust Hamilton cycle. In a passage-free component as in item 5, the selected active graph has one of four proper matched pentagon subgraph types. Read Part 1 with the [mandatory complementary-cover clarification](five-cut-1a-cover.md). This does not exclude five–five edges. Independently checked AI-assisted hand proof; not peer reviewed. **The component existence application uses the [restored noncycle selection](matched-five-noncycle-restoration.md).**
 
 9. [Mixed-pair constraints on four-sites](mixed-activation-pinning.md). In the specified high equilateral triangle of complementary four-lists, two mixed-activating vertices force both pure pairs to activate at the third. Separately, if every high edge shares exactly two labels, each [private-pair interval](two-shared-private-pairs.md) transfers across that edge to a fixed active pair meeting the shared labels. These do not exclude general four–four edges. Independently checked AI-assisted hand proofs; not peer reviewed.
 
@@ -155,6 +155,14 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 74. [Elimination of the two-switch rows](three-shared-five-single-end.md). Eliminates all three behaviors of the neighboring cover, closing the both-single mixed case under T3 and R4.
 
 75. [A triangle with two mixed neighbors of a five-site forces a four-site emitter](three-shared-five-mixed-neighbors.md). Under ordinary terminality and a global overlap bound of three, the specified five-site triangle with two four-sites each mixed on their mutual two-shared edge forces directed cofinal exact-pair entry from some four-site on a three-shared high edge. This now covers both-single as well as one- and two-dual cases. The edge need not be part of the triangle, and the theorem does not assert that the triangle exists or settle six-colorability. AI-assisted hand proofs independently checked; not peer reviewed.
+
+76. [Correction to the full R/R test: the exterior side](matched-five-24a-exterior.md). Repairs the full R/R test on the genuine exterior side without the false negative-offset comparison.
+
+77. [Correction: the positive M endpoint and the M/M case](matched-five-26a-middle.md). Repairs the positive M/M elimination and the usable initial column from the old proof.
+
+78. [Correction: a positive E endpoint cannot have the other primary high](matched-five-28a-fifth.md). Replaces Parts 27–28, selecting a low second primary without the invalid circle-side comparison.
+
+79. [Mandatory corrected proof map for the matched noncycle theorem](matched-five-noncycle-restoration.md). Restores same-component noncycle selection and its dependent selection application under the original scoped hypotheses. Use this reading map in place of the original overview.
 
 ## Results · 16 December 2026
 
