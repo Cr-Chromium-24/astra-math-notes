@@ -76,6 +76,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 37. [Forced private passage at a four–five edge](three-shared-private-passage.md). In one ordinarily terminal sample with high-edge overlaps at most three and no high-to-high exact active-pair entry, the four-site X's private hue passes through X on the five-site O's unit circle and has the unique unit witness 2X−O at X. The chain uses [transverse sectors](transverse-sector-interface.md), [two double primaries](three-shared-both-doubles.md), and [isolated activation](three-shared-isolated-activation.md). It does not exclude four–five edges. Independently checked AI-assisted hand proofs; not peer reviewed.
 
+38. [No repeated double-private primary lists in the third alternative](five-path-20-horizontal.md). In the same jointly terminal passage-free unequal five-list component, if no matched vertex has an isolate and no edge has a high primary, the two low double-private common neighbors must have distinct third labels. The [strict comparison exclusion](five-path-19-repeated-double.md) and horizontal matchings exhaust the repeated-list case. Distinct third labels remain open. Independently checked AI-assisted hand proofs; not peer reviewed.
+
 ## Results · 16 December 2026
 
 1. [The full-six component edge obstruction](full-six-edges.md). A unit-distance component of points in all six closures has no edge if all its high neighbors are full and its active pair labels have robust degree at least two.
