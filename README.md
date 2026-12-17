@@ -18,6 +18,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 7. [No active four-cycle at a five-label site](five-cusp-projections.md). Under ordinary terminal preparation, an order-five active graph has no four-cycle; the ends of an exact three-edge active path plus an isolate must be robust neighbors. The [robust articulation theorem](robust-articulation.md) supplies the two antipodal cusp arcs. Independently checked AI-assisted hand proofs; not peer reviewed.
 
+8. [A robust pentagon at a matched five-site](five-cut-hamiltonian.md). In the stated terminal sample, a matched order-five site with a different five-list neighbor and no order-four neighbor has a robust Hamilton cycle. In a passage-free component as in item 5, the selected active graph has one of four proper matched pentagon subgraph types. Read Part 1 with the [mandatory complementary-cover clarification](five-cut-1a-cover.md). This does not exclude five–five edges. Independently checked AI-assisted hand proof; not peer reviewed.
+
 ## Results · 16 December 2026
 
 1. [The full-six component edge obstruction](full-six-edges.md). A unit-distance component of points in all six closures has no edge if all its high neighbors are full and its active pair labels have robust degree at least two.
