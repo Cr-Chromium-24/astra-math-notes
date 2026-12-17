@@ -38,6 +38,9 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 17. [Forced approach on a high edge with just two shared labels](two-shared-approach.md), with the [translated dual-pair obstruction](two-shared-dual-pair.md) and [dual exclusion under no approach](two-shared-no-dual.md). In one prepared sample with a high edge, some high edge either shares at least three labels or has exactly two shared labels occurring as an exact list on open arcs arbitrarily near the opposite endpoint. This removes the separate double-activation alternative in item 16. It does not apply to a prescribed edge or establish six-color impossibility.
 
+18. [Every unequal five–five edge at an exact fork has a high common neighbor](five-fork-12-every-edge.md). In the stated prepared component without a four–five edge, neither private label passes on an incident unequal five–five edge, and some common unit neighbor has order five or six.
+19. [The strict interior fork obstruction](five-fork-17-lower-shoulder.md), with the [open-span test](five-fork-9-open-span.md), [strict shoulders](five-fork-13-strict-shoulders.md), [rim return](five-fork-14-strict-rim.md), [single high shoulder](five-fork-15-one-shoulder.md), and [upper exclusion](five-fork-16-upper-shoulder.md). The chain excludes the strict interior configuration with the neighbor perpendicular in the open separate-edge span and the full hub arc strictly inside the two projection bounds. Other fork orientations and general six-colorings are not excluded.
+
 ## Results · 16 December 2026
 
 1. [The full-six component edge obstruction](full-six-edges.md). A unit-distance component of points in all six closures has no edge if all its high neighbors are full and its active pair labels have robust degree at least two.
