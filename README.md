@@ -32,6 +32,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 14. [A five-site fork bars complementary low primaries](five-fork-3-complementary.md). A passage-free unequal five–five edge in a component with no four–five edge cannot have complementary low common neighbors if one endpoint's active graph is precisely a two-edge path plus a disjoint edge. [Projection and sector lemmas](five-fork-1-projection.md) and [the central-triple obstruction](five-fork-2-triples.md) already apply whenever the three specified active edges exist, with additional active edges allowed. This does not exclude the fork itself. Independently checked AI-assisted hand proofs; not peer reviewed.
 
+15. [A high primary at the same five-site fork](five-fork-high-primary.md). In the eligible passage-free component, every exact fork vertex has an incident edge in the same component with a common neighbor of order five or six. If the given edge has two low common neighbors, it may be replaced by a private-leaf edge at the same fork sharing a low double-private primary. This does not exclude the high-primary case or the fork itself. Independently checked AI-assisted hand proof; not peer reviewed.
+
 ## Results · 16 December 2026
 
 1. [The full-six component edge obstruction](full-six-edges.md). A unit-distance component of points in all six closures has no edge if all its high neighbors are full and its active pair labels have robust degree at least two.
