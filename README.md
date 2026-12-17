@@ -60,6 +60,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 29. [A high edge forces an edge with at least three shared labels](high-edge-three-shared.md). In a fixed terminal prepared sample with a high edge, the all-two-shared branch is impossible. New ingredients: [four incoming windows](two-shared-four-windows.md), [back-turn without uniqueness](two-shared-back-turn.md), [incoming flips](two-shared-flip-predecessors.md), and [predecessor uniqueness](two-shared-unique-predecessor.md). The conclusion uses the [mandatory fourth-reversal correction](two-shared-fourth-reversal-errata.md); it neither forces a high edge to exist nor excludes edges with three or more shared labels.
 
+30. [Matched isolates from mixed low primaries on unequal five–five edges](five-path-8-mixed-cycle.md). Under joint preparation, in the specified passage-free no-4–5 component and mixed single-/double-private low-primary pattern, one endpoint has a matched active graph with an isolate. The proof covers the [path](five-path-7-middle-close.md) and cycle cases and joins the [middle-hub rule](five-path-4-mixed-hub.md), [common arc](five-path-5-common-arc.md), and [middle signs](five-path-6-middle-signs.md). A separate [repeated-primary test](five-path-3-repeated.md) excludes a spanning path at the endpoint missing the repeated private hue. Nothing here forces a mixed edge to occur.
+
 ## Results · 16 December 2026
 
 1. [The full-six component edge obstruction](full-six-edges.md). A unit-distance component of points in all six closures has no edge if all its high neighbors are full and its active pair labels have robust degree at least two.
