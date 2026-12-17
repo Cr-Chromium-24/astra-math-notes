@@ -36,6 +36,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 16. [Two shared labels: approach or activation at both ends](two-shared-double-entry.md). If the high graph in one ordinary terminal sample has an edge, some edge either shares at least three labels, has exact shared-pair arcs accumulating at the other endpoint, or activates its shared pair at both endpoints. With none of these, a finite even-wall argument excludes both the pure and mixed components. The edge is not preassigned, and neither shared-pair alternative has been ruled out here. Independently checked AI-assisted hand proof; not peer reviewed.
 
+17. [Forced approach on a high edge with just two shared labels](two-shared-approach.md), with the [translated dual-pair obstruction](two-shared-dual-pair.md) and [dual exclusion under no approach](two-shared-no-dual.md). In one prepared sample with a high edge, some high edge either shares at least three labels or has exactly two shared labels occurring as an exact list on open arcs arbitrarily near the opposite endpoint. This removes the separate double-activation alternative in item 16. It does not apply to a prescribed edge or establish six-color impossibility.
+
 ## Results · 16 December 2026
 
 1. [The full-six component edge obstruction](full-six-edges.md). A unit-distance component of points in all six closures has no edge if all its high neighbors are full and its active pair labels have robust degree at least two.
