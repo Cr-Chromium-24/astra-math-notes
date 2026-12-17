@@ -2,7 +2,7 @@
 
 Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra. These are working manuscripts, not peer-reviewed publications. The results, proofs, and computational checks are available for independent review.
 
-> **Proof status (17 December 2026):** The all-two-overlap exclusion and directed entry on a three-shared edge are under repair. See [the high-triangle proof gap and affected results](proof-status-two-shared-triangle.md). The weaker pair-entry-or-four-overlap result is not suspended by this gap.
+> **Proof status (17 December 2026):** Both results suspended in the [earlier gap notice](proof-status-two-shared-triangle.md) have been restored after independent checks of the [mixed-triangle replacement](two-shared-mixed-triangle-replacement.md) and [corrected edge classification and downstream arguments](two-shared-edge-types-restoration.md). These corrections are mandatory when reading the original proofs. The result is structural; it does not settle six-colorability.
 
 ## Results · 17 December 2026
 
@@ -95,6 +95,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 45. [A single low primary forces a matching across a spanning endpoint](five-spanning-triple-arm.md). In the specified jointly terminal passage-free unequal five–five setting, a spanning path at the endpoint missing the single low primary's private hue forces a matching at the other end, regardless of the other primary. It does not force a spanning path there. Independently checked AI-assisted hand proof; not peer reviewed.
 
 46. [Directed pair entry on a three-shared high edge, unless some edge shares four](three-shared-directed-entry.md). Any ordinarily terminal sample with a high edge has either an edge sharing at least four closed-support labels or cofinal exact shared-pair arcs on a directed edge sharing exactly three. The proof allows two-shared entries and uses [local triangles](three-shared-local-triangles.md) with its [mandatory high-emitter erratum](three-shared-local-triangles-errata.md), [private passage](three-shared-local-passage.md), [localized transmitters](three-shared-local-transmitters.md), [no dual](three-shared-local-no-dual.md), [incoming tips](three-shared-incoming-tips.md), [sourced walls](three-shared-entry-walls.md) and [wall cuts](three-shared-entry-cut.md). It does not prescribe an edge, require reciprocal entry, or settle six-colorability. Independently checked AI-assisted hand proofs; not peer reviewed.
+
+47. [Corrected high-triangle proof and both downstream restorations](two-shared-edge-types-restoration.md). The [two-mixed-vertex replacement](two-shared-mixed-triangle-replacement.md) repairs the faulty robustness inference. Under ordinary terminality and existence of a high edge, both original conclusions follow with the mandatory corrections: some high edge shares at least three labels; and either some high edge shares at least four or one sharing exactly three admits directed cofinal exact shared-pair entry. The two downstream uses were independently checked. No prescribed edge, reciprocal entry, or six-color impossibility is asserted.
 
 ## Results · 16 December 2026
 
