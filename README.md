@@ -74,6 +74,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 36. [Three primary alternatives in the same passage-free five-list component](five-path-primary-alternatives.md). Under the stated jointly terminal hypotheses without a four–five edge, a retained edge-containing component has a matched active graph with an isolate, an edge with a high primary, or one edge with two low double-private primaries and spanning active paths at both ends. The [disjoint frame](five-path-14-disjoint.md), [middle sites](five-path-15-middle.md), [first cross](five-path-16-first.md), [component lock](five-path-17-lock.md), and [three returns](five-path-18-three-returns.md) complete the reduction. No prescribed edge or general five–five exclusion is claimed. Independently checked AI-assisted hand proofs; not peer reviewed.
 
+37. [Forced private passage at a four–five edge](three-shared-private-passage.md). In one ordinarily terminal sample with high-edge overlaps at most three and no high-to-high exact active-pair entry, the four-site X's private hue passes through X on the five-site O's unit circle and has the unique unit witness 2X−O at X. The chain uses [transverse sectors](transverse-sector-interface.md), [two double primaries](three-shared-both-doubles.md), and [isolated activation](three-shared-isolated-activation.md). It does not exclude four–five edges. Independently checked AI-assisted hand proofs; not peer reviewed.
+
 ## Results · 16 December 2026
 
 1. [The full-six component edge obstruction](full-six-edges.md). A unit-distance component of points in all six closures has no edge if all its high neighbors are full and its active pair labels have robust degree at least two.
