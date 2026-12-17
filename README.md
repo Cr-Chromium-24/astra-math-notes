@@ -64,6 +64,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 31. [Active pairs at every four-label site under the three-shared bound](three-shared-active-entry.md). In an ordinarily prepared sample where every high edge shares at most three labels, every four-site has an active pair, even if it has no high neighbor. The [five-label triangle rule](three-shared-triangle.md) and [spare-label test](three-shared-spare.md) separately constrain the two equilateral poles of a three-shared four–four edge. Neither a high edge nor a four-shared edge is asserted to exist. Independently checked AI-assisted hand proofs; not peer reviewed.
 
+32. [A high triangle forces an exact-pair entry](three-shared-five-triangle.md). In an ordinarily prepared sample where all high edges share at most three labels, a unit equilateral triangle of high sites guarantees an exact-pair entry somewhere in that same sample. The [all-four case](three-shared-triangle-entry.md) uses the [six-arc alternation rule](three-shared-local-hexagon.md); the other case has two four-sites and one five-site. No high triangle is proved to exist and the triangle-free case remains open. Independently checked AI-assisted hand proofs; not peer reviewed.
+
 ## Results · 16 December 2026
 
 1. [The full-six component edge obstruction](full-six-edges.md). A unit-distance component of points in all six closures has no edge if all its high neighbors are full and its active pair labels have robust degree at least two.
