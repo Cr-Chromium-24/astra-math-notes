@@ -176,6 +176,30 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 85. [The low opposite tip: the private end cannot be dual](three-shared-five-low-dual.md). Under ordinary terminality, overlap at most three, and no four-site entry across a three-shared high edge, any unit triangle with a five-site and two four-sites has the displayed remaining pure–pure form, up to relabeling and reflection. The opposite tip has order two or three, neither four-site is dual, and the translated pair intervals are cofinal, not necessarily full arms. The form is not excluded or claimed realizable. AI-assisted hand proofs independently checked; not peer reviewed.
 
+86. [A middle label with only two companions cannot be silent on both arms](five-spanning-double-silent.md). Rules out silence on both arms for the stated detached-middle configuration.
+
+87. [Mixed doubles: the only possible variation of an incoming nonsender pair](five-spanning-double-variation.md). Reduces cofinal variation of the incoming nonsender to a single pair of choices in the normalized frame.
+
+88. [A varying pair forces repetition at the high primary](five-spanning-double-repeat.md). Shows variation would repeat a five-list at the high primary.
+
+89. [The two inward pairs of a mixed double are constant on their indicated sides](five-spanning-double-fixed.md). Excludes both repetitions and fixes the inward nonsender pair at each end on its indicated side.
+
+90. [A second nonsender on a mixed double forces two positive signs](five-spanning-double-second.md). Forces equal positive signs if either end has a cofinal second nonsender.
+
+91. [A mixed double: the path with the backward private edge is impossible](five-spanning-double-back.md). Excludes the backward private activation in that case.
+
+92. [A mixed double: the second letters must be active together](five-spanning-double-front.md). Forces the front pair and restricts the active graph to a five-cycle or one of its stated subpaths.
+
+93. [A mixed double with a second nonsender: the flank at Y is low](five-spanning-double-flank.md). Forces one flank low and missing a specified label.
+
+94. [The opposite high list and low short arms](five-spanning-double-omission.md). Pins the opposite five-list and exact short-arc options.
+
+95. [At the high primary of a mixed double with a second nonsender](five-spanning-double-apex.md). Gives the matching and sign table at the high primary and makes the positive short arm exact.
+
+96. [A mixed double with a second nonsender: middle changes](five-spanning-double-tracks.md). Controls middle changes using the two tracked circles and same-component entry.
+
+97. [A mixed double cannot have a second nonsender](five-spanning-double-second-close.md). In the stated jointly terminal retained five-list component with every matched vertex spanning, at each end of a mixed double one short side has a fixed nonsender pair on generic samples, and the opposite side always sends on sufficiently short generic samples. This does not rule out additional labels on the sending side or eliminate mixed doubles. AI-assisted hand proofs independently checked; not peer reviewed.
+
 ## Results · 16 December 2026
 
 1. [The full-six component edge obstruction](full-six-edges.md). A unit-distance component of points in all six closures has no edge if all its high neighbors are full and its active pair labels have robust degree at least two.
