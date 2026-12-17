@@ -88,6 +88,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 43. [A spanning path prevents an all-large unit hexagon around a five-site](five-spanning-hexagon.md). In a jointly terminal ordinary, binary and witnessed-triple sample, every regular unit-radius hexagon around a five-site with a spanning active path has a vertex of order at most four (at most three if no four–five edge is incident to the center). A closing active edge is allowed; no rim activation or passage is required. The result does not assert that a high primary forces such a hexagon. Independently checked AI-assisted hand proof; not peer reviewed.
 
+44. [A matched isolate or a mixed edge in the retained five-list component](five-spanning-entry.md). In each eligible edge-containing passage-free unequal five–five component of the stated jointly terminal setting, there is a matched site with an isolated active label or a unit edge with one high and one low primary in that same component. The chain uses [high runs](five-spanning-runs.md), [alignment](five-spanning-alignment.md), [flank returns](five-spanning-return.md), and [the spanning-endpoint reduction](five-spanning-mixed.md). It does not prescribe a particular edge. Independently checked AI-assisted hand proofs; not peer reviewed.
+
+45. [A single low primary forces a matching across a spanning endpoint](five-spanning-triple-arm.md). In the specified jointly terminal passage-free unequal five–five setting, a spanning path at the endpoint missing the single low primary's private hue forces a matching at the other end, regardless of the other primary. It does not force a spanning path there. Independently checked AI-assisted hand proof; not peer reviewed.
+
 ## Results · 16 December 2026
 
 1. [The full-six component edge obstruction](full-six-edges.md). A unit-distance component of points in all six closures has no edge if all its high neighbors are full and its active pair labels have robust degree at least two.
