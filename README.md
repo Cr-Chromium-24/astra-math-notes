@@ -55,6 +55,12 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 40. [Two monochromatic unit triangles in closed components, or a strict short split](dej-two-component-triangles.md). In the ordinary negative-sign chart, positive handedness forces a strict short split in k; absence of the relevant splits puts both unit triangles in respective closed color components.
 41. [A strict short-split or same-pair high-to-high bridge](strong-dej-lens-bridge.md). In the specified strongly terminal chart, either a genuine same-color short split exists or a connected exact jk corridor reaches the prescribed other high endpoint.
 
+42. [A central third hue on an opposed interval forces a strict short split](central-triple-short-split.md). A central exact triple on a unit arc forces a genuine short split in the strongly terminal sample without T3 or R4.
+43. [The second outgoing port sits on one of two explicit open unit arcs](strong-dej-second-unit-port.md). Under the fixed no-short-split chart, a second endpoint is constrained to one of two open unit arcs with exact lists dke or keq.
+44. [A unit-gap dichotomy for connected copies of one closed hue](short-split-unit-gap.md). Two connected pieces of one closed color cannot have cross distances strictly below and strictly above one.
+45. [A three-component short relay, or a common continuum joining the high endpoints](strong-dej-relay-lens.md). Absence of closed relays of the four specified colors is enough to connect the two high endpoints in the negative-handedness chart.
+46. [Canonical unit-gap blocks under absence of genuine three-point relays](short-relay-unit-blocks.md). Absence of a genuine short relay gives closed unit-diameter blocks and recovers both the exact lens and second low unit port under the stated chart hypotheses.
+
 ## Results · 17 December 2026
 
 1. [Three alternatives for passage-free unequal five-lists](matched-five-alternatives.md). In a jointly terminal high component with no four–five edge, every edge-containing passage-free unequal five–five subcomponent has a matched noncyclic vertex, a both-cyclic edge with a low double-private common neighbor, or a triangle of three different five-lists with a cyclic vertex in the subcomponent. None of the alternatives is excluded. Independently checked AI-assisted hand proof; not peer reviewed.
