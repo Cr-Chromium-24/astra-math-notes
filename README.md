@@ -10,6 +10,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 1. [At most one high neighbor repeats the five-list in an outward mixed lens](relay-free-outward-lens-at-most-one-repeat-v2.md). Applies to the shared- and disjoint-private branches of the relay-free geometry. The [bearing bounds](relay-free-shared-private-bearings-v1.md), [antipode exclusion](relay-free-shared-private-antipode-v1.md) and [unique candidate proof](relay-free-shared-private-unique-repeat-v1.md) identify the only possible repeater in the shared branch. The [two-cap saturation proof](relay-free-outward-lens-two-saturations-v1.md) is a separate constraint valid in both branches. The theorem does not assert the repeat exists or rule out six-colorability.
 
+2. [The outward mixed lens has exactly one fully robust private triple](relay-free-outward-lens-unique-robust-marker-v1.md). The three pairwise contact components through it [connect to the prescribed lens boundaries](relay-free-outward-lens-unique-marker-continua-v1.md); a shared-private pair contains a full specified circular arc. These are scoped consequences of the outward relay-free 4–5 geometry, not an exclusion of plane six-colorability.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
