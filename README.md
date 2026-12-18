@@ -51,6 +51,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 37. [The double tip cannot pass its single-tip private letter in the strong sample](strong-dej-no-through.md). In the stated strong dej chart, d cannot pass through the double tip, and the five-site is spatially isolated among robust-cycle sites.
 38. [Unified one-single \(dej\) ports in the strong terminal sample](strong-dej-unified-ports.md). The specified one-single dej chart has an exact robust pentagon and at least four distinct outgoing cycle sites, or five for positive handedness, without any nonradial witness assumption.
 
+39. [Three outgoing ports even with the remaining chord](strong-single-three-ports.md). Even with the optional chord, the specified one-single chart has three outgoing color pairs and at least two distinct remote cycle sites.
+40. [Two monochromatic unit triangles in closed components, or a strict short split](dej-two-component-triangles.md). In the ordinary negative-sign chart, positive handedness forces a strict short split in k; absence of the relevant splits puts both unit triangles in respective closed color components.
+41. [A strict short-split or same-pair high-to-high bridge](strong-dej-lens-bridge.md). In the specified strongly terminal chart, either a genuine same-color short split exists or a connected exact jk corridor reaches the prescribed other high endpoint.
+
 ## Results · 17 December 2026
 
 1. [Three alternatives for passage-free unequal five-lists](matched-five-alternatives.md). In a jointly terminal high component with no four–five edge, every edge-containing passage-free unequal five–five subcomponent has a matched noncyclic vertex, a both-cyclic edge with a low double-private common neighbor, or a triangle of three different five-lists with a cyclic vertex in the subcomponent. None of the alternatives is excluded. Independently checked AI-assisted hand proof; not peer reviewed.
