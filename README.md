@@ -78,6 +78,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 35. **A qualifying antipodal separator cannot switch anchors.** [The exact four-site dual switch is impossible](shadow-antipodal-dual-active-hc-exclusion-v1.md): two actual unit-circle caps force a contact to be both robust and active. Combining with the prior rank-three exclusion, any qualifying attached separator uses a single anchor class throughout. This does not imply a separator exists or rule out the underlying mixed edge.
 
+36. **Complete exclusion in the retained active-P5 versus strict-five chart.** The [integrated proof](p5-near-end-vs-strict-exclusion-roadmap-v1.md) covers all three private positions and all primary-rank patterns for these unequal five-lists in one jointly prepared fixed high unit component with no four–five edge. It does not cover active C5, nonstrict neighbors, unretained or equal-list edges, or representative transfer.
+
+37. **At most three exterior-crescent switch sites in the fixed two-aligned chart.** [Moving the cap witnesses inward](shadow-antipodal-open-crescent-except-primaries-v1.md) excludes robust anchor overlap away from the two equilateral-primary circles. [A diameter argument on the exceptional circles](shadow-exterior-switch-three-points-v1.md) gives at most one consumed pair per anchored class, hence at most three candidate switch sites across the crescent. A qualifying separator avoiding those sites has a single covering anchor. Neither the existence of a separator nor any switch is implied.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
