@@ -20,6 +20,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 6. [A second robust pole in the shared-private low-return branch](relay-free-shared-low-d-second-robust-pole-v1.md). The pole fixes [two monochrome open parts of the lens and two boundary arcs](relay-free-shared-second-pole-lens-v1.md). This is a structural constraint in the low-return branch, not an exclusion of that branch or of plane six-colorability.
 
+7. [Endpoint and midpoint privacy are excluded against a strict five](p5-end-midpoint-vs-strict-no-two-low-v1.md). The [mixed-primary proof](p5-end-midpoint-vs-strict-no-mixed-v1.md) and the [two-low proof](p5-end-midpoint-vs-strict-no-two-low-v1.md), with the earlier two-high exclusions, cover all primary ranks in these private positions of the specified retained P5–strict-five edge. [Mixed replay](p5-end-midpoint-vs-strict-no-mixed-v1.js) · [Two-low replay](p5-end-midpoint-vs-strict-no-two-low-v1.js). The near-end mixed candidates and the plane six-colorability question remain open.
+
+8. [Three more forced arcs and a strict angle bound in the shared-private low-return case](relay-free-shared-low-d-arcs-angle-cutoff-v2.md). The preliminary bound 75° + arccos(5/(4√2)) is sharpened in [the acute-bearing proof](relay-free-shared-low-d-right-angle-exclusion-v1.md) to θ < 90°, strictly. The acute-angle low-return and the high-return branches remain open.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
