@@ -12,6 +12,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 2. [The outward mixed lens has exactly one fully robust private triple](relay-free-outward-lens-unique-robust-marker-v1.md). The three pairwise contact components through it [connect to the prescribed lens boundaries](relay-free-outward-lens-unique-marker-continua-v1.md); a shared-private pair contains a full specified circular arc. These are scoped consequences of the outward relay-free 4–5 geometry, not an exclusion of plane six-colorability.
 
+3. [The second high neighbor is exactly four in the shared-private lens](relay-free-shared-return-four-and-robust-primary-v1.md). In the specified nonnested branch the return arcs force another robust triple; the [next return](relay-free-shared-third-high-or-robust-return-v1.md) is either a third high neighbor or a robust triple with a forced sixty-degree arc. Neither alternative is excluded.
+
+4. [Midpoint-private P5 strict edges cannot have two high primaries](p5-midpoint-vs-strict-no-dual-high-v1.md) ([replay](p5-midpoint-vs-strict-no-dual-high-v1.js)). For the separate [endpoint-private case](p5-endpoint-vs-strict-dual-high-eight-menus-v1.md) eight necessary menus remain, four up to reflection ([replay](p5-endpoint-vs-strict-dual-high-eight-menus-v1.js)), with a [one-sided cofinal contact](p5-endpoint-bd-cofinal-hc-v1.md). This is not a realization or a conclusion for all six-colorings.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
