@@ -26,6 +26,12 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 9. [An uncovered open patch excludes the low shared-private return](relay-free-shared-low-d-uncovered-point-exclusion-v2.md). For the same h-present branch, the entire low-D alternative is impossible without restricting the original bearing interval. This supersedes the angle bounds as exclusions of that alternative and forces a third high unit neighbor in the branch. The high-D alternative and other branches are not excluded.
 
+10. [The high shared-private return is also excluded](relay-free-shared-high-d-uncovered-or-arc-exclusion-v1.md). Below the critical bearing, an uncovered open patch contradicts plane coverage; above it, a single class cannot span the forced arc. At equality, a new closed-support witness restores the open-patch argument. Together with item 9, this excludes the h-present P = abth option in the fixed shared-private outward relay-free chart. The h-free and disjoint branches remain open.
+
+11. [The h-free shared-private return is excluded at the other primary](relay-free-shared-h-free-primary-hole-v1.md). In a small open wedge near the first primary, all six closed supports are unavailable. With items 9–10 this excludes the entire shared-private alternative in the fixed all-outward relay-free mixed four–five chart. The disjoint-private alternative and six-colorability remain open.
+
+12. [A far-rim dichotomy for the two near-end mixed P5 menus](p5-near-end-mixed-far-rim-dichotomy-v1.md) ([replay suffix](p5-near-end-mixed-far-rim-dichotomy-v1-check.js)). The far arc either contains a high site or has two specific exact-three boundary lists at the extremes of the generic private hue. Neither menu is eliminated by this result.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
