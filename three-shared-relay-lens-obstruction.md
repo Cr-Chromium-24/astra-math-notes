@@ -1,0 +1,39 @@
+# The all-different-block, three-shared four–four edge cannot occur
+
+Use one proper dense-open six-hue sample with no genuine relay, and its [closed unit-gap blocks](short-relay-unit-blocks.md). All complementary and robust-graph assertions below are ordinary closed-support assertions in this same sample. No (T3), (R4), selected representative, or active-pair assumptions are used.
+
+**Theorem.** If two different four-lists at unit distance share exactly three labels, at least one of the shared labels is in the same block at both endpoints. In particular the all-different-block branch of this edge is impossible. A companion conclusion describes the all-different-block three-shared four–five edge, without excluding it.
+
+## 1. Slots and the unit lens
+
+Normalize \(O=(0,0), X=(1,0)\), let \(L=\overline B(O,1)\cap\overline B(X,1)\), and put \(Y=e_{60}, Z=e_{300}\). Suppose \(S(O)=abcd,\ S(X)=abce\) with \(a,b,c\) belonging to different blocks across the edge, and \(f\) the sixth label absent at both. Those three shared hues cannot appear anywhere in the open lens, since each such point is strictly within one of both endpoints. Any \(d\) or \(e\) there belongs to the block \(D\) through \(O\) or \(E\) through \(X\), respectively. Near \(O\) in the open lens only \(d\) is available, and near \(X\) only \(e\). In particular \(d\) passes through \(O\) along \(\Gamma_X\), and \(e\) passes through \(X\) along \(\Gamma_O\), by approaching those arcs from the open lens. Both through-arcs belong to their indicated blocks.
+
+Neither \(D\) nor \(E\) can contain either tip \(Y,Z\): near its own anchor it contains the entire open lens, which has points arbitrarily near that anchor strictly farther than one from the prescribed tip. Explicit bearings at \(O\) are \(80^\circ\) away from \(Z\) and \(280^\circ\) away from \(Y\), both strictly into the lens locally; reflect at \(X\). By closedness, \(D,E\) are excluded near both tips. Taking limits from the open lens, each tip thus carries \(f\), and its block is the only block used in a sufficiently small open-lens neighborhood of that tip. Call these blocks \(F_+,F_-\); they differ because \(|Y-Z|=\sqrt3\).
+
+There is no other \(f\)-block in the open lens. Indeed every point of \(L\setminus\{O,X\}\) with \(y\ge0\) lies strictly within one of \(Y\), and the lower half has the analogous property for \(Z\). To verify the upper claim, at fixed \(0\le y\le\sqrt3/2\) the horizontal span of \(L\) is
+\[
+             1-\sqrt{1-y^2}\le x\le\sqrt{1-y^2}.
+\]
+The quantity \(|(x,y)-Y|^2-1=x^2-x+y^2-\sqrt3 y\) is convex in \(x\) and has value \(1-\sqrt{1-y^2}-\sqrt3 y<0\) at both endpoints for \(y>0\). For \(y=0\) it is \(x^2-x<0\) away from \(O,X\). Thus the four distinct blocks \(D,F_+,E,F_-\) cover the open lens, and by closedness cover all of \(L\) (additional raw hues on the boundary do not affect this restricted cover).
+
+## 2. Four sides and their allowed blocks
+
+On the closed upper arc from \(O\) to \(Y\) of \(\Gamma_X\), the only possibilities **within this four-block cover** are \(D,F_+\). The opposite \(F_-\) is excluded by the strict short distance to \(Y\) (except at \(O\), where \(f\) is absent). The block \(E\) cannot contain any point \(u\ne O\) of this arc: \(u\) is unit from \(X\), and the true \(e\)-through arc on \(\Gamma_O\) through \(X\) has points strictly farther than one from such a \(u\) by transversality. Those points are in \(E\), contradiction. At \(O\) the label \(e\) is absent. Reflect to get \(D,F_-\) on the lower arc \(O\)–\(Z\). Interchange endpoints to get \(E,F_+\) and \(E,F_-\) on the two other arcs. The four corners, with respect to this cover, have singleton types \(D,F_+,E,F_-\) cyclically.
+
+Dilate the lens slightly inward about its midpoint to get a topological closed disk \(L'\) entirely in the open lens. By compactness of each old side and the closed forbidden blocks disjoint from it, a sufficiently slight dilation preserves every allowed two-block side and every pure corner. Throughout \(L'\) this cover now lists **all** support memberships, with the original \(f\) refined into two separated copies \(f_+,f_-\). The copies never coexist.
+
+## 3. The two forced robust triples
+
+We detail the cycle parity in the form needed here. The robust graph at each site is connected. In a few sufficiently small open charts centered in \(L'\), all nearby lists and robust edges are contained in that of the chart center, using closedness of robust-edge loci and support loci. Charts can be chosen not to see both \(f\) blocks; refinement therefore treats \(f_+,f_-\) as distinct fixed symbols without changing actual local robust graphs. Triangulate \(L'\) subordinate to the charts, preserving the four corner vertices and the designated sides. Choose available original labels (with the refinement) at vertices. On each edge select a walk between its endpoint labels in the union of the robust graphs along that edge, and reuse the reversed walk on reversed traversal. This union is connected: if it were disconnected, robust connectedness at each edge point and the finite closed support cover would partition the connected edge into disjoint nonempty closed sets. Each triangle boundary walk therefore lies in its chart-center graph.
+
+Along the \(D,F_+\) side the total \(d f_+\) parity is odd, since its endpoints have opposite fixed labels and all walks on the side use only those two. None of the other sides contributes this edge. If there were no robust cycle using \(d f_+\) anywhere in \(L'\), each chart-center graph would miss this edge or have it as a bridge. Then every triangle walk would have even \(d f_+\) parity. Interior edges cancel, contradicting the odd boundary count. Hence there is a robust cycle using this edge, necessarily the exact triple \(d e f\) with its \(f\) in \(F_+\); no other third label is available. Using \(F_-\) in the same argument gives an exact robust \(d e f\) in its different \(f\)-block.
+
+The two robust triple sites have distance at least one by the different \(f\) blocks, and at most one by their common \(D\) block. Thus they are unit apart. But the unit circle of an exact robust triple is covered by the three complementary labels. It cannot contain a point of that same exact triple type. This contradiction excludes the assumed edge.
+
+## 4. Companion chart for the all-different-block four–five edge
+
+If \(O\) instead has \(abcde\) and \(X\) has \(abcf\), with all \(a,b,c\) in different blocks across the same unit edge, the open lens is covered by the three blocks \(D,E\) through \(O\) and \(F\) through \(X\). Near \(X\) it is genuinely \(f\), so the \(f\)-through arc at \(X\) excludes \(F\) from either \(O\)-side boundary arc by the same transversality comparison. It also excludes \(F\) from the two tips. After interchanging \(d,e\), the tips \(Y,Z\) therefore belong to \(D,E\), respectively: each must use one of the two, and a single block cannot contain both. Each tip belongs to exactly its assigned block. On the arc \(X\)–\(Y\) of \(\Gamma_O\), \(E\) is excluded because points other than \(X\) are strictly farther than one from \(Z\); on \(X\)–\(Z\), \(D\) is excluded by \(Y\). Thus the closed lens has three successive current sides \(Y\)–\(X\), \(X\)–\(Z\), \(Z\)–\(O\)–\(Y\) with respective two-block covers \(D,F\), \(F,E\), \(E,D\) and pure corners. Inward dilation and the same cycle parity give an exact robust \(d e f\) **in the open lens**, with \(d,e\) in their blocks through \(O\) and \(f\) in its block through \(X\). Its position is also in the closed unit disks of \(Y,Z\) by the \(d,e\) block diameter bounds. This is one robust triple, not the unit-separated pair needed to exclude the former four–four branch.
+
+---
+
+AI-assisted proof for [the plane unit-distance coloring problem](https://www.erdosproblems.com/508). Independently checked; not peer reviewed.
