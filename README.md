@@ -111,6 +111,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 85. [A one-exterior high pole cannot share an off-axis central hue](h-pole-no-shared-third-corner-v3.md). In an ordinary-terminal dense-open sample, if the exact-three point P has an off-axis unit witness for a shared hue, an adjacent high point Y with just one P-exterior hue has no off-axis witness of that hue. In particular this excludes such a high corner of a unit triangle when the other two corners share a hue. The closed-strip Hex argument needs no marked-arc or reflection-rank assumption.
 
+86. [No three-distinct-list five-primary can have a double-cut strict parent](double-cut-five-primary-exclusion-v1.md) · [main verifier](double-cut-five-primary-exclusion-v1.js) · [outer-high reduction](double-cut-primary-outer-high-v1.md) · [outer-high verifier](double-cut-primary-outer-high-v1.js). In the stated fixed terminal component, all 1/2, 2/1 and 2/2 cases are excluded: after forcing two high outer neighbors and eliminating the spanning paths, each of the sixteen surviving necessary five-cycle profiles fails the four-direction true-contact test. The 1/1, repeated-list, and full-primary cases are not covered.
+
 ## Results · 17 December 2026
 
 1. [Three alternatives for passage-free unequal five-lists](matched-five-alternatives.md). In a jointly terminal high component with no four–five edge, every edge-containing passage-free unequal five–five subcomponent has a matched noncyclic vertex, a both-cyclic edge with a low double-private common neighbor, or a triangle of three different five-lists with a cyclic vertex in the subcomponent. None of the alternatives is excluded. Independently checked AI-assisted hand proof; not peer reviewed.
