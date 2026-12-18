@@ -16,6 +16,23 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 5. [An outgoing third-color contact on the same component](three-shared-dual-five-outgoing-component.md). Under ordinary terminality, T3 and R4, a five-site with a dual four-neighbor at unit distance has a two-color common-support component reaching another point with a third color within distance one.
 6. [An outgoing robust cycle on the same common component](three-shared-dual-five-outgoing-cycle.md). The other point can be chosen so that its robust contact graph has a simple cycle using the common pair. It need not be a high site or at exact unit distance.
 
+7. [Mixed double: neither inward pair contains the common primary hue](five-spanning-double-one.md). Normalizes the two inward exact pairs; read with the mandatory correction below.
+8. [Mixed double, one inward pair: positive-s rotation clarification](five-spanning-double-one-a.md). Mandatory sign correction and scope check for the inward-pair normal form.
+9. [The remaining mixed double: classification of both upper flanks when V keeps b,h,k](avoiding-double-upper-flanks-v1.md). At least one upper flank carries a private color when the opposite tip retains b,h,k.
+10. [The common inward letter missing at the opposite high primary forces four exterior high sites](avoiding-double-missing-b-v1.md). A tip missing b forces both designated exterior flanks to have the same five-list and their antipodes to be high.
+11. [The opposite primary repeats X: a second forced high flank by the corrected rotation](avoiding-double-repeated-tip-v1.md). A repeated endpoint list forces an exterior five-list of a specified type, and a high antipode.
+12. [No exterior single at the Y side of a distinct five-list triangle](avoiding-double-no-single-v1.md). When the tip misses a,c or d, a low exterior flank cannot be a singleton.
+13. [A second double around Y: only the missing-c row can return](avoiding-double-walkback-v1.md). A rotated mixed double forces a high exterior flank for each of the three designated lists.
+14. [High exterior flanks propagate one more step for every opposite primary V](avoiding-double-propagate-v1.md). A high exterior flank forces its corresponding point around the fixed ring to be high.
+15. [If the tip keeps b,h,k, a high exterior flank forces a full antipode](avoiding-double-full-antipode-v1.md). If the tip retains b,h,k and the exterior flank is high, that antipode must retain all six labels.
+16. [Saturating two degrees at the forced full site](avoiding-double-full-rank-v1.md). The full-antipode pattern is impossible in the specified cases retaining a.
+17. [The d-degree at the forced full antipode is already a contradiction](avoiding-double-full-rank-d-v1.md). A second activation count excludes the missing-a case and forces low flanks for the full tip.
+18. [The opposite primary cannot be full](avoiding-double-full-tip-v1.md). A tip retaining all six colors gives incompatible genuine rays.
+19. [If the high tip repeats X, the upper flank is the fixed low triple kbd](avoiding-double-repeated-flank-v1.md). The repeated-tip case forces a unique low flank list.
+20. [The repeated tip produces a reversed incoming arm of its missing color](avoiding-double-repeated-close-v1.md). Rotating the repeated-tip case forces two opposite genuine rays, excluding both mirror variants.
+21. [The final opposite list: two incompatible choices on a connected arm](avoiding-double-common-missing-close-v1.md). The final tip list missing b forces the same short arm to violate one of two unit witnesses.
+22. [A matched vertex with an isolated active color in every eligible retained component](mixed-double-exclusion-roadmap-v3.md). Every eligible edge-containing retained five-list component contains a matched site with an isolated active label; the mixed-double alternative is excluded under the all-spanning hypothesis.
+
 ## Results · 17 December 2026
 
 1. [Three alternatives for passage-free unequal five-lists](matched-five-alternatives.md). In a jointly terminal high component with no four–five edge, every edge-containing passage-free unequal five–five subcomponent has a matched noncyclic vertex, a both-cyclic edge with a low double-private common neighbor, or a triangle of three different five-lists with a cyclic vertex in the subcomponent. None of the alternatives is excluded. Independently checked AI-assisted hand proof; not peer reviewed.

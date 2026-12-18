@@ -1,0 +1,13 @@
+# The opposite primary cannot be full
+
+Candidate for independent audit. Assume the fixed jointly terminal mixed-double frame, high component without four–five edges and matched-implies-spanning retained 𝒟 as in the roadmap. Suppose V is full. By avoiding-double-full-rank-d-v1.md both M,T are low. By the two-upper-flank classification (including its partial-pole count), after exchanging ends if necessary S(L)=kcd, y₂(−)=cd, y₃(+)=ah. These facts require V to retain b,h,k, as it does.
+
+At positive offsets v₃ on Γ_V near M is disjoint from x₃(+)=bc and y₃(+)=ah by the unit columns. It can only be k,d; neither singleton is possible against full V. Therefore S(M) contains k,d. If M had only these two letters, both would pass through M on Γ_V, impossible for d against the transverse witness Y. Hence the low M has order three. In fact it is a robust triple by the prepared-triple rule since d has two nonparallel witnesses Y and V at M. Its circle is therefore covered by the complementary three closed supports; in particular it is covered without k or d.
+
+Consider on Γ_M at Y the arm of ordinary bearing 150°, i.e. normalized bearing 330°. In a short punctured neighborhood of Y only S(Y)=abcdh is available. The complementary coverage there cannot use d. It cannot use b because normalized 330° has positive horizontal projection whereas b's full normalized arc has weakly negative horizontal projection. Nor can it use c: its full normalized arc is in [30°,90°], from the y₂(−)=cd activations and the normalized c direction 90° exactly as in avoiding-double-no-single-v1.md. Finally it cannot use a: on the y₁(+) activation at ordinary bearing 60°+t the ordinary 150° direction would have the same strictly positive projection as h's ordinary 90° direction, contradicting the strictly opposite full signs required for a,h. Thus complementary coverage forces h on this whole short arm (or is immediately impossible if M itself retains h). This yields at Y an actual h direction 150°, strictly toward Z=e₁₈₀.
+
+But h also has an actual direction 30° at Y, from v₂(−)=bh, strictly away from Z. The two arms connected through Y strictly straddle unit distance from Z in h, impossible since h belongs to Z by y₃(+)=ah. This contradiction excludes full V.
+
+Thus after the preceding five-list exclusions, only V missing b, h, or k remains; missing h/k are mirrored. There is still no exclusion of every mixed double or of a six-coloring.
+
+*AI-assisted research (Astra), independently checked; not peer reviewed. This is a scoped result on the [Hadwiger–Nelson problem](https://www.erdosproblems.com/508).*

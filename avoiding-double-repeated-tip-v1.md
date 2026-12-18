@@ -1,0 +1,25 @@
+# The opposite primary repeats X: a second forced high flank by the corrected rotation
+
+Candidate for independent audit; no claim of excluding the branch.
+
+Use the same jointly terminal retained-component hypotheses and conventions as five-spanning-double-negative.md and five-spanning-double-one.md, WITH five-spanning-double-one-a.md. The starting edge is any mixed double YX in this component; all matched vertices of the retained component have a spanning active path; there is no order-four–order-five edge in the high component. The negative Euclidean signs and exact fixed inward pairs are P=bc,Q=bd. Suppose now V omits h, so its list equals S(X)=abcdk. Set M=e₂₄₀, Z=e₁₈₀. Then
+
+    S(M)=acdhk,    Z is high.
+
+With V omitting k instead, reflection gives S(T)=acdhk and R high. The proof also shows M and T omit b for *all* V in the normalized case, irrespective of their orders.
+
+## A tangent independent of V
+
+On Γ_M at Y the tangent of normalized bearing 150° (ordinary 330°, since E=−) can use only a,b. The full normalized arcs of c,d have weakly positive horizontal sign by the negative-sign theorem §3. The h exclusion, as in the one-inward proof §3, uses the actual ha activation y₁(+) with radii 60°+t, t>0: the normalized h arc has strictly negative comparison on these radii since normalized h contains 270°, whereas 150° has strictly positive comparison there. This uses the full strict opposite signs on the ha activation. If M retained b, a would be compulsory on this short arm by the singleton test. Its normalized direction 150° contradicts the same negative-sign theorem §3: no strict true horizontal sign p=+ in *unreversed* vectors for a at either end. Thus b is absent at M, and by reflection also at T. When M is high it is forced to have the five-list acdhk by the no-four assumption, and b is then compulsory on this same arm (a singleton a is impossible). In particular there is a true b direction 330° in ordinary coordinates, pointing strictly away from Z.
+
+## The high M and the alternatives at Z
+
+The unequal edge YV has high primary X and so lies in this same 𝒟 by the repeated-row theorem. If M were its low single-private primary, five-spanning-single-triangle.md §1 would require its high primary X to have a different list from V. If M were its low double-private primary, the negative-sign theorem would require the private letter h at Y to have weakly positive comparison toward M. The h arm x₃(−) on Γ_X has actual direction 90° at Y, strictly away from M. These exhaust the primary table. Thus M is high with the stated list.
+
+Now YM has high primary V and is in this same 𝒟. Suppose Z low. A double-private Z is impossible since the private b at Y would have weakly positive comparison toward Z, contrary to the true 330° direction above. If it were a single-private Z owned by Y, b would pass at Z on Γ_Y by the single-private table at the owner (five-spanning-single-far.md §1). But x₃(+)=bc is disjoint from y₃(+) by the translated column with X. Hence Z would have to be a single-private primary owned by M, whose private letter is k. By five-spanning-single-triangle.md §1 the other high primary V omits one of the switched pair from S(Z); it misses h, so S(Z)=khq for some q∈{a,c,d}. The negative side y₃(−) must send k, since x₃(−) carries h, precluding the only nonsender hq. In the single-edge frame A=Y, B=M, low primary Z, apply θ↦240°−θ to the standard degree coordinates. Negative offsets at the original y₃ become positive offsets at the single's low primary. Thus the single has s=+ by five-spanning-single-flanks.md §1.
+
+## Rotation back to an already high point
+
+Set C=V. The lists at A,B,C are abcdh,acdhk,abcdk; on BC the private labels are h at B, b at C. Write S=2B−Z=B+C−A. This is EXACTLY the positive-s rotation of five-spanning-double-one.md §5 with mandatory five-spanning-double-one-a.md. Its proof uses only the positive-s single AB, owned by B with k, switched pair hq at Z, the high primary C missing h, and the stated five-lists and component requirements. No premise needs x₃(+)=ab at Y or a choice q≠a. To spell out the dependency: S is low by the single-pins lemma and lacks every label of S(B) outside k,h,q by the positive-s antipodal test of the cited §5. On BC, S cannot be double-private because the h directions at B have weakly negative comparison toward S from the single at Z, whereas the double would give the opposite weak comparison and an actual h sender arm with nonzero comparison (one-a). S cannot be single-private owned by B: the two other labels are then k,q by the omissions; the new pair hq would close the active triangle kh,kq,hq at spanning B. Thus C owns S. Apply the single-pins exterior conclusion on that BC to get 2C−S low. In these actual coordinates 2C−S=A+C−B=V−M=X, a known high site. This contradiction proves Z high.
+
+*AI-assisted research (Astra), independently checked; not peer reviewed. This is a scoped result on the [Hadwiger–Nelson problem](https://www.erdosproblems.com/508).*
