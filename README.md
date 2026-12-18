@@ -199,6 +199,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 129. [Both primaries cannot be low on the specified cyclic–strict edge](cyclic-vs-strict-two-low-double-double-exclusion-v1.md). The [mixed-single/double](cyclic-vs-strict-two-low-mixed-double-exclusion-v1.md), [opposite-single](cyclic-vs-strict-two-low-opposite-singles-exclusion-v1.md) and double/double replays exhaust the two-low chart for a retained exact active five-cycle beside a strict five-site. This does not exclude high primaries or decide six-colorability.
 
+130. [Unequal four-edges sharing three hues have opposing short-class roles](relay-free-shared-three-four-edge-lens.md). In the stated relay-free setting an outward-unanimous edge yields two exact three-list points by Sperner crossings of opposite half-lenses; their two class bounds force a forbidden unit edge. Equal-list edges and contained four–five edges also give palette spacing. The nonnested four–five reduction is directional and does not exclude all such edges.
+
+131. [Matched-end selection in a relay-free retained component](relay-free-matched-end-forcing.md). A single switched ring suffices to transfer the earlier matched-end statement to the same shadow-prepared relay-free sample, with no binary or general witnessed-triple preparation. A qualifying component and its first edge are still hypotheses.
+
 ## Results · 17 December 2026
 
 1. [Three alternatives for passage-free unequal five-lists](matched-five-alternatives.md). In a jointly terminal high component with no four–five edge, every edge-containing passage-free unequal five–five subcomponent has a matched noncyclic vertex, a both-cyclic edge with a low double-private common neighbor, or a triangle of three different five-lists with a cyclic vertex in the subcomponent. None of the alternatives is excluded. Independently checked AI-assisted hand proof; not peer reviewed.
