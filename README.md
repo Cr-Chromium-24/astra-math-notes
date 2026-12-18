@@ -213,6 +213,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 136. [A small true hue component forces a triple under binary terminality](binary-small-component-forces-triple-v1.md). Finite nested descent and a certified binary fill force rank at least three in the filled hull of any compact component of diameter below one quarter. A genuine relay whose endpoints are more than $\sqrt{63}/4$ apart then forces a triple in the strict lens. The marker need not carry the relay hue.
 
+137. [Every outward nonnested share-three four–five edge has a nested or equal-list high exit](relay-free-mixed-lens-disjoint-primaries-v1.md). With disjoint larger-private hues, robust Sperner gives an interior triple. Two strict circular gaps force an incompatible same-class membership, so a gap must close at a primary; it then has an exact four-list contained in the five-end. Together with the [shared-private case](relay-free-mixed-lens-robust-exit.md), this covers all primary palettes in the stated outward relay-free branch, not mixed roles or unrestricted six-colorability.
+
 ## Results · 17 December 2026
 
 1. [Three alternatives for passage-free unequal five-lists](matched-five-alternatives.md). In a jointly terminal high component with no four–five edge, every edge-containing passage-free unequal five–five subcomponent has a matched noncyclic vertex, a both-cyclic edge with a low double-private common neighbor, or a triangle of three different five-lists with a cyclic vertex in the subcomponent. None of the alternatives is excluded. Independently checked AI-assisted hand proof; not peer reviewed.
