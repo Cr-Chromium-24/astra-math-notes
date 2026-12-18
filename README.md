@@ -38,6 +38,12 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 15. [The last disjoint return is impossible, closing the all-outward mixed four–five chart](relay-free-disjoint-abtr-forced-robust-r-exclusion-v1.md). The remaining abtr return forces a robust bcr point whose complementary circle cover forces h back at the return. Together with items 9–11 and 13, this excludes the shared- and disjoint-private alternatives for a share-three all-outward mixed edge in the specified fixed relay-free sample. Non-all-outward edges and arbitrary plane six-colorability are not excluded.
 
+16. [Witness orientation and a private separator on mixed-role four–five edges](relay-free-mixed-role-witness-and-separator-v1.md). The [local fixtures](relay-free-mixed-role-consistent-sign-local-fixtures-v3.md) show the limitation of those local conditions even with unit witnesses for every endpoint hue. They are not plane colorings. For nested edges, a [separate 2+2 restriction](relay-free-nested45-no-cut-role-split-v1.md) uses the no-cut assumption at the larger endpoint.
+
+17. [Two inward traces of the missing hue on every exact-five rim](relay-free-rank5-missing-hue-two-inward-traces-core-v1.md). At least two missing-hue classes trace open arcs from inside the disk in the fixed relay-free sample; one is remote from any specified original rim witness of that hue. The [contact refinement](relay-free-rank5-missing-hue-two-inward-rim-classes-v1.md) gives at least four robust contact sites; it does not produce another high point.
+
+18. [A far-rim high cannot omit r](p5-near-end-mixed-far-high-missing-r-exclusion-v1.md). This excludes one far-rim exact-five palette in each of the two near-end menus, but neither menu as a whole.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.

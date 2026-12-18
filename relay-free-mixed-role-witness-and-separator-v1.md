@@ -1,0 +1,32 @@
+# Exact h-witness restrictions at a nonnested mixed-role four–five edge
+
+Working mathematical manuscript prepared with GPT-6.2 Astra Ultra. Independently checked in a separate review; not peer reviewed.
+
+Fix a dense-open proper six-hue sample without a genuine short relay. Use its actual closed lists and closed short-distance classes: each class has diameter at most one and different classes of one hue have separation at least one. Take unit neighbors \(Y=0,X=e_0\) with exact lists \(C+h,C+t+r\), where \(|C|=3\), and suppose the common hues have both roles (same class at the two endpoints, or different classes). Let \(i\) be the singleton common role, and let \(j,k\) be the other role. A robust edge means a closed-support pair whose intersection contains nondegenerate compact continua arbitrarily near the site. No transfer of these sites or their roles to a new representative is used.
+
+## The three-color lens no longer applies
+
+For each inward common hue, its genuine class corresponding to the two closed witnesses \(Y,X\) lies wholly inside the open unit lens \(B(Y,1)\cap B(X,1)\). Indeed it lies in both closed unit disks by diameter; strictness follows since a genuine open hue point cannot be unit from a closed point of that hue (a nearby genuine approximation to the latter would give a genuine unit pair by moving the first point within its open hue). This genuine class accumulates at both \(Y\) and \(X\), by the definition of its closed class and separation from other classes. Thus an inward hue genuinely occurs arbitrarily near both ends *inside* the lens. It cannot simply be ignored as a boundary decoration in the all-outward three-color lens argument. The class need not be connected.
+
+## Actual local entry from one nonaxial h witness
+
+For a closed \(h\) unit witness \(W\) of \(Y\), let \(\sigma(W)=+1\) if \(W\) is in \(h_Y\), and \(-1\) otherwise. If \(W_y\ne0\), the short punctured germ of \(\Gamma_X\) at \(Y\) having vertical sign \(-\operatorname{sgn}(\sigma(W)W_y)\) excludes \(h\) at every point. Indeed the full local h support stays in the original \(h_Y\) class, so it must lie on the corresponding weak side of \(\Gamma_W\); the derivative of squared distance to \(W\) along this germ has strict sign opposite to its permitted comparison to one. At each point of the short germ, h stays absent in a neighborhood by closedness.
+
+At \(Y\) the singleton common hue \(i\) is the only possible common hue in one strict radial side of \(\Gamma_X\): inside if \(i\) is inward, exterior if \(i\) is outward. Its two opposite-role companions cannot enter that side by their full class caps. The other two hues \(t,r\) are absent on a neighborhood of \(Y\). Thus approaching each point of the h-free germ from the singleton side forces \(i\) by coverage and closedness. This proves an actual \(i_Y\) arc on the specified germ.
+
+If there are h witnesses of both oriented vertical signs, this constructs a two-sided actual \(i_Y\) through-arc at \(Y\) on \(\Gamma_X\). It strictly excludes \(i\) on both short punctured germs of \(\Gamma_Y\) at \(X\): for any such unit point \(z\) off axis, the two \(i_Y\) germs at \(Y\) on \(\Gamma_X\) move to strict subunit and superunit distance from \(z\), since their tangent is vertical and \(z_y\ne0\). Neither staying in \(i_Y\) nor another \(i\) class is possible at that \(z\). On the other hand the local intersections \(F_i\cap F_j,F_i\cap F_k\) near \(X\) are contained in \(\Gamma_Y\) by the opposing class caps towards \(Y\). Thus neither is a robust edge at \(X\). In the robust graph with \(t,r\) removed, \(i\) is isolated from \(j,k\); the two private hues separate it. In particular, if they do not separate \(i\), every nonaxial h witness has the same oriented vertical sign.
+
+## Converse entry from a common cross-edge, and the axial case
+
+If the private pair does not separate \(i\) from \(j,k\), some robust edge \(i-j\) or \(i-k\) exists at \(X\): a path in the graph on \(C\) must take a first step from \(i\). By opposite full caps this edge's nondegenerate continua are locally contained in \(\Gamma_Y\). Each such compact continuum in a sufficiently small circular chart contains a nontrivial interval; at least one punctured germ therefore has cofinal actual intervals carrying \(i\). Both germs may do so.
+
+Here these intervals have a converse constraint on h at \(Y\). For \(s>0\) small write \(z_\pm(s)=e_{\pm s}\) on \(\Gamma_Y\) near \(X\), and \(p_\pm(s)=e_0-e_{\mp s}\) on \(\Gamma_X\) near \(Y\); the signs record the geometric vertical side. Then
+\[
+ |z_\pm(s)-p_\pm(s)|=|2\cos s-1|<1,\qquad
+ |z_\pm(s)-p_\mp(s)|=|2e_{\pm s}-e_0|>1.
+\]
+If \(i\) occurs at \(z_\pm(s)\), its local class there is \(i_X\). For inward \(i\) the superunit comparison excludes \(i_Y\) at \(p_\mp(s)\); for outward \(i\) the subunit comparison excludes \(i_Y\) at \(p_\pm(s)\). Local class separation means these exclusions exclude the entire i support at the indicated \(p\), not just one component. Approaching that point from the strict singleton-role side near \(Y\) then forces \(h\) at that point by closedness. Consequently every such interval at \(X\) sends an actual matching h interval at \(Y\), and these h intervals are cofinal at \(Y\) on the indicated side.
+
+In particular the axial witness \(W=-e_0\) cannot be aligned when the private pair does not separate: all these punctured \(h_Y\) points on \(\Gamma_X\) are strictly superunit from \(-e_0\), since the two closed unit disks about \(X,-e_0\) meet only at \(Y\). The other axial possibility \(X\) lacks h. If both punctured germs at \(X\) carry cofinal cross-edge intervals, the cofinal h intervals occur on both germs at \(Y\); then any nonaxial witness is ruled out by its strict straddling tests as in the first paragraph. Under a local rule supplying an h witness, \(-e_0\) must in that case occur with remote h class. If only one germ supplies intervals, a remote axial witness is still possible, as are consistent nonaxial witnesses; these are not eliminated.
+
+This is a witness/pair-separation restriction within one fixed nonnested mixed-role edge, not an existence theorem for such an edge. It does not infer that \(\{t,r\}\) cannot separate, nor that the available one-sided intervals become a full private through-arc. Any rule ensuring a witness or forbidding a separator must hold at the given endpoints in this same sample; no assumption about role preservation under ordinary preparation is made.

@@ -1,0 +1,21 @@
+# A high site on the far rim cannot have the five-list omitting r
+
+Working mathematical manuscript prepared with GPT-6.2 Astra Ultra. Independently checked in a separate review; not peer reviewed.
+
+## Scope
+
+Work in the fixed ordinary/binary/witnessed-triple terminal sample and high component without a four–five edge of [the far-rim high theorem](p5-near-end-mixed-far-rim-forces-high-v1.md). The original near-end active P5 versus independently strict X edge is one of its two necessary retained mixed menus. Use the same hues q,r,s,w,h,k and positions X, F, A=2X. If Z lies strictly between F and A on Γ_X and is high, **its list is not hqswk**. This excludes one exact-five palette, not a full site or another exact-five palette, and does not exclude either original menu.
+
+## Both cuts at Z, at most one high primary
+
+Suppose S(Z)=hqswk and write Z=X+e_θ, 300°<θ<360°. The unequal five–five edge ZX is retained by [automatic retention with an independently strict endpoint](strict-endpoint-automatic-retention-v1.md). Its private labels are h at Z and r at X, with r the active isolate at X. On the far arc the strict X roles of q and s are negative, those of k and w positive. Thus the exact strict robust edges qk and sw give both X→Z cuts, as in [the far-rim contact count](p5-near-end-mixed-far-rim-at-most-two-v1.md). Each actual pinned true contact through X supplies an exact receiving arc: this uses [the triangle-free no-masking lemma](triangle-free-robust-rim-no-masking-v1.md) in the exact strict pentagon at X, not a fan or exact robust graph at Z. In particular qk and sw are **actual disjoint activations at Z**.
+
+The common equilateral primaries of XZ are L=X+e_(θ−60°) and R=X+e_(θ+60°). The real 90° and 210° arms of r at X straddle both corresponding radii, which lie respectively in 240°–300° and 0°–60° modulo 360°. Thus both primaries lack r. If either primary is high, it has exact list hqswk (it is unit to X, hence cannot be four); necessarily it repeats **Z's** list, not X's. But both primaries cannot be high: their actual local roles of k and w from X are opposite and reverse between L and R (bearings 270° and 30° at X). If both sites retained k,w, the same nondegenerate true **kw** continuum of the strict fan at X would be confined to both unit circles, as in the far-rim high proof. Hence at least one primary is low.
+
+## Each low primary forces midpoint h in a spanning path
+
+By [the ordinary low-primary table](neither-five-1-primaries.md), a low primary cannot include the X-private r. Indeed this hue is absent there by the preceding paragraph, and independently is an isolate of the X active graph. So a low primary is Z-owned, of form h+i+j, where ij is active at X and hi,hj active at Z. The only choices of ij are qw, qs, sk. **Every** such pair meets each of qk and sw in exactly one hue. Together the four obligatory active pairs at Z are a spanning path whose middle vertex is h: start at the unmatched end of qk, follow qk and the h join to the selected end of sw, then follow sw. The ordinary degree-two bound means the only possible extra active pair joins the two free ends. Thus Z has exact active P5 with private midpoint h, or exact active C5; no strictness of Z is inferred.
+
+The P5 case is impossible by the checked midpoint-private classification: [not both high](p5-midpoint-vs-strict-no-dual-high-v1.md), [not mixed](p5-end-midpoint-vs-strict-no-mixed-v1.md), and [not both low](p5-end-midpoint-vs-strict-no-two-low-v1.md), with X still independently strict. For exact C5, [the integrated cyclic/strict two-low exclusion](cyclic-vs-strict-two-low-double-double-exclusion-v1.md) rules out both primaries low, including the same-owner Y/Y single case in its rechecked normal form; the repeated-single theorem for the opposite ownership is not needed. If one primary is high, the [cyclic/strict high-primary classification](cyclic-vs-strict-two-source-high-reduction-v1.md) makes that primary exact five different from both endpoints. This is impossible because any high primary here repeats Z. Hence the cyclic case is also impossible.
+
+This uses only palettes and two genuine incoming cuts at Z. It does not treat an exact far high missing a different hue, a copy of X's list (omitting h), or a full far high.
