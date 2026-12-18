@@ -1,0 +1,43 @@
+# An unmatched different-list neighbor of a strict five-site requires a high common primary
+
+*Developed with GPT-6.2 Astra Ultra; independently checked. Not peer reviewed.*
+
+## Scope
+
+In one fixed ordinary/binary/witnessed-triple terminal dense-open proper sample and one high component without a four–five edge, let X be independently strict and Y an exact-five unit neighbor with a different list. Suppose the active graph at Y is unmatched, meaning that no two active pairs are disjoint. Then the two equilateral common neighbors of X,Y cannot both be low. No graph or true coincidence of supports at Y is stipulated; neither high primaries nor the edge itself are excluded. Neither the new cyclic–strict exclusion nor a strict triangle is used.
+
+Put Y=0, X=e₀, U=e₆₀, V=e₃₀₀. Name S(Y)=ahbcd and S(X)=abcdk; h and k are the private hues. The edge is retained by [automatic retention at strict X](strict-endpoint-automatic-retention-v1.md). Its [strict one-ended disjoint cut theorem](strict-one-ended-retained-cuts-disjoint-v1.md) supplies an actual exact incoming pair at Y on at least one of the two tangents at X. Two would be disjoint, so there is exactly one; reflect to make it positive y₀. The ordinary active degree bound is two. Thus up to color relabelings fixing h the possible nonempty unmatched graphs are exactly ah; ab; ah,hb; ah,ab; ab,bc; ah,hb,ab; ab,bc,ac. Indeed pairwise intersecting distinct edges either have a common vertex or form a triangle.
+
+## Exact finite restrictions
+
+Use four signed six-slot rims y,x,u,v with simultaneous small generic offsets t. A list is the locally constant exact low list along its short signed ray at the sample; generic choices on finitely many circles are simultaneously dense. The [standalone replay](strict-vs-unmatched-no-two-low-v1.js) enumerates all strict robust pentagons of X, all choices of its isolate in the complementary active pentagon, all nonconstant true roles ρ on the shared palette toward Y, and the determined positive cut. The role cut uses exactly the genuine shared robust crossings of strict X; Y's known active graph must contain the received pair. At Y use only the upper bound of all pairs except its known active edges, and **allow generic central triples** on its own circle. No robust graph Hamiltonian, attached true reverse cut, or direction sector deletion at Y is used.
+
+For U,V, the [ordinary retained low-primary table](neither-five-1-primaries.md) enumerates exact low triples and the compulsory activations at both centers. In particular X-owned k+i+j uses shared active ij at Y and requires ki,kj active at X; Y-owned h+i+j requires hi,hj active at Y and shared ij at X; double hki requires hi and ki at the respective centers. The witnessed exact triples are robust, so their own rims require a complementary hue. The roles τ of the X-retained hues toward either low primary vary: a constant role leaves the opposite side uncovered, or pure in h; in the latter case the transverse other-parent Γ_Y side would carry forbidden genuine h. The old positive X cut fixes every retained hue of that pair positive toward U and negative toward V. An opposed shared robust pair of strict X would give an unmasked receiving activation at a robust triple, so no such crossing is allowed toward either low primary. Neither primary is assigned any Y-origin role. No pair of low palettes is skipped, including repeated X-owned singles.
+
+Fixed palette compatibility is imposed in both words, with the robust upper graph near Y and exact robust graph near X. A pair in a generic arc list near an endpoint is robust at the arc points, so by closedness of the robust pair locus it must lie in the endpoint's allowable graph for short enough arcs. Near X on the negative y₀ branch, no X-active hue in the actual positive cut can recur, by the short full arcs of active hues at strict X. Near Y, the actual one-ended cut at X excludes the opposite tangential direction for each participating hue on Γ_X, with the sign determined by its already received full-support role ρ. This is the [fixed actual-arm calculation](strict-edge-retaining-primary-matching-v3.md), §2, applied once: writing Y=0, if the actual arm at X has tangent v, inside confinement at Y forbids direction −v and outside confinement forbids +v. No true receiving arm at Y is presumed. At y₁ and y₅ use the whole X-supplied sides with signed approaches respectively outside/inside on positive t. Near Y at u₄,v₂ the positive signs relative to Γ_X are inside/outside respectively.
+
+The same-phase words use ordinary adjacent/same-column transverse disjointness (columns only across unit-separated centers), and the opposite cap of three central hues at both five-centers. The replay propagates only directions supplied by a hue compulsory in **every** allowed word list on a short signed branch. Density and closedness give a whole one-sided connected arm. A true hue's rays cannot straddle a current witness. Two true arms of an exact central pair cannot both have the same strict sign towards that exact pair, since then their full supports there lie on the same side leaving the other side uncovered. At perpendicularity use the infinitesimal sign of the moving radius, not a finite-angle approximation.
+
+The final additional prune uses only the [previously checked true exterior arms calculation](p5-near-end-vs-strict-two-low-exclusion-v2.md), §2, not that proof's deletion-sector rules. For a moving slot A(t) with limit A at unit distance from another limit B, let r=A−B and e be its limiting radius about its own center. The sign of the squared distance minus one follows from 2 sin(t)(r·Je) + 2(1−cos(t))(1−r·e). This is checked integrally in the triangular basis. If the approach to A and the approach to B have opposite strict signs against their opposite fixed limits, a compulsory hue on the B-arm is forbidden on the A-arm: its connected B-arm from B to a fixed nearby endpoint straddles the distance of any sufficiently nearby A candidate of that hue. The two offsets need not agree for this prune. Again no angle or pair is made true merely because one legal word admits it.
+
+## Surviving rows and their exact deficient-switch law
+
+The four columns below count initial palette/role profiles, profiles supporting both signed words before further propagation, survival with ordinary cap/actual-ray iteration, and survival with the exterior-arm prune. Counts are for normalized necessary rows, not actual realizations.
+
+| Exact activity at Y | counts |
+|---|---|
+| ah | 0, 0, 0, 0 |
+| ab | 8, 0, 0, 0 |
+| ah,hb | 0, 0, 0, 0 |
+| ah,ab | 48, 10, 4, 4 |
+| ab,bc | 24, 0, 0, 0 |
+| ah,hb,ab | 104, 28, 8, 8 |
+| ab,bc,ac | 48, 0, 0, 0 |
+
+The remaining twelve rows all have two exact double-private primaries (indeed the same hpk at both, p shared). At each primary the Y switch for the missing k and exact central hp is deficient, since Y has no matching. The [ordinary deficient-switch theorem](neither-five-2-deficiency.md), §§1–3, applies: the other flank is exact five omitting p, Y's rim is covered by h,p,k, and the two genuine sides at the low switch have opposite sender status. The baseline verifier explicitly checks that the **negative** Y slots y₁ and y₅ are exact hp in their respective rows and the positive slots carry k. In this orientation the ordinary theorem's exact phase deductions require:
+                   
+* The positive y₁,y₅ lists are exactly k. On this sender side the two adjacent Y rim positions do not send k; of h,p one is excluded by the actual X-list (X lacks h), the other by the actual opposite flank list (that flank lacks p). The two adjacent lists therefore carry p and h respectively, excluding those from the sender.
+* The positive x₂ and x₄ lists are exactly pk. They are the equal-offset translates of the opposite-flank Y positions carrying h; transverse disjointness excludes h, and a singleton among p,k is impossible against X.
+* The negative x₂ and x₄ lists carry h. On that side both flank Y positions send k and their transverse columns exclude k at these X samples. Of the remaining h,p a p singleton is forbidden against X.
+                   
+These deductions use the same **signed** offset for the stated transverse columns, and do not transfer a sign from the upper primary to the lower without checking its actual y₅ phase. The replay asserts both phase premises separately before installing the four exact masks and the two compulsory h masks. It restarts the profile from its full original domains, applies the exact switch constraints and the same necessary filtering, and every one of the twelve profiles becomes infeasible. This exhausts both-low primaries. The possibility of at least one high common primary remains.
