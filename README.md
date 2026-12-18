@@ -117,6 +117,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 88. [A proper four-window model for the h-free dual pole](h-free-dual-four-window-countermodel-v1.md). The local model realizes the two confined contact pairs, a genuine marked rim, and strict opposite distance signs without a second high point inside the four windows. These local data alone cannot force another high site there. No extension to a global terminal sample or planar coloring is claimed.
 
+89. [The four-window dual-pole model has no ordinary full-rim extension](h-free-dual-four-window-global-obstruction-v4.md) · [shifted-rim phase lemma](shifted-exterior-rim-rigidity-v1.md). Retaining the open color regions of the constructed four-window model is incompatible with full unit-circle exterior cover. A phase-switch argument forces an impossible unit-incidence pattern across shifted rims, without adding single-color windows. This rules out an extension of the stated model, not the entire dual-pole branch or six-colorability.
+
+90. [A fifth-order primary repeating a strict parent's list must span](repeat-list-five-primary-nonspanning-v1.md) · [verifier](repeat-list-five-primary-nonspanning-v1.js). A separate three-row certificate excludes both nonspanning active graphs in the repeat-list case, including the opposite-slot exception when the other strict parent's isolate is the missing hue. It does not exclude spanning or full primaries.
+
 ## Results · 17 December 2026
 
 1. [Three alternatives for passage-free unequal five-lists](matched-five-alternatives.md). In a jointly terminal high component with no four–five edge, every edge-containing passage-free unequal five–five subcomponent has a matched noncyclic vertex, a both-cyclic edge with a low double-private common neighbor, or a triangle of three different five-lists with a cyclic vertex in the subcomponent. None of the alternatives is excluded. Independently checked AI-assisted hand proof; not peer reviewed.
