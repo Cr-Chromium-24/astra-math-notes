@@ -61,6 +61,32 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 45. [A three-component short relay, or a common continuum joining the high endpoints](strong-dej-relay-lens.md). Absence of closed relays of the four specified colors is enough to connect the two high endpoints in the negative-handedness chart.
 46. [Canonical unit-gap blocks under absence of genuine three-point relays](short-relay-unit-blocks.md). Absence of a genuine short relay gives closed unit-diameter blocks and recovers both the exact lens and second low unit port under the stated chart hypotheses.
 
+47. [Triple-core clearing is compatible with binary and witnessed-triple terminality](joint-triple-core-preparation-v1.md). Adds triple-core clearing to the joint terminal representative.
+48. [An outgoing robust cycle from the exact pentagon at a matched isolated-color point](isolate-exact-pentagon-outgoing-v1.md). Finds an outgoing robust contact cycle from an exact robust pentagon without a dual-four/five hypothesis.
+49. [Four attached active colors at an exact robust pentagon](exact-pentagon-four-attachments-v1.md). Two disjoint active colors pairs force three actual through-contacts.
+50. [The exact robust pentagon of a three-edge path has all five true contacts](exact-pentagon-path-full-fan-v1.md). A three-edge active path forces all five actual through-contacts.
+51. [A chordless active-path site has at most two retaining axes](exact-pentagon-retaining-axes-v2.md). A neighbor retaining all five labels is restricted to at most two axes.
+52. [No color germ is trapped on a circle at a chordless active-path fan](exact-pentagon-no-trapped-germ-v1.md). A strict fan's attached color component cannot be trapped on a circle.
+53. [A private-isolate edge: a contact axis or an attached component trapped on the circle](exact-pentagon-private-side-dichotomy-v2.md). Two strict endpoints supply two-way radial support comparisons.
+54. [Radial roles on a retained edge with two chordless active paths](exact-pentagon-mutual-private-roles-v1.md). Two strict private-isolate endpoints have one or two cuts.
+55. [In the strong sample, every cut gives a fixed generic returning pair](exact-pentagon-mutual-private-arms-v1.md). Each cut forces a fixed generic returning pair in the joint strong sample.
+56. [Unequal cut counts force both primaries to repeat the single-cut endpoint](strict-private-mixed-cut-primaries-v1.md). Unequal cut counts force both primaries to repeat the single-cut endpoint's list.
+57. [Third-column clarification for unequal cut counts](strict-private-mixed-cut-column-clarification-v1.md). Mandatory third-column clarification for the unequal cut-count proof.
+58. [A forbidden singleton-inside pair of returns](strict-private-singleton-inside-v1.md). The specified inward singleton row is impossible.
+59. [A singleton-outside return row cannot keep both primary lists in the original two-list family](strict-private-singleton-outside-primary-v1.md). The specified outward singleton row forces a third five-list.
+60. [The singleton-role strict private edge always exits the two-list family](strict-private-all-singleton-cuts-v1.md). Completes the singleton menu and transfers to a nonstrict edge.
+61. [Double cuts on both ends force a third five-list at a primary](strict-private-double-cut-third-list-v1.md). Two cuts at each end force a third five-list.
+62. [An all-strict private-isolate component can only be a single edge with full primaries](strict-private-component-single-edge-v1.md). An entirely strict retained component reduces to a single middle-cut edge with two full primaries.
+63. [The remaining strict edge with two full primaries: eight pinned return arms](strict-private-two-full-activation-v1.md). True contacts and witnessed-triple preparation constrain the full-primary return table.
+64. [The strict middle-cut edge cannot have two full primaries](strict-private-two-full-close-v1.md). Rules out two full primaries in the middle-cut residual.
+65. [A mutually strict private-isolate edge has a bounded exit inside its retained component](strict-private-local-exit-v1.md). From any eligible strict private-isolate edge, a nonstrict edge occurs in the same component within two primary transitions.
+66. [An exit from the strict private-isolate configuration](strict-private-local-exit-roadmap-v2.md). Integrates the exit and exact dependencies without asserting a starting edge exists.
+67. [Any retained edge between two chordless active-path sites consumes a true shared contact](strict-any-private-alignment-v1.md). Two strict fans force an opposite-side cut even when a private color is active.
+68. [Fixed return arms at a strict edge, even when a private color is active](strict-any-private-fixed-arms-v1.md). The generic return pairs are fixed without requiring private colors to be isolated.
+69. [What one anchored edit preserves: absence of genuine short relays](relay-anchored-edit.md). Transport strict unit comparisons in an edit with surviving same-color anchors.
+70. [Simultaneous shadow-anchored preparation in a relay-free sample](relay-shadow-preparation.md). Preserve relay-freeness while reaching terminality for a verified menu of local moves.
+71. [Relay-free simultaneous preparation: the high-edge entry](relay-free-high-entry.md). The same relay-free representative has an unequal nonfull high edge under the cited structural hypotheses, without automatic T3 or R4.
+
 ## Results · 17 December 2026
 
 1. [Three alternatives for passage-free unequal five-lists](matched-five-alternatives.md). In a jointly terminal high component with no four–five edge, every edge-containing passage-free unequal five–five subcomponent has a matched noncyclic vertex, a both-cyclic edge with a low double-private common neighbor, or a triangle of three different five-lists with a cyclic vertex in the subcomponent. None of the alternatives is excluded. Independently checked AI-assisted hand proof; not peer reviewed.

@@ -1,0 +1,19 @@
+# An exit from the strict private-isolate configuration
+
+**Main result.** In a fixed jointly terminal six-hue sample, take a retained unequal-five-list edge of a high component without four–five edges. Suppose both endpoints have a three-edge active path, their robust graphs are chordless pentagons, and both private colors are isolated in their respective active graphs. Then there is an edge **in the same retained component** not satisfying all these restrictions, obtainable in at most two primary transitions. A transition moves from an edge to an unequal-five-list edge from one of its endpoints to a five-site common unit neighbor. See [the bounded exit theorem](strict-private-local-exit-v1.md). No initial edge of this type is asserted to exist. The result neither excludes individual strict edges nor solves the plane six-color question.
+
+### Local foundations
+
+* [Joint triple-core preparation](joint-triple-core-preparation-v1.md) adds triple-core clearing to the ordinary, binary and witnessed-triple moves in a newly prepared representative. The [paired-radii lemma](paired-radii-no-exterior-triple.md) is used there only in its general form, without any dual-four/five or T3/R4 assumptions. An earlier chosen chart is not transported into the new sample.
+* [The first three true contacts](exact-pentagon-four-attachments-v1.md) and [the full true fan](exact-pentagon-path-full-fan-v1.md) build connected contacts through the site for all five pentagon edges. [No trapped component germ](exact-pentagon-no-trapped-germ-v1.md) and the [two-ended side comparison](exact-pentagon-private-side-dichotomy-v2.md) justify the full local radial sides when both endpoints are strict. The argument does not infer a full support restriction from a single attached component at the wrong endpoint.
+* [Mutual roles](exact-pentagon-mutual-private-roles-v1.md) and [fixed returning arms](exact-pentagon-mutual-private-arms-v1.md) reduce each end to one or two cuts on its four shared robust colors. A cut has opposite two-way radial roles. The [retaining-axis lemma](exact-pentagon-retaining-axes-v2.md) concerns neighbors **retaining all five colors**; its proof uses only the true-fan angular setup.
+
+### The finite exit argument
+
+1. For a singleton radial role see the [inside-cuts obstruction](strict-private-singleton-inside-v1.md), the [end-cut angular test](strict-private-singleton-outside-primary-v1.md), and the [complete singleton-role list reduction](strict-private-all-singleton-cuts-v1.md). [Double cut at both ends](strict-private-double-cut-third-list-v1.md) also gives a third five-list at a primary. Both outcomes produce an incident retained edge whose private color at an original endpoint is active.
+2. [Unequal cut counts](strict-private-mixed-cut-primaries-v1.md), read **with the [third-column clarification](strict-private-mixed-cut-column-clarification-v1.md)**, force two primaries of the single-cut endpoint's list. At least one of these primaries cannot itself be of the strict chordless active-path type.
+3. With a single middle cut at each end, [the full-primary return table](strict-private-two-full-activation-v1.md) and [its closing column argument](strict-private-two-full-close-v1.md) exclude two full primaries. There is then a five-primary giving an unequal retained edge. If the new edge is still strict, the middle cut at the shared endpoint cannot be reused at its different axis; one of steps 1–2 supplies the exit at the next transition.
+
+Every retained-component step uses an unequal five–five edge with a high common neighbor, applying the [repeated-passage theorem](unequal-five-repeated-row.md). Nothing here removes the need to treat components with robust chords, an exact matching in the active graph, or a private color that is active.
+
+*AI-assisted research (GPT-6.2 Astra), independently checked; not peer reviewed. This is a scoped result on the [Hadwiger–Nelson problem](https://www.erdosproblems.com/508).*
