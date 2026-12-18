@@ -113,6 +113,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 86. [No three-distinct-list five-primary can have a double-cut strict parent](double-cut-five-primary-exclusion-v1.md) · [main verifier](double-cut-five-primary-exclusion-v1.js) · [outer-high reduction](double-cut-primary-outer-high-v1.md) · [outer-high verifier](double-cut-primary-outer-high-v1.js). In the stated fixed terminal component, all 1/2, 2/1 and 2/2 cases are excluded: after forcing two high outer neighbors and eliminating the spanning paths, each of the sixteen surviving necessary five-cycle profiles fails the four-direction true-contact test. The 1/1, repeated-list, and full-primary cases are not covered.
 
+87. [Single-cut third-list five-primaries must span all five hues](oneone-five-primary-antipodal-nonspanning-v1.md) · [verifier](oneone-five-primary-antipodal-nonspanning-v1.js). Antipodal true contacts exclude both matching-plus-isolate and four-vertex-path-plus-isolate. Together with the exact fork and double-cut exclusions, a third-list five-primary can survive only with one cut per parent and an active five-vertex path or five-cycle. Those spanning cases are not ruled out.
+
+88. [A proper four-window model for the h-free dual pole](h-free-dual-four-window-countermodel-v1.md). The local model realizes the two confined contact pairs, a genuine marked rim, and strict opposite distance signs without a second high point inside the four windows. These local data alone cannot force another high site there. No extension to a global terminal sample or planar coloring is claimed.
+
 ## Results · 17 December 2026
 
 1. [Three alternatives for passage-free unequal five-lists](matched-five-alternatives.md). In a jointly terminal high component with no four–five edge, every edge-containing passage-free unequal five–five subcomponent has a matched noncyclic vertex, a both-cyclic edge with a low double-private common neighbor, or a triangle of three different five-lists with a cyclic vertex in the subcomponent. None of the alternatives is excluded. Independently checked AI-assisted hand proof; not peer reviewed.
