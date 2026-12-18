@@ -221,6 +221,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 140. [A linked switch excludes the optional robust chord in the residual cyclic–strict chart](cyclic-vs-strict-middle-linked-switch-chord-exclusion-v1.md). Two coupled switches would produce incompatible transverse triples. The high primary's robust graph is exactly a five-cycle; its active graph and the retained edge itself are not excluded.
 
+141. [An outward mixed four–five lens forces a second distinct high neighbor](relay-free-outward-lens-second-high-v2.md). For either primary configuration, the five-end has another unit neighbor of order at least four; the new edge has both short-class roles, and its two high neighbors cannot both repeat its five-list. A second nested or equal-list edge is not guaranteed.
+
 ## Results · 17 December 2026
 
 1. [Three alternatives for passage-free unequal five-lists](matched-five-alternatives.md). In a jointly terminal high component with no four–five edge, every edge-containing passage-free unequal five–five subcomponent has a matched noncyclic vertex, a both-cyclic edge with a low double-private common neighbor, or a triangle of three different five-lists with a cyclic vertex in the subcomponent. None of the alternatives is excluded. Independently checked AI-assisted hand proof; not peer reviewed.
