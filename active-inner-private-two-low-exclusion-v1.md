@@ -1,0 +1,26 @@
+# Active-inner private: no two low primaries without a robust-graph assumption at Y
+
+*AI-assisted work on the [Hadwiger–Nelson problem](https://www.erdosproblems.com/508), independently checked and not peer reviewed.*
+
+Work in a fixed ordinary/binary/witnessed-triple terminal dense-open proper sample, and a high unit component without a four–five edge. The original retained unequal-five edge is YX. Y has exact active path a–h–b–c plus isolated d, with colors a,b,c,d,h, but its robust graph is not prescribed. X is independently strict (exact robust pentagon, exact active P4 plus isolate, actual true fan and nontrapped components). Take Y=0, X=e₀ and the above/below equilateral primaries U=e₆₀ and V=e₃₀₀. All signs are generic phase signs on the physically indicated rim. Here X replaces **h** by k. We prove the two-low exclusion without a high-primary theorem.
+
+The fixed allowable graph at Y is `K5\H_Y={dh,hc,ca,ab,bd,da,dc}`. Exact activated pairs ah,hb,bc are nonrobust; near Y shrink to omit each of their closed robust loci. Each pair in a generic local pair or triple lies on an open common arc and therefore is robust at interior points of the arc. Thus observed lists satisfy the upper graph; this neither realizes any of its edges nor asserts an actual Y pentagon.
+
+Use the [independent enlarged two-low replay](active-inner-private-two-low-exclusion-v1.js). The ordinary low palettes and original X bc true cut, strict source roles and generic comparisons are as in the [fixed-chord two-low proof](one-chord-h-private-two-low-exclusion-v1.md), but delete **both** the safe reverse-ac activation and every genuinely seeded Y sector from its old ah deletion. Indeed dc may now be robust and the Y deletion need not separate c. The only initial arms are the true X bc cut; apply ordinary activated-pair deletion to a known exact pentagon **only at X**, not at Y.
+
+The checks near Y at x₃, u₄, v₂ use pair membership in the upper graph. For generic shared-only x₃ the triple option is retained whenever all its pairs are allowable and its full ρ groups do not leave one side uncovered. In particular abd and acd are not dismissed as if Y were triangle-free. In the opposite-sector test at Y one infers nonrobustness of a remaining pair **only if it is absent from the upper graph**; a permitted pair gives no constraint in that test. All other newly recorded Y directions are actual arms from compulsory branches or a pure sector justified by exclusions of every other full support, not an assumed geometry of Y. The opposite-sector and full-direction tests use actual witness signs as in the original proof, with no rule that assigns a role from a detached fragment.
+
+After the exact replay just one reflected profile remains: U=ahk, V=hbk, original bc phase negative, X robust cycle a–b–c–k–d–a, active graph ac,ak,bk, and ρ inside only for c. In this orientation the following are forced (a list of alternatives is allowed where displayed):
+[
+ x_0^-=ak,\qquad v_0^-\in\{d,hd\},\qquad v_1^-=a,\qquad x_4^-=bk;
+ \qquad h\in x_0^+,\quad y_5^+=hb,\quad v_0^+=a.
+]
+The verifier asserts each field. For the final geometry set F=X+V and T=X+e₀. By cofinality and closure F carries a,d and T carries a,h,k. The two a witnesses X,T for F are at unit distance and nonparallel (bearings 120°,60° from F).
+
+All real arms used in the final contradiction survive the widened word tests, for the following exact reasons:
+
+1. **At X**, v₁⁻=a gives the true a arm on Γ_V of bearing 330°. The actual open x₀⁻=ak activation at X, in its exact robust pentagon, has leftover components {b,c} and singleton d. X's actual d role toward Y is outside, so the pure d sector approaches 90° (the 90°+t tangent for t<0 points away from Y). These a,d directions strictly project oppositely toward F−X=e₃₀₀. The fixed true ad contact of strict X is pinned locally onto Γ_F, and triangle-free no masking makes it an exact activation at F. If F is two-color, ad is robust by local connectedness; if three-color, the transverse a witnesses X,T give a robust triple by [witnessed-triple preparation](prepared-triple-rule.md). Both contradict that exact activation. Thus F is high and cannot have order four because it is unit to X.
+2. **At X**, the real incoming bc cut gives c bearing 270°. The actual x₄⁻=bk activation deletes to singleton c and {a,d} in X's exact pentagon. The actual c role toward Y is inside; its genuine sector approaches 150°. These two c bearings strictly project oppositely to F−X, so F lacks c. Thus F has all other five hues, including b.
+3. **At V**, y₅⁺=hb and x₄⁻=bk give two real b arcs through V on Γ_Y and Γ_X respectively, with bearings 30° and 150°. The phases are positive at y₅ and negative at x₄, so the latter is 150°, not 330°. Both arms include V and lie in the same closed b component there. They project strictly oppositely to the fixed b witness F with F−V=e₀. Contradiction.
+
+There is no true Y arm used in this closing geometry; the only Y data there are its exact list, the inherited strict roles from X, and the actual signed generic observations. T is used just as a unit a witness of F, not claimed high. Reflection exchanges the two geometric rows. Reversing the active color path preserves the class of unprescribed Y robust graphs, and extends the two-low conclusion to private b as well.
