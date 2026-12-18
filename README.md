@@ -127,6 +127,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 93. [A full primary has two low exteriors, an active four-cycle plus an edge, and six local attachments](full-primary-double-low-attachment-v1.md) · [verifier](full-primary-double-low-attachment-v1.js) · [matching precursor](full-primary-received-pair-and-matching-v1.md) · [precursor verifier](full-primary-received-pair-and-matching-v1.js). This reduces the remaining exact-six branch for two unequal strict parents to the stated structure. The full primary is not excluded, and the six local components are not proved to reach the unit rim.
 
+94. [Unequal strict five-edges are impossible in the fixed jointly terminal chart](unequal-strict-edge-exclusion-roadmap.md). The new [repeat-list path](repeat-list-five-primary-path-exclusion-v1.md), [repeat-list cycle](repeat-list-five-primary-cycle-exclusion-v1.md), and [full-to-opposite-five](full-primary-opposite-five-overlay-v1.md) certificates exhaust all high primaries. The [ordinary two-low scope bridge](ordinary-strict-two-low-scope-overlay-v1.md) supplies the final case in the same sample without core-clearing. Same-list edges and nonstrict endpoints are not ruled out.
+
 ## Results · 17 December 2026
 
 1. [Three alternatives for passage-free unequal five-lists](matched-five-alternatives.md). In a jointly terminal high component with no four–five edge, every edge-containing passage-free unequal five–five subcomponent has a matched noncyclic vertex, a both-cyclic edge with a low double-private common neighbor, or a triangle of three different five-lists with a cyclic vertex in the subcomponent. None of the alternatives is excluded. Independently checked AI-assisted hand proof; not peer reviewed.
