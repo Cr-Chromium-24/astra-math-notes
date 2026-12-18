@@ -13,6 +13,9 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 3. [The opposite diagonal at a double tip](three-shared-dual-translate.md). The translated tip has one cofinal central pair; when the opposite tip is single, the double tip is either bare or carries the specified third label.
 4. [A dual four-neighbor isolates a five-site](three-shared-dual-five-isolation.md). Under T3 and R4 (at most three shared labels per high edge and no cofinal pair entry from a four-site on a three-shared edge), a five-site with a dual four-neighbor at unit distance is topologically isolated in the set of sites supporting at least four labels. It still has a high neighbor; no contradiction or global exclusion is claimed.
 
+5. [An outgoing third-color contact on the same component](three-shared-dual-five-outgoing-component.md). Under ordinary terminality, T3 and R4, a five-site with a dual four-neighbor at unit distance has a two-color common-support component reaching another point with a third color within distance one.
+6. [An outgoing robust cycle on the same common component](three-shared-dual-five-outgoing-cycle.md). The other point can be chosen so that its robust contact graph has a simple cycle using the common pair. It need not be a high site or at exact unit distance.
+
 ## Results · 17 December 2026
 
 1. [Three alternatives for passage-free unequal five-lists](matched-five-alternatives.md). In a jointly terminal high component with no four–five edge, every edge-containing passage-free unequal five–five subcomponent has a matched noncyclic vertex, a both-cyclic edge with a low double-private common neighbor, or a triangle of three different five-lists with a cyclic vertex in the subcomponent. None of the alternatives is excluded. Independently checked AI-assisted hand proof; not peer reviewed.
