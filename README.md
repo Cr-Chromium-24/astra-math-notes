@@ -16,6 +16,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 4. [Midpoint-private P5 strict edges cannot have two high primaries](p5-midpoint-vs-strict-no-dual-high-v1.md) ([replay](p5-midpoint-vs-strict-no-dual-high-v1.js)). For the separate [endpoint-private case](p5-endpoint-vs-strict-dual-high-eight-menus-v1.md) eight necessary menus remain, four up to reflection ([replay](p5-endpoint-vs-strict-dual-high-eight-menus-v1.js)), with a [one-sided cofinal contact](p5-endpoint-bd-cofinal-hc-v1.md). This is not a realization or a conclusion for all six-colorings.
 
+5. [Endpoint-private P5 strict edges cannot have two high primaries](p5-endpoint-vs-strict-no-dual-high-v1.md) ([replay suffix](p5-endpoint-vs-strict-no-dual-high-v1-check.js)). This removes the four reflection classes left in item 4 and, with the near-end and midpoint exclusions, covers all private positions in the specified retained P5–strict-five edge. One-high and two-low cases are not excluded.
+
+6. [A second robust pole in the shared-private low-return branch](relay-free-shared-low-d-second-robust-pole-v1.md). The pole fixes [two monochrome open parts of the lens and two boundary arcs](relay-free-shared-second-pole-lens-v1.md). This is a structural constraint in the low-return branch, not an exclusion of that branch or of plane six-colorability.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
