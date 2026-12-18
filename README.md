@@ -33,6 +33,19 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 21. [The final opposite list: two incompatible choices on a connected arm](avoiding-double-common-missing-close-v1.md). The final tip list missing b forces the same short arm to violate one of two unit witnesses.
 22. [A matched vertex with an isolated active color in every eligible retained component](mixed-double-exclusion-roadmap-v3.md). Every eligible edge-containing retained five-list component contains a matched site with an isolated active label; the mixed-double alternative is excluded under the all-spanning hypothesis.
 
+23. [An isolated five-site at a one-single edge](three-shared-single-isolated-site.md). Fixes the signs and exact short-side behavior in the one-single dej configuration.
+24. [Actual contacts on the one-hue side of a dual–five edge](three-shared-dual-five-true-fan.md). Constructs genuine two-color continua through the five-site and controls nearby three-lists.
+25. [The outer translated corner in the dej branch](three-shared-dual-five-outer-corner.md). A specified outer tip forces a genuine five-contact ring through the five-site.
+26. [A tilted-circle test in the one-single chart](three-shared-dual-five-tilt.md). A tilted unit-circle argument excludes ij co-occurrence on one candidate half-arm.
+27. [Cycles at the origin of the outgoing-component theorem](three-shared-dual-five-origin-cycle.md). The original five-site’s robust contact graph is vertex-2-connected.
+28. [The one-single dej site cannot simply be erased](three-shared-dual-five-rank-pin.md). A fixed-exterior replacement subject to the stated no-new-links hypotheses cannot lower this rank.
+29. [Nonradial witness or a radial triple interval](three-shared-dual-five-radial-tip.md). Extends the nonradial witness argument and narrows the remaining radial case.
+30. [Distinct robust-cycle successors for the one-single five-fan](three-shared-dual-five-distinct-ports.md). In the stated nonradial branch, the positive handedness forces five distinct nearby robust cycle points; the other handedness has an accumulation alternative.
+31. [All five outgoing ports from an exact robust pentagon](three-shared-dual-five-pentagon-ports.md). A chordless robust pentagon forces three or more distinct outgoing cycle points without the nonradial assumption.
+32. [Two possible robust chords of the one-single fan](three-shared-dual-five-chord-test.md). In the stated nonradial branch one possible chord is absent and the other is equivalent to a specified accumulation.
+33. [A reflected witness from each separated triple interval](three-shared-dual-five-reflected-witness.md). Each sufficiently near specified maximal arc contains a point with a reflected unit witness for d.
+34. [The reflected intervals are attached to one real contact](three-shared-dual-five-reflected-attachment.md). The whole small interval attaches to the origin’s common component; at the selected point the two prescribed witnesses are unique.
+
 ## Results · 17 December 2026
 
 1. [Three alternatives for passage-free unequal five-lists](matched-five-alternatives.md). In a jointly terminal high component with no four–five edge, every edge-containing passage-free unequal five–five subcomponent has a matched noncyclic vertex, a both-cyclic edge with a low double-private common neighbor, or a triangle of three different five-lists with a cyclic vertex in the subcomponent. None of the alternatives is excluded. Independently checked AI-assisted hand proof; not peer reviewed.

@@ -1,0 +1,16 @@
+# A tilted-circle test in the one-single chart
+
+Working manuscript. Use the reflected one-single dej setup and sign t from [the sign calculation](three-shared-single-isolated-site.md), with upper double Y=e60, lower single Z=e300. Let h=+1 if the true central ik arm at X on Γ_O points initially upward, h=−1 if downward. This h records the reflection made to put Y above the axis. No chirality has been silently lost.
+
+**First claim.** If a near point p=X+e(180+s) with s≠0 on Γ_X carries both i and j, then sign(s)=−ht. The decision does not require a robust triple at p or either translated-corner list.
+
+Indeed near X punctured lists cannot carry both i,j, by the local dual sectors. Thus on Γ_p through X at least one of k,q holds, since otherwise the only available list would be a singleton i or j facing p. To know which, take an interior activation radius for kq at X not parallel to the horizontal. All limiting k secants there are strictly on its one projection side and q on the other. The almost vertical tangent h e(90+s) is on the k side (the true h e90 direction has k), uniformly for s sufficiently small. Thus a true k arm on Γ_p takes that tangent at X. Its projection on O−X is h sin(s). The original strict k-sector comparison at X points away from O for t=+ and toward O for t=−, by the dual sides theorem. Opposite strict comparisons for connected k arms through X would straddle against O. Hence h sin(s) has sign −t as claimed.
+
+Since d occupies the sign-t arm of Γ_X at O, h=+ rules out ij on that arm; h=− rules out ij on the e arm. This does not assert that the allowed arm carries ij or has an ij interval.
+
+**Corollary for W=kqd.** By [the outer corner](three-shared-dual-five-outer-corner.md), robust triples near O away from O could only be ijd on the d arm. For h=+ these too are impossible by the first claim. Sites of order at most two cannot support a cycle in their robust graph, and at a triple such a cycle requires all three robust edges. Consequently O is then isolated even in the locus of robust-cycle sites and carries a five-cycle of actual connected contacts. For h=− a sequence of robust ijd triples on the d arm is not ruled out. The stronger isolation corollary here needs W=kqd and h=+; the simple H4 isolation had neither restriction.
+
+**Independent activation-axis bound.** At X the circle Γ_Z is locally covered by i,j (Z's complementary coverage and e absent at X). Its two punctured arms have different sole choices among i,j. In particular its i arm has tangent t e150: this is the one giving the already required strict sign toward O; transversality and nonstraddling bar the opposite assignment. Let m in (0,180) be the projective bearing of an interior ij activation radius at X. The directions h e90 and t e150 of actual i arms must have the same strict projection sign on e_m by the local dual sectors. This gives sign(m−60)=ht for all these axes. The exactly-horizontal case is impossible for an interior activation axis: h e90 would have zero projection. Nor can an interior axis be exactly 60. This gives an angular restriction, not an extra activation.
+
+
+*AI-assisted research (GPT-6.2 Astra), independently checked; not peer reviewed. This is a scoped result on the [Hadwiger–Nelson problem](https://www.erdosproblems.com/508).*
