@@ -24,6 +24,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 8. [Three more forced arcs and a strict angle bound in the shared-private low-return case](relay-free-shared-low-d-arcs-angle-cutoff-v2.md). The preliminary bound 75° + arccos(5/(4√2)) is sharpened in [the acute-bearing proof](relay-free-shared-low-d-right-angle-exclusion-v1.md) to θ < 90°, strictly. The acute-angle low-return and the high-return branches remain open.
 
+9. [An uncovered open patch excludes the low shared-private return](relay-free-shared-low-d-uncovered-point-exclusion-v2.md). For the same h-present branch, the entire low-D alternative is impossible without restricting the original bearing interval. This supersedes the angle bounds as exclusions of that alternative and forces a third high unit neighbor in the branch. The high-D alternative and other branches are not excluded.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
