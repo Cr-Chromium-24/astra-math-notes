@@ -58,6 +58,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 25. [A strict-far obstruction for a repeated-list star](relay-free-rank5-repeat-star-strict-far-obstruction-v1.md). In the fixed relay-free sample, a five-site with three exact-five neighbors, one repeating its list, cannot have all three mutual distances strictly greater than one without an antipodal pair. Unit-distance and other boundary arrangements are not decided by this result.
 
+26. [The second paired far omission order is impossible](p5-near-end-mixed-paired-qs-exclusion-v1.md). Opposite closed h arcs force a forbidden active graph in the (q,s) order. Together with item 24, this closes the paired branch. A single far high repeating X's palette remains for each of the two original near-end mixed menus.
+
+27. [A repeated-list five-star needs a unit pair or antipodes](relay-free-rank5-repeat-star-unit-or-antipode-v2.md). In the absence of unit pairs among its neighbors, all three mutual distances must be strictly greater than one and the strict-far antipodal alternatives have specified class roles and activations. No other distances are asserted in the unit-pair branch, and the result does not exclude all such stars.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
