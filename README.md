@@ -84,6 +84,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 38. **Actual separators for two or three exterior missing-color classes.** In the fixed two-aligned chart, [a strip crossing gives a nondegenerate single-anchor separator for each exterior h-collar class](shadow-exterior-two-or-three-h-attachments-v1.md). There are two or three such classes, and distinct classes use distinct anchors. [Consequently there are no switches with three classes and at most two with two classes](shadow-exterior-at-most-two-switches-v1.md). The locations of the strip sides are not prescribed; no separator is forced to change anchors.
 
+39. **The retained cyclic–strict unequal-five chart is excluded.** [The last middle signed rows](cyclic-vs-strict-middle-far-exclusion-v1.md) are impossible in the original fixed jointly ordinary/binary/witnessed-triple terminal high component with no four–five edge. The [exact finite replay suffix](cyclic-vs-strict-middle-far-exclusion-v1-check.js) checks the separate cyclic domains and overlays; the proof then closes the geometric far-arc cases. Together with the previously reviewed matched-path, matched-isolate and fork exclusions, this removes matched active neighbors of a different exact five-list next to an independently strict five-site in that retained chart. Unmatched, equal-list, and general nonstrict neighbors are outside the conclusion.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
