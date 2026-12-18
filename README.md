@@ -147,6 +147,12 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 103. [A one-chord high triangle with either of two repeated five-lists attaches its isolated hue](one-chord-high-triangle-isolate-attachment-roadmap.md). Opposite phases and both same-phase returns are excluded under the singleton hypothesis. The same-phase proofs pass through a full opposite point, and the transfer to a primary repeating the chorded endpoint does not assume the equal-list edge retained. This proves a nontrivial d-component in the stated charts, not exclusion of the triangle or the entire branch.
 
+104. [No full-six primary in the b-private one-chord chart](one-chord-b-private-full-primary-exclusion-v1.md) · [finite verifier](one-chord-b-private-full-primary-exclusion-v1.js). A necessary three-row replay leaves one profile, whose true circular arm conflicts with a transverse unit column. Combined with item 102, at least one nonstrict exact-five primary is required in this chart; the original edge is not excluded.
+
+105. [The five-colour primary cannot repeat the strict endpoint's list](one-chord-b-private-repeated-x-five-exclusion-v1.md) · [finite verifier](one-chord-b-private-repeated-x-five-exclusion-v1.js). Both phases leave one profile, whose true translated cuts make the same pair both active and robust. This excludes repetition of the strict endpoint's colour list even without strictness of the primary.
+
+106. [The five-colour primary cannot repeat the chorded endpoint's list](one-chord-b-private-repeated-y-five-exclusion-v1.md) · [finite verifier](one-chord-b-private-repeated-y-five-exclusion-v1.js). Stable returns on the two branches and the same three local rows exclude all role classes. Together, items 102 and 104–106 force a nonstrict exact-five primary with a list different from both endpoints in this chart; this does not yet rule out the chart.
+
 ## Results · 17 December 2026
 
 1. [Three alternatives for passage-free unequal five-lists](matched-five-alternatives.md). In a jointly terminal high component with no four–five edge, every edge-containing passage-free unequal five–five subcomponent has a matched noncyclic vertex, a both-cyclic edge with a low double-private common neighbor, or a triangle of three different five-lists with a cyclic vertex in the subcomponent. None of the alternatives is excluded. Independently checked AI-assisted hand proof; not peer reviewed.
