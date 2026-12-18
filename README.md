@@ -215,6 +215,12 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 137. [Every outward nonnested share-three four–five edge has a nested or equal-list high exit](relay-free-mixed-lens-disjoint-primaries-v1.md). With disjoint larger-private hues, robust Sperner gives an interior triple. Two strict circular gaps force an incompatible same-class membership, so a gap must close at a primary; it then has an exact four-list contained in the five-end. Together with the [shared-private case](relay-free-mixed-lens-robust-exit.md), this covers all primary palettes in the stated outward relay-free branch, not mixed roles or unrestricted six-colorability.
 
+138. [A near-end-private active path versus a strict site cannot have two low primaries](p5-near-end-vs-strict-two-low-exclusion-v2.md) · [exact replay](p5-near-end-vs-strict-two-low-exclusion-v2.js). Six normalized cases force a forbidden order-four point; the last produces a forbidden third active edge at one color of a new exact-five site. This is the retained-edge near-end chart, complementary to the separate dual-high exclusion.
+
+139. [Only two necessary mixed menus remain in the near-end path chart](p5-near-end-mixed-row5-reverse-cut-exclusion-v1.md). The [mixed menu analysis](p5-near-end-vs-strict-mixed-primary-menus-v1.md) excludes a full primary and leaves five menus, one impossible by degree; the [outer cap](p5-near-end-mixed-row4-outer-exclusion-v1.md) and a reverse cut remove two more. The [outer low-site lemma](p5-near-end-mixed-three-outer-low-v1.md) constrains the survivors. None is known to be realized.
+
+140. [A linked switch excludes the optional robust chord in the residual cyclic–strict chart](cyclic-vs-strict-middle-linked-switch-chord-exclusion-v1.md). Two coupled switches would produce incompatible transverse triples. The high primary's robust graph is exactly a five-cycle; its active graph and the retained edge itself are not excluded.
+
 ## Results · 17 December 2026
 
 1. [Three alternatives for passage-free unequal five-lists](matched-five-alternatives.md). In a jointly terminal high component with no four–five edge, every edge-containing passage-free unequal five–five subcomponent has a matched noncyclic vertex, a both-cyclic edge with a low double-private common neighbor, or a triangle of three different five-lists with a cyclic vertex in the subcomponent. None of the alternatives is excluded. Independently checked AI-assisted hand proof; not peer reviewed.

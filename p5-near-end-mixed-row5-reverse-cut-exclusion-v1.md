@@ -1,0 +1,21 @@
+# A reverse ab cut excludes mixed near-end row 5
+
+Working mathematical manuscript. Prepared with GPT-6.2 Astra Ultra and checked independently in a separate review. Not peer reviewed.
+
+## Scope
+
+Use the same fixed ordinary/binary/witnessed-triple terminal dense-open proper six-hue sample and retained unequal-five edge YX in a high unit component with no four–five edge. Y has exact active path a–h–d–b–c, with private h; X is independently strict and replaces h by k. In the [mixed necessary menu](p5-near-end-vs-strict-mixed-primary-menus-v1.md) suppose **row 5**: Y=0, X=e₀, high P=e₆₀ has ahbck, low V=e₃₀₀ has ahd; X's original inside subset toward Y is ρ=ac and the true bc cut at X is on y₀⁺ of Γ_Y, with tangent bearing 90°. This proof uses no both-low theorem, no conclusion about T,L, and no assumption on the active type of P. It excludes the entire mixed row 5, not rows 1 and 2.
+
+## 1. A local genuine contact at Y
+
+The [ordinary matched Hamiltonian lemma](five-cut-hamiltonian.md) applies at Y since its path has disjoint active edges and it has a different five-neighbor but no four-neighbor. Deleting the four required active edges from the allowable graph leaves its unique robust Hamiltonian a–b–h–c–d–a and only the optional chord ac. The [P5 projection lemma](five-path-1-projection.md) §3 provides full limiting-direction arcs Iᵢ each shorter than 180°, disjoint for adjacent active labels.
+
+In particular I_b overlaps the disjoint I_a and I_h, and both of those leave I_b: I_a meets I_d, I_h meets I_c and b is active with both d and c. Thus the ab overlap is at an end of I_b and admits pure a and b bounding directions on a small enlargement: h misses I_a, while d,c miss I_b, so no third full-direction arc meets a sufficiently short enlargement across the whole overlap. By compactness the two bounding rays are genuinely pure close to Y and the sector uses only a and b. Binary annular crossing and the compact inner-radius limit ([contact tools](equal-four-1-contacts.md) §1) give a nondegenerate common continuum **through Y** for ab. No truth is inferred for the optional ac or for any other Y contact.
+
+The true X roles ρ=ac confine the *whole nearby* a support at Y inside Γ_X and b support outside. Hence a local nontrivial piece of the just-proved ab continuum through Y lies on Γ_X. It contains a short half-arc at Y. Its generic list is exact ab: in the maximum allowable graph at Y, any putative extra label would give a robust triangle on ab, but b's only other possible robust neighbor is h, and ah is active. By closedness of the robust-pair loci, the nonrobust pairs are avoided nearby. Therefore one of the two x₃ phases must be exact ab cofinally (in fact on the short generic half-arc).
+
+## 2. Both signs are prohibited
+
+At negative x₃ phase the tangent into the Y branch is 90°, **the same** as the true b arm at X on the original positive y₀ cut. With b in the outside role, this is forbidden by [the two-point tangent comparison](strict-edge-retaining-primary-matching-v3.md) §2. Explicitly, if b had a full limiting direction of bearing 90° at Y, approximate such points by genuine b in the same limiting direction. They are outside at distance >1 from X (the complete b support cap is outside, and a genuine point cannot be unit to X). Fix a short point Q of the actual b arc at X on Γ_Y with positive upward projection. Such approaching points are strictly closer than one to Q, by their positive projection onto Q. This straddles the connected b arm from X to Q, impossible. The sign choice in this argument uses x₃ at spoke 180° (its negative tangent is 90°), and not the phase at the other center.
+
+At positive x₃ phase the already necessary mixed-word domain in row 5 is **only ad**. For exact replay, use the unchanged [mixed menu verifier](p5-near-end-vs-strict-mixed-primary-menus-v1.js), identify the unique output menu with rho ac, Xcut ["","bc"], P ahbck and V ahd; its zero-based signedDomains index 24+6+3=33 is ["ad"]. This tests the entire remaining domain, not one witness word. Thus the prescribed reverse contact cannot use the positive phase either. Contradiction. The mixed rank and the original menu are the only inputs beyond the fixed-sample local lemmas; the two-low or reflected reentry results were not used.
