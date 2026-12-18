@@ -1,0 +1,26 @@
+# The paired far omissions w then k are impossible
+
+Working mathematical manuscript prepared with GPT-6.2 Astra Ultra. Independently checked in a separate review; not peer reviewed.
+
+Use the same fixed ordinary/binary/witnessed-triple terminal sample, high component without a four–five edge, and two retained near-end active P5/strict mixed menus of [far-rim existence](p5-near-end-mixed-far-rim-forces-high-v1.md). In the branch of two far high sites, [sender-free outer stretches](p5-near-end-mixed-far-rim-no-outer-senders-v1.md) give ordered omissions (q,s) or (w,k). This note excludes (w,k) only. The (q,s) and unique repeat branches remain open.
+
+## A paired site with two low primaries
+
+The [outboard kw count](p5-near-end-mixed-far-high-two-low-forcing-v1.md) gives at least one of two distinct far highs with both primaries low. Precisely, for a far site with parameter t∈(0°,60°), the only possible high primaries with X are at outboard bearings 240°+t and t. The two maps are injective with disjoint image sectors. An outboard high lacks r by the actual 90°/210° rays at X and hence, being unit to exact five X, is exact hqswk. In both sectors it retains k,w with opposite actual X roles (reverse between sectors), and so pins the very same nondegenerate true kw contact to its circle. Thus at most one member of the four distinct outboard candidates of the two far highs is high. The desired far site need not be a specified one of the two.
+
+Let W be such a far site, supposed to omit w or k. Write L,R for its x₄,x₀ primaries in the original signed frame. The edge WX is exact unequal five–five and retained by [strict X](strict-endpoint-automatic-retention-v1.md). Its private labels are h at W and p=w or k at X. The strict X active graph is w–q–s–k with isolate r, so p is an active leaf. By the [whole-angle test](p5-near-end-mixed-far-rim-forces-high-v1.md) any exact central pair appearing cofinally at L on Γ_X is qs/sk; at R it is qs/qw. The [ordinary low-primary table](neither-five-1-primaries.md) gives the following use of these pairs. A W-owned single h+i+j requires its shared pair ij to occur cofinally on Γ_X (its h cannot pass through against W). A double h+p+i likewise requires its pair pi there. An X-owned single would need two active pairs incident to p at X, impossible for its leaf p. The cofinal assertions concern genuine low primary limits of simultaneous generic samples, not exact limiting lists assumed read from a word.
+
+If p=w, L must be W-owned (w is absent from both L pairs), and R is W-owned hqs or double hqw. If p=k, R must be W-owned and L is W-owned hqs or double hsk. In either case two W-owned singles would have to repeat by degree at h. But the [repeated low row theorem](five-fork-4-repeated.md) would give two disjoint shared activations at the nonowner X. Removing its active leaf p leaves a two-edge path and an isolate, with no such matching. Thus the remaining primary is double. The ordinary compatibility of a W-owned single and a double requires their shared double hue to belong to the single's pair, by degree at h. This forces the following exact ordered low palettes:
+
+| Omitted p at W | (L,R) |
+|---|---|
+| w | (hqs,hqw) |
+| k | (hsk,hqs) |
+
+## The forbidden exact active path plus isolate
+
+If W omits w, it retains q,k with opposite true X roles on the far arc, so qk has an actual incoming cut and is active at W by [triangle-free no masking](triangle-free-robust-rim-no-masking-v1.md) at strict X. If W omits k, sw is active by the same argument. In both cases the exact W-owned hqs primary gives hq and hs at W by the ordinary primary table. Hence W contains the actual active path k–q–h–s in the first case or w–s–h–q in the second. The remaining vertex is r.
+
+The matching in this path gives the [robust Hamiltonian theorem](five-cut-hamiltonian.md): W has no four-neighbor and has a different five-neighbor X. Thus its active graph is contained in the complement of some robust pentagon, itself a five-cycle. The indicated P4 in a containing five-cycle can be enlarged only by one edge to the unused vertex r (exact spanning P5), or by both such edges (exact C5). Closing a four-cycle is not a subgraph of a pentagon. All spanning enlargements are impossible with both primaries low, by the [near-end P5 two-low theorem](p5-near-end-vs-strict-two-low-exclusion-v2.md), [endpoint/midpoint two-low theorem](p5-end-midpoint-vs-strict-no-two-low-v1.md), and [exact cyclic/strict two-low exhaustion](cyclic-vs-strict-two-low-double-double-exclusion-v1.md). Therefore the active graph is exactly P4 plus the isolate r, not merely a contained path.
+
+The [wide exact P4-plus-isolate exclusion](p4-isolate-vs-strict-unequal-wide-combination-v1.md) forbids this retained unequal five–five edge with independently strict X in our fixed component. That theorem permits **any** robust graph at the path endpoint W and all its private-label positions; no chord, true W fan, or additional representative preparation is inferred here. This finishes the paired (w,k) branch only.

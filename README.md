@@ -52,6 +52,12 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 22. [No full high point exists on the far arc](p5-near-end-mixed-far-high-not-full-v1.md) ([replay suffix](p5-near-end-mixed-far-high-not-full-v1-check.js)). A unique far high must repeat X's five-list; two highs instead have [a whole common h closed-support arc between them](p5-near-end-mixed-paired-far-high-h-arc-v1.md). Neither arrangement or original mixed menu is ruled out.
 
+23. [Only three high neighbors in the far-repeat case](p5-near-end-mixed-far-repeat-rim-confinement-v1.md). The repeat has a [clean seam and a robust pentagon with at most one optional chord](p5-near-end-mixed-far-repeat-clean-seam-v2.md). The repeat itself is not excluded.
+
+24. [Two far highs cannot omit w then k](p5-near-end-mixed-paired-wk-exclusion-v1.md). In the paired branch, only ordered omissions (q,s) remain necessary. Neither original near-end mixed menu has been excluded.
+
+25. [A strict-far obstruction for a repeated-list star](relay-free-rank5-repeat-star-strict-far-obstruction-v1.md). In the fixed relay-free sample, a five-site with three exact-five neighbors, one repeating its list, cannot have all three mutual distances strictly greater than one without an antipodal pair. Unit-distance and other boundary arrangements are not decided by this result.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
