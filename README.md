@@ -121,6 +121,12 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 90. [A fifth-order primary repeating a strict parent's list must span](repeat-list-five-primary-nonspanning-v1.md) · [verifier](repeat-list-five-primary-nonspanning-v1.js). A separate three-row certificate excludes both nonspanning active graphs in the repeat-list case, including the opposite-slot exception when the other strict parent's isolate is the missing hue. It does not exclude spanning or full primaries.
 
+91. [No third-list five-primary of a strict unequal edge](third-list-five-primary-exclusion-roadmap.md). This exhausts the exact-five, three-distinct-list branch in the stated fixed terminal sample: the earlier double-cut result and the new [single-cut exterior-high](oneone-outer-high-quadrant-v1.md), [active path](oneone-five-primary-path-exclusion-v1.md), and [active cycle](oneone-five-primary-cycle-exclusion-v1.md) certificates eliminate all cases. Repeat-list and full primaries remain.
+
+92. [A coherent marked h-free dual four-site has a low opposite pole](h-free-dual-opposite-pole-low-v2.md) · [coherent-marker angular lemma](coherent-marker-angular-exclusion-v1.md). With the explicit same-sample component marking premise, the opposite pole carries h and has at most two labels. No shifted-rim phase argument is needed, and neither singleton status nor exclusion of the branch is claimed.
+
+93. [A full primary has two low exteriors, an active four-cycle plus an edge, and six local attachments](full-primary-double-low-attachment-v1.md) · [verifier](full-primary-double-low-attachment-v1.js) · [matching precursor](full-primary-received-pair-and-matching-v1.md) · [precursor verifier](full-primary-received-pair-and-matching-v1.js). This reduces the remaining exact-six branch for two unequal strict parents to the stated structure. The full primary is not excluded, and the six local components are not proved to reach the unit rim.
+
 ## Results · 17 December 2026
 
 1. [Three alternatives for passage-free unequal five-lists](matched-five-alternatives.md). In a jointly terminal high component with no four–five edge, every edge-containing passage-free unequal five–five subcomponent has a matched noncyclic vertex, a both-cyclic edge with a low double-private common neighbor, or a triangle of three different five-lists with a cyclic vertex in the subcomponent. None of the alternatives is excluded. Independently checked AI-assisted hand proof; not peer reviewed.

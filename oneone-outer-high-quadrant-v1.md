@@ -1,0 +1,35 @@
+# Both outer primaries are high in the exact 1/1 third-list case
+
+Use the fixed ordinary/binary/witnessed-triple terminal sample and high component without a four–five edge of [the two-strict-parent framework](two-strict-parents-primary-contact-charge-v1.md). Let A,B be strict unequal five-sites at unit distance. Let W be one common unit neighbor, of order exactly five, and with a list different from each parent's. Each parent sends exactly one true shared cut to W. **The other common neighbors of AW and BW are both high.** Thus neither of the two original parent edges is mixed; a retained unequal mixed W-edge occurs instead at an exterior end of the W-centered high run and belongs to the same retained component as AB. No claim is made about full, repeated-list, or arbitrary nonstrict parents.
+
+The proof uses the audited [1/1 nonspanning exclusion](oneone-five-primary-antipodal-nonspanning-v1.md), including the earlier identical/overlapping receiving-pair results and its spanning corollary. Consequently the received pairs are distinct and the exact active graph of W is a spanning four-edge path or five-cycle. The proof does **not** use the double-cut primary exclusion, a full true fan at W, or a global all-matched-spanning hypothesis.
+
+## 1. The comparison with one low exterior
+
+Normalize A=0, B=e₀, W=e₆₀, and let L=e₁₂₀ be the other common neighbor of A,W. Exchanging A and B and reflecting the coordinates, if necessary, treats the other exterior. The unequal five edge AW is retained because its primary B is high: the ordinary repeated-row theorem makes both primaries low if a private label passes. If L is low, the [ordinary primary table](neither-five-1-primaries.md) gives a robust triple. Write k for the hue missing at A, m for the hue missing at W and C for their intersection. Its three possibilities and necessary activations are:
+
+| L list | at A | at W |
+|---|---|---|
+| m+i+j, i,j in C | mi,mj | ij |
+| m+k+z, z in C | mz | kz |
+| k+i+j, i,j in C | ij | ki,kj |
+
+Use the four-center necessary model of [the audited outer-primary proof](double-cut-primary-outer-high-v1.md), §§1–2, at cut count 1/1 rather than a double-cut count. The geometric row constraints there use a spanning W and are unchanged for one cut on each comparison. Specifically, compare generic simultaneous slots X+e_(60j+t) on each X=A,B,W,L: adjacent slots within each of the three high rows and equal-index slots across each unit edge have disjoint lists; the L row is used only for complementary coverage and its A,L and W,L columns. There is no B,L column. A slot 2 and W slot 3 approach L and must use its labels. Opposite unions of central labels in the three high rows have size at most three, with transverse witnesses available among the two other triangle centers because the three missing hues are distinct. At A,B the central pairs belong to the strict active paths; at W each generic slot either carries m or is an exact active pair, by [spanning central-triple exclusion](five-path-2-triples.md). Coherent roles, branch signs, sender on a no-cut AB branch, and the forbidden approaching tangent on each true cut are the same as in the audited outer-primary proof. In particular these comparisons give **full** W support sides with respect to Γ_A and Γ_B; they do not need full-side confinement at a parent inferred from its own component.
+
+## 2. One extra sector test
+
+For a pair of opposite W slots j,j+3 at one generic phase t, write U for the union of their lists. The bracketing argument excludes every W hue in U near W in narrow punctured sectors about both tangents e_(60j+90+t) and e_(60j+270+t): for each hue, its arc at the relevant slot supplies the two strictly bracketing points. This only uses that the lists are locally constant on each sampled rim arc. At each of the two **actual** tangent rays some hue of S(W) outside U must therefore be allowed by the two full support side roles at W. Indeed the displacement along that ray lies strictly on the side given by its nonzero projection onto W→A or W→B, for all sufficiently small positive displacement lengths (expand squared distances). A color with an opposite assigned side cannot occur there; a hue missing at that particular parent is unassigned. If no color survives, union coverage of closed supports is contradicted.
+
+For the two signs of sufficiently small t, the projection signs used in this test are constant. The W→A,W→B bearings are 240° and 300°. Compute first at the unperturbed tangent (both are multiples of 30°); only if its projection is zero use a signed 30° offset for the infinitesimal sign. This computes the sign of the **ray actually tested**, not the support or attachment of a limiting tangent. Neither a robust upper-graph test at W, a true-contact cusp, nor a guess about actual directions at W enters this proof. A single choice of opposite slots suffices in each low type: j=1 for the middle row of the table (double private), and j=0 for either single-owner row. The verifier checks both tangents of only that diameter on each phase.
+
+## 3. Replay and the forced mixed edge
+
+Run [oneone-outer-high-quadrant-v1.js](oneone-outer-high-quadrant-v1.js) in Node 18+. It enumerates the two strict profiles up to relabeling A, the exact P5 or C5 of W, distinct one-cut pairs, coherent fixed role bits, and each low triple above. For each such menu it checks the necessary row constraints for positive and negative generic phases independently, holding the profile, roles and L list fixed. The new test is just the extra binary condition on the indicated opposite W slots. The three counts per key are menus before phase testing, menus passing the positive phase, and menus passing both signs. P/C denote the exact active path/cycle at W. A/W denote the single-owning source of the private label, D double private. These are necessary-menu counts, not counts of geometric configurations.
+
+```
+{"CA":[15776,160,0],"CD":[29280,316,0],"CW":[15680,126,0],"PA":[42464,430,0],"PD":[67552,630,0],"PW":[26928,160,0]}
+```
+
+All final entries vanish. Every actual low L would satisfy both signs for the same menu, so L is high. The exchanged proof applies across BW. The four consecutive high W-neighbors are thus the two original parents and both exteriors. The maximal run containing them has length four or five: [the spanning hexagon theorem](five-spanning-hexagon.md) excludes six high vertices, since this component has no 4–5 edge. By [the spanning high-run theorem](five-spanning-runs.md), the run has a nonretaining end E; A and B are interior, so E is neither. Nonretaining here means E has order five and a different list from W. The edge WE has one high and one low primary, and the high primary makes private passage impossible by the ordinary repeated row. Thus WE is retained and is in the same D as AW and AB. This is a mixed edge, **not** an assertion that its low primary is double-private or that all matched vertices of D span.
+
+AI-assisted research note, independently checked and not peer reviewed. Part of the [planar unit-distance six-color problem](https://www.erdosproblems.com/508).
