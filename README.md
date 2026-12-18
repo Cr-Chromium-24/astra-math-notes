@@ -203,6 +203,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 131. [Matched-end selection in a relay-free retained component](relay-free-matched-end-forcing.md). A single switched ring suffices to transfer the earlier matched-end statement to the same shadow-prepared relay-free sample, with no binary or general witnessed-triple preparation. A qualifying component and its first edge are still hypotheses.
 
+132. [A robust Sperner crossing forces a high exit from a mixed lens](relay-free-mixed-lens-robust-exit.md). A closed three-set Sperner cover contains an exact interior triple whose three pair contacts support continua arbitrarily near it. In a relay-free outward nonnested four–five lens with a larger-private hue at both primaries, this forces a new nested four–five or equal-five neighbor. Disjoint primary private lists are not covered.
+
+133. [A relay-free directed entry can be chosen with a spatially isolated emitter](relay-free-packed-directed-emitter.md). All unequal five–five edges have mixed short-class roles and palette spacing even when their component contains four–five edges. Applying the existing directed-entry cases gives a packed emitter in the same selected sample. This does not show that a new high site returns near that emitter.
+
 ## Results · 17 December 2026
 
 1. [Three alternatives for passage-free unequal five-lists](matched-five-alternatives.md). In a jointly terminal high component with no four–five edge, every edge-containing passage-free unequal five–five subcomponent has a matched noncyclic vertex, a both-cyclic edge with a low double-private common neighbor, or a triangle of three different five-lists with a cyclic vertex in the subcomponent. None of the alternatives is excluded. Independently checked AI-assisted hand proof; not peer reviewed.
