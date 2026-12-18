@@ -1,0 +1,25 @@
+# A strict fan produces activations at a retaining unit neighbor
+
+In one fixed ordinary/binary/witnessed-triple terminal sample let Y be strict: its exact five-list has chordless robust pentagon and active three-edge path with one isolate, so the full true fan and nontrapped-germ results apply. Let W be a unit neighbor retaining the whole five-list of Y (equal five or full). No true-germ assumption at W is made. Then two different robust pairs at Y are **active at W**, on the two antipodal tangent branches of Γ_W through Y. They can share a hue only if it is the active isolate of Y. In particular if there is a common high primary retaining that isolate they are disjoint, and W is matched.
+
+## 1. Actual components alone supply two cuts
+
+For each shared hue i, the true closed component through Y has points off Γ_W arbitrarily near Y. Because W is a unit witness, all points of that component are on one closed side (inside or outside), with a strict point. This is a component assertion, not a claim about all local support at Y. By comparing with this strict connected point, nonstraddling does place the **entire** support of i near W on the corresponding closed side of Γ_Y.
+
+The true fan bearings are not contained in any closed semicircle: take the true contacts β,γ,r,s,δ from exact-pentagon-retaining-axes-v2.md, plus pure c:0, a:θ and d:α chosen there. The maximum gap after cyclic ordering all these selected bearings is strictly less than 180°. In detail the two b-contact bearings lie in the short I_b and the two h-contact bearings in the short I_h, all b before all h. Their gaps to the inserted pure d direction are bounded by α−r and s−α (<180°); the gap from the last h bearing to 360° is <180° since δ>180°. All remaining successive gaps are in the initial acute/obtuse c-to-a sector or the short arcs displayed in the retaining-axes note. Thus true bearings give hues with both component roles toward W.
+
+A cut at Y is a robust pair joining opposite roles. Both of its members' components contain their fixed true common continuum; since those components lie on opposite closed sides of Γ_W, a local nontrivial common piece lies on Γ_W and gives an actual one-sided arm. The connected cyclic robust pentagon with both roles has at least two cuts. Two distinct cuts cannot give a common tangent side: their actual arms would overlap, giving four labels on an arc or a forbidden robust triangle. Hence there are exactly two, one on either side. An active hue cannot occur in both, since its full direction arc is shorter than 180°.
+
+## 2. A genuine cut arm gives an activation without a true fan at W
+
+On an already identified cut arm use the proof of strict-any-private-fixed-arms-v2.md **§§2–3 only**. Those arguments require the two opposite **full** local support sides at W (supplied above from components at Y), not the opposite full sides at Y. The arm has both hues; the outside hue's component through Y lies in the closed exterior of Γ_W. If all its true directions are tangent, apply the same cusp reflected-witness construction using its second true pentagon contact at Y; the neighboring pair is nonrobust because the pentagon is chordless. These hypotheses are precisely the ones used in the interior/exterior clearance and witnessed-triple patch. Thus no generic triple whose three colors are in S(W) is cofinal along this arm. Near Y all labels belong to S(Y)⊆S(W), so no outsider triple is available. A full generic short subarc therefore has exactly the cut pair; it is an activation at W. This step does not require conditional triple-core clearing or inference from detached supports at Y.
+
+If both cuts share the isolate of Y, it passes through Y along Γ_W by the two actual arms. A high common primary retaining that hue is a transverse witness to the through-arc, impossible. This proves the matched consequence.
+
+## Unequal edge addendum
+
+If instead W omits an **active** hue p of Y and retains the other four, the same bearing argument still gives both roles among the shared four: every one of the five true contact directions belongs to another retained hue even if incident to p, and the genuine isolate bearing α remains available. Deleting p leaves a connected four-vertex robust path, so some shared true cut exists (using component roles, without assuming either passage or full sides at Y). At any such cut a cofinal third hue is possible only if it is the outsider p and has a robust edge at Y to one of the cut colors: central triples are excluded by §2, and disconnected robust triples cannot occur locally. In particular a cut on the middle edge of the four-vertex path is automatically exact and active at W. If two cuts occur, at least one is active at W: they are on opposite tangent sides, and p's full arc has length <180° so p cannot occur cofinally on both. No shared-cut existence is asserted here if W omits the isolate, and an outsider triple on a single outer cut is not excluded.
+
+---
+
+AI-assisted proof for [the plane unit-distance coloring problem](https://www.erdosproblems.com/508). Independently checked; not peer reviewed.
