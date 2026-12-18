@@ -46,6 +46,11 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 33. [A reflected witness from each separated triple interval](three-shared-dual-five-reflected-witness.md). Each sufficiently near specified maximal arc contains a point with a reflected unit witness for d.
 34. [The reflected intervals are attached to one real contact](three-shared-dual-five-reflected-attachment.md). The whole small interval attaches to the origin’s common component; at the selected point the two prescribed witnesses are unique.
 
+35. [A terminal sample allowing core-clearing rank-three moves](triple-core-clearing-preparation.md). A stronger terminal representative allows rank-three core removals while preserving proper dense-open sampling and no new closed unit links.
+36. [Paired radii rule out an exterior letter on an opposed triple interval](paired-radii-no-exterior-triple.md). In the strong sample opposite-side and reflected-circle constraints exclude a specified triple arc; this makes ij nonrobust at every eligible dual–five edge under T3 and R4.
+37. [The double tip cannot pass its single-tip private letter in the strong sample](strong-dej-no-through.md). In the stated strong dej chart, d cannot pass through the double tip, and the five-site is spatially isolated among robust-cycle sites.
+38. [Unified one-single \(dej\) ports in the strong terminal sample](strong-dej-unified-ports.md). The specified one-single dej chart has an exact robust pentagon and at least four distinct outgoing cycle sites, or five for positive handedness, without any nonradial witness assumption.
+
 ## Results · 17 December 2026
 
 1. [Three alternatives for passage-free unequal five-lists](matched-five-alternatives.md). In a jointly terminal high component with no four–five edge, every edge-containing passage-free unequal five–five subcomponent has a matched noncyclic vertex, a both-cyclic edge with a low double-private common neighbor, or a triangle of three different five-lists with a cyclic vertex in the subcomponent. None of the alternatives is excluded. Independently checked AI-assisted hand proof; not peer reviewed.
