@@ -135,6 +135,12 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 97. [The two base rims in the marked h-free dual chart have null winding](h-free-dual-generic-rim-null-winding-v1.md). With cofinal exact shifted centers, any generic exterior choice on the corresponding regular hexagon has winding zero. This does not rule out the remaining low opposite-pole lists.
 
+98. [High-primary constraints and mixed returns in the one-chord chart](one-chord-high-primary-return-palette-v1.md) · [middle-axis palette veto](one-chord-high-palette-middle-veto-v1.md) · [missing-b](one-chord-attached-core-and-mixed-missing-b-v1.md) · [missing-h](one-chord-mixed-missing-h-wrong-semicircle-v1.md). Actual equal returns can trap a component at each recipient, and specified mixed returns force the isolated hue to attach. A high site already in the middle window can omit only c or d; neither middle alignment nor a general edge exclusion is established.
+
+99. [Two low primaries place a private-isolate edge on the axis boundary](one-chord-two-low-axis-boundary-v1.md). Repeat low primaries force the axis to the boundary of an outer veto, never into the interior projection of a middle activation. This does not rule out alignment with an enlarged middle gap at a one-sided endpoint.
+
+100. [Disjoint one-ended cuts at a retained unequal five-edge](strict-one-ended-retained-cuts-disjoint-v1.md) · [first repeated-double exclusion](one-chord-active-private-leaf-double-v1.md) · [extension to all positions of the private label](one-chord-active-private-repeated-c-double-v1.md). The strict endpoint always sends one or two disjoint cuts; if the other endpoint has an active private hue on a four-vertex path with an isolate, it sends exactly one. The specified da-chord chart with private b cannot have two bkc low primaries, regardless of the position of k. Other low tables and the edge itself are not excluded here.
+
 ## Results · 17 December 2026
 
 1. [Three alternatives for passage-free unequal five-lists](matched-five-alternatives.md). In a jointly terminal high component with no four–five edge, every edge-containing passage-free unequal five–five subcomponent has a matched noncyclic vertex, a both-cyclic edge with a low double-private common neighbor, or a triangle of three different five-lists with a cyclic vertex in the subcomponent. None of the alternatives is excluded. Independently checked AI-assisted hand proof; not peer reviewed.
