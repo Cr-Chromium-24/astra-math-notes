@@ -109,6 +109,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 84. [Double-cut five-primaries have a spanning active path](three-list-five-primary-double-cut-spans-v1.md) · [shared-pair and sign refinement](three-list-double-double-shared-pair-roles-v1.md). With three distinct five-color lists, if either strict parent has two cuts, all five colors are active at the primary; its exact active graph is a five-vertex path or cycle, and a mixed edge occurs in the same retained component. In the equal-sign double/double branch only the path is possible. This does not rule out the primary itself.
 
+85. [A one-exterior high pole cannot share an off-axis central hue](h-pole-no-shared-third-corner-v3.md). In an ordinary-terminal dense-open sample, if the exact-three point P has an off-axis unit witness for a shared hue, an adjacent high point Y with just one P-exterior hue has no off-axis witness of that hue. In particular this excludes such a high corner of a unit triangle when the other two corners share a hue. The closed-strip Hex argument needs no marked-arc or reflection-rank assumption.
+
 ## Results · 17 December 2026
 
 1. [Three alternatives for passage-free unequal five-lists](matched-five-alternatives.md). In a jointly terminal high component with no four–five edge, every edge-containing passage-free unequal five–five subcomponent has a matched noncyclic vertex, a both-cyclic edge with a low double-private common neighbor, or a triangle of three different five-lists with a cyclic vertex in the subcomponent. None of the alternatives is excluded. Independently checked AI-assisted hand proof; not peer reviewed.
