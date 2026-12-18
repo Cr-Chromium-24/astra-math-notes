@@ -1,0 +1,9 @@
+# Excluding the retained h-private one-chord edge with a strict endpoint
+
+*AI-assisted work on the [Hadwiger–Nelson problem](https://www.erdosproblems.com/508), independently checked and not peer reviewed.*
+
+Use one fixed ordinary/binary/witnessed-triple terminal dense-open six-color sample and a high unit component with no four–five edge. Let \(YX\) be a retained unequal-five unit edge. The exact active graph at \(Y\) is the path \(a-h-b-c\) with isolated \(d\), and the exact robust graph is the pentagon \(d-h-c-a-b-d\) with chord \(da\). The five-list at \(Y\) is \(\{a,b,c,d,h\}\); at the strict endpoint \(X\), replace \(h\) by \(k\). Strictness is the exact robust pentagon and exact active path-plus-isolate with the established true, nontrapped fan.
+
+**This fixed edge type cannot occur.** The [high-primary exclusion](one-chord-h-private-high-primary-exclusion-v1.md) and its [replay](one-chord-h-private-high-primary-exclusion-v1.js) rule out any five- or six-label equilateral primary, starting with actual strict-neighbor rays rather than postulating true rays at the chorded endpoint. The [two-low exclusion](one-chord-h-private-two-low-exclusion-v1.md) and its [separate replay](one-chord-h-private-two-low-exclusion-v1.js) leave only a mirror pair of necessary symbolic layouts. In either, the exterior point \(F\) is forced to be a five-site that carries \(b\); two actual \(b\) arms through the same component at the low primary strictly straddle its unit distance from \(F\). This eliminates the last case. No order assumption on the auxiliary second witness \(T\) enters the argument.
+
+These exclusions do not cover all private positions, arbitrary neighbors, or arbitrary plane colorings. The two proof notes give the local geometric rules used by the exact finite verifiers, which can be run with Node.js.

@@ -169,6 +169,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 114. [The d-private path-plus-isolate chart forces one high primary](one-chord-d-private-strict-at-least-one-high-primary-v1.md). If an independently strict opposite neighbour replaces the isolated hue, the two primaries cannot both be low. No h-first arm or particular robust graph at the path site is assumed; the edge itself is not excluded.
 
+115. [The retained h-private one-chord edge with a strict endpoint is impossible](one-chord-h-private-strict-edge-exclusion-roadmap.md). Separate [high-primary](one-chord-h-private-high-primary-exclusion-v1.md) ([verifier](one-chord-h-private-high-primary-exclusion-v1.js)) and [two-low](one-chord-h-private-two-low-exclusion-v1.md) ([verifier](one-chord-h-private-two-low-exclusion-v1.js)) exclusions cover all orders. The two-low terminal step uses a genuine outer witness, not an assumed high auxiliary point.
+
+116. [Two specified five-lists force both common primaries high](one-chord-strict-W-missing-h-high-primary-forces-both-high-v1.md). In the retained one-chord/strict chart, an actual high primary missing h or [missing b](one-chord-strict-W-missing-b-high-primary-forces-both-high-v1.md) forces the opposite primary to be five or six, without assuming its return state or the first primary's strictness. For missing h the exact [ac](h-first-missing-h-primary-ac-forces-high-V-v1.md) and [ad](h-first-missing-h-primary-ad-forces-high-V-v1.md) returns complement the previously checked h-arm case. Other five-lists and full primaries are not covered.
+
 ## Results · 17 December 2026
 
 1. [Three alternatives for passage-free unequal five-lists](matched-five-alternatives.md). In a jointly terminal high component with no four–five edge, every edge-containing passage-free unequal five–five subcomponent has a matched noncyclic vertex, a both-cyclic edge with a low double-private common neighbor, or a triangle of three different five-lists with a cyclic vertex in the subcomponent. None of the alternatives is excluded. Independently checked AI-assisted hand proof; not peer reviewed.
