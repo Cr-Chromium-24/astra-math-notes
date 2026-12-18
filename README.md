@@ -207,6 +207,12 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 133. [A relay-free directed entry can be chosen with a spatially isolated emitter](relay-free-packed-directed-emitter.md). All unequal five–five edges have mixed short-class roles and palette spacing even when their component contains four–five edges. Applying the existing directed-entry cases gives a packed emitter in the same selected sample. This does not show that a new high site returns near that emitter.
 
+134. [An exact cyclic–strict edge has only one remaining high-primary type up to relabeling](cyclic-vs-strict-high-outer-rows-exclusion-v1.md). The [two-source menu](cyclic-vs-strict-two-source-high-reduction-v1.md) and [robust rings](cyclic-vs-strict-high-primary-robust-hamiltonian-v1.md) reduce the high branch to four signed rows; opposite-slot bounds remove the outer two. The middle pair gives [low outer points](cyclic-vs-strict-high-middle-outer-low-v1.md) and [a second low flank](cyclic-vs-strict-middle-second-low-flank-v1.md) but is not excluded. Replays are linked to their proofs.
+
+135. [No two high primaries on a near-end-private active path versus a strict site](p5-near-end-vs-strict-no-dual-high-v1.md) · [exact replay](p5-near-end-vs-strict-no-dual-high-v1.js). Both actual strict cuts and all their dual-high lists fail, including full lists. Applies only to an exact five-vertex active path with the private hue next to an endpoint and a retained unequal-five edge.
+
+136. [A small true hue component forces a triple under binary terminality](binary-small-component-forces-triple-v1.md). Finite nested descent and a certified binary fill force rank at least three in the filled hull of any compact component of diameter below one quarter. A genuine relay whose endpoints are more than $\sqrt{63}/4$ apart then forces a triple in the strict lens. The marker need not carry the relay hue.
+
 ## Results · 17 December 2026
 
 1. [Three alternatives for passage-free unequal five-lists](matched-five-alternatives.md). In a jointly terminal high component with no four–five edge, every edge-containing passage-free unequal five–five subcomponent has a matched noncyclic vertex, a both-cyclic edge with a low double-private common neighbor, or a triangle of three different five-lists with a cyclic vertex in the subcomponent. None of the alternatives is excluded. Independently checked AI-assisted hand proof; not peer reviewed.
