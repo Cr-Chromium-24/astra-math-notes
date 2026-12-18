@@ -6,6 +6,13 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 > **Proof status (17 December 2026):** The matched noncyclic vertex theorem and its dependent selection application are restored with the [mandatory corrected proof map](matched-five-noncycle-restoration.md). The [earlier circle-side notice](proof-status-matched-five-noncycle.md) is retained as the record of the gap; use the three replacements linked in the corrected map.
 
+## Results · 18 December 2026
+
+1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
+2. [A radial split without regularity at the five-site](three-shared-dual-split.md). At a double tip in the stated chart, the two private labels at the five-site lie on opposite closed radial sides.
+3. [The opposite diagonal at a double tip](three-shared-dual-translate.md). The translated tip has one cofinal central pair; when the opposite tip is single, the double tip is either bare or carries the specified third label.
+4. [A dual four-neighbor isolates a five-site](three-shared-dual-five-isolation.md). Under T3 and R4 (at most three shared labels per high edge and no cofinal pair entry from a four-site on a three-shared edge), a five-site with a dual four-neighbor at unit distance is topologically isolated in the set of sites supporting at least four labels. It still has a high neighbor; no contradiction or global exclusion is claimed.
+
 ## Results · 17 December 2026
 
 1. [Three alternatives for passage-free unequal five-lists](matched-five-alternatives.md). In a jointly terminal high component with no four–five edge, every edge-containing passage-free unequal five–five subcomponent has a matched noncyclic vertex, a both-cyclic edge with a low double-private common neighbor, or a triangle of three different five-lists with a cyclic vertex in the subcomponent. None of the alternatives is excluded. Independently checked AI-assisted hand proof; not peer reviewed.
