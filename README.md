@@ -62,6 +62,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 27. [A repeated-list five-star needs a unit pair or antipodes](relay-free-rank5-repeat-star-unit-or-antipode-v2.md). In the absence of unit pairs among its neighbors, all three mutual distances must be strictly greater than one and the strict-far antipodal alternatives have specified class roles and activations. No other distances are asserted in the unit-pair branch, and the result does not exclude all such stars.
 
+28. [A translated missing-color arc in the far-repeat branch](p5-near-end-mixed-far-repeat-translated-arc-v1.md) ([replay suffix](p5-near-end-mixed-far-repeat-translated-arc-v1-check.js)). The translated open arc has no h, while both endpoints carry h and have restricted lists if low. The [unit-triangle class table](relay-free-repeat-far-triangle-role-table-v1.md) explains why the class cuts alone give no contradiction in a simultaneously relay-free sample. Neither result rules out the repeat.
+
+29. [A robust private triple cannot lie in the two-inward antipodal sector](relay-free-mixed-antipodal-robust-triple-veto-v1.md). The [cap-measure refinement](relay-free-two-inward-marker-cap-measure-v1.md) yields radial and variable-angle bounds; a [conditional Sperner trigger](relay-free-mixed-antipodal-sector-sperner-trigger-v1.md) would force a forbidden triple, but [angular data alone do not force its first witness condition](relay-free-two-inward-o-radial-test-angular-obstruction-v1.md). This fixed-sample result is distinct from the [map-type coloring theorem of Sokolov and Voronov](https://doi.org/10.1016/j.disc.2026.115321) and gives no unrestricted six-color exclusion.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
