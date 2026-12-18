@@ -82,6 +82,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 37. **At most three exterior-crescent switch sites in the fixed two-aligned chart.** [Moving the cap witnesses inward](shadow-antipodal-open-crescent-except-primaries-v1.md) excludes robust anchor overlap away from the two equilateral-primary circles. [A diameter argument on the exceptional circles](shadow-exterior-switch-three-points-v1.md) gives at most one consumed pair per anchored class, hence at most three candidate switch sites across the crescent. A qualifying separator avoiding those sites has a single covering anchor. Neither the existence of a separator nor any switch is implied.
 
+38. **Actual separators for two or three exterior missing-color classes.** In the fixed two-aligned chart, [a strip crossing gives a nondegenerate single-anchor separator for each exterior h-collar class](shadow-exterior-two-or-three-h-attachments-v1.md). There are two or three such classes, and distinct classes use distinct anchors. [Consequently there are no switches with three classes and at most two with two classes](shadow-exterior-at-most-two-switches-v1.md). The locations of the strip sides are not prescribed; no separator is forced to change anchors.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
