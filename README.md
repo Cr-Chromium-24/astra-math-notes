@@ -44,6 +44,14 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 18. [A far-rim high cannot omit r](p5-near-end-mixed-far-high-missing-r-exclusion-v1.md). This excludes one far-rim exact-five palette in each of the two near-end menus, but neither menu as a whole.
 
+19. [What an opposite remote primary would force](relay-free-opposite-h-primary-conditional-rank-v1.md). The stated witness needs an aligned private hue, and an aligned common hue would force order at least four. The [circle-only obstruction](relay-free-h-rim-angular-location-obstruction-v1.md) shows why the angular bounds alone cannot locate that witness; it is not a disk coloring.
+
+20. [An attached interior separator below a missing-hue arc](relay-free-rank5-missing-class-attached-interior-separator-v1.md). If there is no actual common rim arc with an anchor, a continuum attached to the missing class crosses an interior sector. Distinct side-label sets would force a three-closed-hue point, but the disjointness is not established.
+
+21. [At least one far high has two low primaries](p5-near-end-mixed-far-high-two-low-forcing-v1.md) ([replay suffix](p5-near-end-mixed-far-high-two-low-forcing-v1-check.js)). [Both exterior low stretches lack generic senders](p5-near-end-mixed-far-rim-no-outer-senders-v1.md). These are necessary conditions of the same two near-end mixed menus, not exclusions of them.
+
+22. [No full high point exists on the far arc](p5-near-end-mixed-far-high-not-full-v1.md) ([replay suffix](p5-near-end-mixed-far-high-not-full-v1-check.js)). A unique far high must repeat X's five-list; two highs instead have [a whole common h closed-support arc between them](p5-near-end-mixed-paired-far-high-h-arc-v1.md). Neither arrangement or original mixed menu is ruled out.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
