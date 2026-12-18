@@ -66,6 +66,12 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 29. [A robust private triple cannot lie in the two-inward antipodal sector](relay-free-mixed-antipodal-robust-triple-veto-v1.md). The [cap-measure refinement](relay-free-two-inward-marker-cap-measure-v1.md) yields radial and variable-angle bounds; a [conditional Sperner trigger](relay-free-mixed-antipodal-sector-sperner-trigger-v1.md) would force a forbidden triple, but [angular data alone do not force its first witness condition](relay-free-two-inward-o-radial-test-angular-obstruction-v1.md). This fixed-sample result is distinct from the [map-type coloring theorem of Sokolov and Voronov](https://doi.org/10.1016/j.disc.2026.115321) and gives no unrestricted six-color exclusion.
 
+30. [A pinched separator does not force three robust contacts](attached-separator-pinch-topological-obstruction-v1.md), even with actual arcs for two pairs. The [positive exterior-connectivity criterion](attached-separator-exterior-connectivity-triple-trigger-v1.md) identifies an additional hypothesis that supplies the third pair. The pinch is a topological example, not a distance coloring.
+
+31. [Two robust private pairs force an unwitnessed hue](relay-free-antipodal-two-robust-pairs-h-unwitnessed-v1.md). In a [fixed simultaneously shadow-terminal sample](shadow-antipodal-separator-rank4-or-one-anchor-v1.md), the antipodal separator must have a common anchor throughout or an actual interior four-color point; the [rank-four refinement](shadow-antipodal-rank4-switch-dual-v1.md) gives the exact robust four-cycle and two active matching edges. No high unit neighbor or existence of the separator is inferred.
+
+32. [Neither translated repeat endpoint can be full](p5-near-end-mixed-repeat-translated-no-full-v1.md). [The hr activations](p5-near-end-mixed-repeat-translated-hr-v1.md) determine the low lists, and [restrictions on the two-high case](p5-near-end-mixed-repeat-translated-both-high-constraints-v1.md) with the [spanning-graph consequence](p5-near-end-mixed-repeat-translated-both-high-spans-v1.md) refine the surviving exact-five endpoints. The repeat is not excluded.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.

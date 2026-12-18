@@ -1,0 +1,19 @@
+# Neither translated endpoint can be full in the far repeat branch
+
+Working mathematical manuscript prepared with GPT-6.2 Astra Ultra. Independently checked in a separate review; not peer reviewed.
+
+Use the fixed sample and notation of [the translated-arc witness](p5-near-end-mixed-far-repeat-translated-arc-v1.md). Thus (Z=X+d) is the unique far repeat of the original strict X, (d=e_	heta), (300^circ<	heta<360^circ); the translated endpoints are (U'=P+d) and (W'=Y+d). We exclude order six at each, whether or not the other one is high. This is not a guarantee of low order: exact five at either translated endpoint remains possible as far as this theorem goes.
+
+## Two auxiliary primaries lack h
+
+Put (T=P+X), (V=e_{300^circ}), (J'=T+d=Z+e_{60^circ}), and (K'=V+d=Z+e_{240^circ}). Thus J′ is one of the two equilateral common primaries of (ZU') (the other is W′), and K′ one of (ZW') (the other is U′).
+
+The h through-arcs required at the *original* points T,V are explicit. At (T) the old p₀⁻ and p₀⁺ lists are hs and hk, respectively, after the exact low outer-primary result [§§4–5](p5-near-end-mixed-three-outer-low-v1.md). Both carry h, so density and closedness give a genuine short h through-arc on Γ_P at T, with tangential line of bearing 90°/270°. At (V) the original y₅⁻ and y₅⁺ both carry h (the two mixed rows of the [original replay](p5-near-end-vs-strict-mixed-primary-menus-v1.js), also used in the outer-low proof, §§1 and 5). These likewise give a real h through-arc on Γ_Y at V, with tangent line 30°/210°. This is not an inference from their low palettes. The displacement d is transverse to each tangent line: its projections on 90° and 30° are both nonzero throughout the given open angular interval. Thus J′ and K′ lack h.
+
+## A full endpoint would force an incompatible high auxiliary primary
+
+Suppose U′ is full. If its common primary J′ with Z were low, its entire list would lie in the five hues of Z, since h is absent. In a small neighborhood every label still lies in that same list. No exact singleton can occur on its short arc of Γ_Z: Z retains every such hue. No hue in the list at J′ can pass through J′ on Γ_Z, since full U′ is a transverse unit witness of each. In particular order one is impossible by the singleton rule, and order two impossible since all local generic lists would be the same exact pair and both colors would pass. Thus the only conceivable low order is three. Each of its three hues is absent cofinally at generic offsets (otherwise closedness and density would give a through-arc of that hue). Omitting each in turn forces the exact remaining pair, so all three constituent pairs are active at Z. But [the repeat clean-seam graph](p5-near-end-mixed-far-repeat-clean-seam-v2.md) gives a robust pentagon at Z. Activity is disjoint from robustness and hence contained in the complementary pentagon, which cannot contain a triangle. This contradiction rules out low J′. The argument with K′ is the same if W′ is full, with the equilateral roles interchanged.
+
+Therefore a proposed full U′ forces J′ high. Unit adjacency to exact-five Z forbids order four in the fixed component, so h absence makes J′ exact five with Z's list, including k and w. At Z, the true w and k arms have bearings θ+90° and θ−90° and strictly opposite projections both toward J′−Z=e₆₀ and toward U′−Z=e₁₂₀. Retention of k,w at both receivers would confine the **same true kw continuum through Z** (from the clean seam) to both unit circles, a finite intersection. This is impossible. If W′ were full, its direction e₁₈₀ and its forced high K′’s direction e₂₄₀ likewise give opposite w/k projections, so the same contradiction applies. Each contradiction is about two distinct fixed circles; no requirement of strictness at a translated endpoint or of an independently prepared sample is used.
+
+Thus orders at U′ and W′ are at most five. We have not shown that either is low.
