@@ -72,6 +72,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 32. [Neither translated repeat endpoint can be full](p5-near-end-mixed-repeat-translated-no-full-v1.md). [The hr activations](p5-near-end-mixed-repeat-translated-hr-v1.md) determine the low lists, and [restrictions on the two-high case](p5-near-end-mixed-repeat-translated-both-high-constraints-v1.md) with the [spanning-graph consequence](p5-near-end-mixed-repeat-translated-both-high-spans-v1.md) refine the surviving exact-five endpoints. The repeat is not excluded.
 
+33. **A translated endpoint must be low in the remaining near-end repeat chart.** The [directed auxiliary constraints](p5-near-end-mixed-repeat-translated-directed-auxiliary-v2.md) and [exact high omission menu](p5-near-end-mixed-repeat-translated-high-menu-v1.md) reduce the putative two-high outcome; [the left auxiliary lacks both h and s](p5-near-end-mixed-repeat-translated-j-no-s-v1.md), and [the last two-high menu is impossible](p5-near-end-mixed-repeat-translated-not-both-high-v1.md) by an antipodal cap at the original repeat. Separately, [a high auxiliary would yield a short genuine monochromatic relay](p5-near-end-mixed-repeat-translated-high-aux-relay-v1.md). The original repeat chart and the unrestricted six-color problem are not ruled out.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
