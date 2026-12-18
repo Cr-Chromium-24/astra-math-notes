@@ -1,0 +1,30 @@
+# Low kbc exterior primary forces an actual sender arm at the h-first center
+
+*AI-assisted work on the [Hadwiger–Nelson problem](https://www.erdosproblems.com/508). The argument as used in this package was independently checked; it has not been peer reviewed.*
+
+Work in one fixed ordinary/binary/witnessed-triple terminal six-hue sample and one high unit component with no four–five edge. Take the one-chord Y chart with list \(a,b,c,d,h\), exact active path \(a-h-b-c\), and robust pentagon \(d-h-c-a-b-d\) plus \(da\). Normalize \(Y=0,W=e_0,U=e_{60},V=e_{300}\). The original \(W=a,b,c,h,k\) is independently strict and its edge to Y is retained; \(U=a,b,c,d,k\) is its high primary and gives the actual h-first positive-angular tangent \(150^\circ\) arm on \(\Gamma_U\) at Y. Suppose the other primary is low \(V=kbc\). Two additional inputs, not inferred from h-first alone, are:
+* W has a genuine protected exact-generic \(ac\) or \(ch\) return along \(\Gamma_W\) at Y;
+* the true c component at Y makes a strict **inside** comparison toward the actual c witness V. A true c direction \(270^\circ\) from the original W return is sufficient.
+
+Then the entire sufficiently short **positive** arm of \(\Gamma_Y\) at U carries \(k\). On cofinal negative nonsender offsets its generic list is necessarily exact \(bc\), with the opposite Y-rim slot exact \(bh\). Also on the positive arm at W on \(\Gamma_Y\) no k occurs. Neither a generic phase comparison nor membership at the limit is promoted to a strict comparison without an actual arm.
+
+## 1. The a absence and the W row
+
+The robust low triple at V gives complementary coverage near W on its circle. The actual short branch of that circle through W with tangent \(150^\circ\) carries a: complementary coverage is \(a,h,d\), d is absent, and the h-first true h arm at Y puts full h outside \(\Gamma_Y\) near W, whereas this arc lies inside. Translating along \(U-W=e_{120}\) moves that arm to the positive arm of \(\Gamma_Y\) at U, and excludes a there by the genuine transverse unit chord to the source arm.
+
+For simultaneous generic offsets use \(y_j=S(e_{60j+t})\), \(x_j=S(W+e_{60j+t})\). The row slot \(x_4\) tends to V. Its only available labels are \(b,c,k\) and it needs at least two against W. The low primary table activates \(kb,kc\) at W; the hypothesis on W's actual return additionally activates \(ac\) or \(ch\) at W. Hence \(bc\) is not active at W by the ordinary active-degree-two bound at a five-site. Every such generic \(x_4\) thus carries k, and by column disjointness \(y_4\) does not.
+
+For \(t>0\) short the \(x_4\) point lies strictly **outside** \(\Gamma_Y\), since the squared norm of \(W+e_{240+t}\) has positive derivative at zero. Full c near V is confined to the closed inside of \(\Gamma_Y\) by the stipulated actual true c comparison from Y. Thus generically \(x_4=kb\), so \(y_4\) lacks both b,k on this sign.
+
+## 2. Exact positive sender and negative nonsender profiles
+
+A positive-arm generic nonsender at \(y_1\) has available only b,c,d (a excluded by transport, h absent near U), so is exact \(bc\) or \(bcd\). The opposite-center-label union bound puts the union of \(y_1,y_4\) at size at most three. (It is the ordinary two-bracket row bound at Y; each center hue has a fixed unit witness, and generic offsets may avoid the finitely many transverse exceptions.) Since \(y_4\) lacks b,k, if \(y_1=bc\) then \(y_4\)'s only nonsender possibility is an exact pair containing c but not b, inactive at Y. If \(y_1=bcd\), the only possible two labels at \(y_4\) are c,d, also inactive. Thus every positive generic \(y_1\) sends k, and closedness gives the whole k arm at U.
+
+U is a different-list five neighbor of Y with high common primary W, so the ordinary repeated-row theorem excludes private passage there. Consequently nonsenders are cofinal on the negative U arm. For any such simultaneous generic offset, \(y_1\) is exact bc or a triple from a,b,c,d. The opposite bound and \(x_4\in\{kb,kc\}\) (when \(x_4\) has triple list, both b,c are excluded from \(y_4\) and none of the following nonsender options can survive) give:
+* abc or bcd leaves only a nonactive exact pair or singleton at \(y_4\), impossible;
+* abd forces \(y_4=abd\), since after excluding possible b by the column, no pair in a,b,d is active at Y. Two opposite exact abd slots would make **all four adjacent slots** send k, since the remaining central pair ch is inactive. Some of those senders are adjacent, contradiction;
+* acd is impossible for a separate distance reason. An open interval of exact acd on \(\Gamma_Y\) excludes these three hues in two opposite narrow tangent sectors at Y. The only remaining b,h cannot coexist there (bh is nonrobust near Y, and any such point would be exact bh). Each connected sector is pure. The lower sector near \(330^\circ\) cannot be pure h: its genuine h ray would point strictly inside toward W, while the actual h-first arm \(150^\circ\) points outside to the same h witness W. Thus the lower sector is genuinely b. Its true ray points strictly inside toward V, as does the assumed actual c component. Full b,c near V would both be inside \(\Gamma_Y\), so the exterior branch of \(\Gamma_W\) at V would be singleton k against W, impossible.
+
+Therefore each such nonsender is exact bc. The opposite and column tests now force \(x_4=kc\) and \(y_4=bh\): if b is excluded at \(y_4\) there is no admissible active pair, and if c is excluded the sole remaining active partner for the compulsory b is h. These statements are at the **same** actual generic offsets; we do not replace cofinal exact bc/bh by a whole negative arm.
+
+Finally, the whole positive k arm at U has tangent \(150^\circ\) strictly outside toward W (the unit line toward W there is \(300^\circ\)). By nonstraddling full k near W lies on the closed exterior of \(\Gamma_U\). The positive \(\Gamma_Y\) arm at W lies in the open inside of \(\Gamma_U\) (tangent \(90^\circ\), toward \(U-W=e_{120}\)). Thus that W rim branch is wholly nonsending. Nothing here forces its exact pair, or rules out h-first when the stipulated true c comparison or actual W return is absent.
