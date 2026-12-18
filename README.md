@@ -32,6 +32,12 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 12. [A far-rim dichotomy for the two near-end mixed P5 menus](p5-near-end-mixed-far-rim-dichotomy-v1.md) ([replay suffix](p5-near-end-mixed-far-rim-dichotomy-v1-check.js)). The far arc either contains a high site or has two specific exact-three boundary lists at the extremes of the generic private hue. Neither menu is eliminated by this result.
 
+13. [Only the h-free abtr return remains in the disjoint-private chart](relay-free-disjoint-return-h-present-transfer-v1.md). Both h-present cases are excluded via disjoint-specific arc and class checks. The surviving case has [two actual arcs and a nonstrict bearing bound](relay-free-disjoint-abtr-true-r-pole-arcs-v1.md); equality is not excluded by this bound, but item 15 eliminates the case.
+
+14. [One or two high sites are forced along the far arc](p5-near-end-mixed-far-rim-at-most-two-v1.md) in both near-end mixed P5 menus. [Existence proof](p5-near-end-mixed-far-rim-forces-high-v1.md) · [Replay suffix](p5-near-end-mixed-far-rim-forces-high-v1-check.js). The two exterior low stretches cannot both carry a generic private hue. Neither menu is ruled out.
+
+15. [The last disjoint return is impossible, closing the all-outward mixed four–five chart](relay-free-disjoint-abtr-forced-robust-r-exclusion-v1.md). The remaining abtr return forces a robust bcr point whose complementary circle cover forces h back at the return. Together with items 9–11 and 13, this excludes the shared- and disjoint-private alternatives for a share-three all-outward mixed edge in the specified fixed relay-free sample. Non-all-outward edges and arbitrary plane six-colorability are not excluded.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
