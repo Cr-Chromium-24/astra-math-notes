@@ -161,6 +161,14 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 110. [Either h-first direction forces a high opposite primary for strict shared returns](h-first-strict-shared-return-forces-high-V-v2.md). Separate 330° proofs exclude [the low kbc list](h-first-330-strict-shared-low-kbc-exclusion-v1.md) and [the low kah list](h-first-330-strict-shared-low-kah-exclusion-v1.md). Together with item 108, both h-first directions and both actual shared ac/ch return angles are covered, still with independent strictness and no claim for protected-d-only returns.
 
+111. [An independently strict neighbour suffices to force the opposite primary high](h-first-all-strict-W-forces-high-V-v3.md). In either h-first orientation this removes the shared-return or common-normal hypothesis at W, while retaining the actual protected arm at U. Proofs: [150° kbc](h-first-150-strict-low-kbc-forces-shared-return-v4.md) with [actual ac](h-first-low-kbc-strict-ac-exclusion-v2.md) or [actual ch](h-first-low-kbc-strict-ch-both-orientations-v5.md), [150° kah](h-first-150-strict-low-kah-exclusion-v1.md), [330° kbc](h-first-330-strict-low-kbc-exclusion-v2.md), and [330° kah](h-first-330-strict-low-kah-exclusion-v2.md). No conclusion for nonstrict W or the whole plane.
+
+112. [The a-private one-chord edge needs a high primary](one-chord-a-private-two-low-exclusion-v1.md) · [finite verifier](one-chord-a-private-two-low-exclusion-v1.js). Genuine deletion rays and signed four-rim constraints exclude both-low primaries. This does not rule out the edge itself and does not use the b-private exclusions.
+
+113. [The retained a-private one-chord edge with a strict endpoint is impossible](one-chord-a-private-strict-edge-exclusion-roadmap.md). Item 112 excludes both-low primaries; an independent [high-primary exclusion](one-chord-a-private-high-primary-exclusion-v1.md) with its [finite verifier](one-chord-a-private-high-primary-exclusion-v1.js) rules out all remaining primary orders. This closes the fixed a-private chart, not the other placements.
+
+114. [The d-private path-plus-isolate chart forces one high primary](one-chord-d-private-strict-at-least-one-high-primary-v1.md). If an independently strict opposite neighbour replaces the isolated hue, the two primaries cannot both be low. No h-first arm or particular robust graph at the path site is assumed; the edge itself is not excluded.
+
 ## Results · 17 December 2026
 
 1. [Three alternatives for passage-free unequal five-lists](matched-five-alternatives.md). In a jointly terminal high component with no four–five edge, every edge-containing passage-free unequal five–five subcomponent has a matched noncyclic vertex, a both-cyclic edge with a low double-private common neighbor, or a triangle of three different five-lists with a cyclic vertex in the subcomponent. None of the alternatives is excluded. Independently checked AI-assisted hand proof; not peer reviewed.

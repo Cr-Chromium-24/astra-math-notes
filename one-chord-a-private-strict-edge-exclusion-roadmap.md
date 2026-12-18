@@ -1,0 +1,9 @@
+# Excluding the retained a-private one-chord edge with a strict endpoint
+
+*AI-assisted work on the [Hadwiger–Nelson problem](https://www.erdosproblems.com/508), independently checked and not peer reviewed.*
+
+Use a fixed ordinary/binary/witnessed-triple terminal dense-open proper six-color sample and a high unit component with no four–five edge. Suppose \(YX\) is a retained unequal-five unit edge. At \(Y\), the exact active graph is the path \(a-h-b-c\) plus isolated \(d\), and the exact robust graph is the pentagon \(d-h-c-a-b-d\) with chord \(da\). The list at \(Y\) is \(\{a,b,c,d,h\}\). At \(X\), replace \(a\) by \(k\); \(X\) is independently strict, with exact robust pentagon, exact active path on four vertices plus one isolate, and the established true, nontrapped fan.
+
+**Such an edge cannot occur.** The [two-low exclusion](one-chord-a-private-two-low-exclusion-v1.md) says at least one of its equilateral primaries must have order five or six. The [high-primary exclusion](one-chord-a-private-high-primary-exclusion-v1.md) says neither can have order five or six, without using the first proof. For the former, a [necessary signed replay](one-chord-a-private-two-low-exclusion-v1.js) checks the actual deletion directions and low-primary rows. For the latter, a [separate finite replay](one-chord-a-private-high-primary-exclusion-v1.js) leaves a pair of mirror layouts, each with an exact-five primary repeating \(X\) and a full opposite primary. On the full primary the final hand argument produces actual \(d\) and \(k\) directions strictly on the same side of an exact activation radius of \(dk\). Its two labels cannot cover the opposite side. This eliminates both mirror layouts.
+
+This case concerns the private label \(a\) at the chorded site. The separate [b-private theorem](one-chord-b-private-strict-edge-exclusion-roadmap.md) is not an input to either proof. Other positions and the full plane question remain open.
