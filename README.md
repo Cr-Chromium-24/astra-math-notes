@@ -129,6 +129,12 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 94. [Unequal strict five-edges are impossible in the fixed jointly terminal chart](unequal-strict-edge-exclusion-roadmap.md). The new [repeat-list path](repeat-list-five-primary-path-exclusion-v1.md), [repeat-list cycle](repeat-list-five-primary-cycle-exclusion-v1.md), and [full-to-opposite-five](full-primary-opposite-five-overlay-v1.md) certificates exhaust all high primaries. The [ordinary two-low scope bridge](ordinary-strict-two-low-scope-overlay-v1.md) supplies the final case in the same sample without core-clearing. Same-list edges and nonstrict endpoints are not ruled out.
 
+95. [Same-list strict adjacencies have no branching or short cycles](equal-strict-retaining-degree-alternation-v1.md) · [two-step exit to a different high list](equal-strict-edge-two-step-list-exit-v1.md). Each strict site has at most two retaining neighbors; same-list strict cycles have length divisible by four and at least eight. A same-list strict edge also reaches a different-list high site in at most two high steps, without forcing that site to be strict.
+
+96. [A protected branch at a one-chord five-site](one-isolate-chord-protected-branch-v1.md) · [middle-window attachment](one-chord-middle-activation-attaches-isolate-v1.md) · [two-disjoint-activation axis veto](two-disjoint-activations-exclude-private-retained-axis-v1.md). The specified middle axis forces an actual isolated-color arm, while both outer activation axes are forbidden to a retained private-color edge. The existence of a middle-axis neighbor is not inferred.
+
+97. [The two base rims in the marked h-free dual chart have null winding](h-free-dual-generic-rim-null-winding-v1.md). With cofinal exact shifted centers, any generic exterior choice on the corresponding regular hexagon has winding zero. This does not rule out the remaining low opposite-pole lists.
+
 ## Results · 17 December 2026
 
 1. [Three alternatives for passage-free unequal five-lists](matched-five-alternatives.md). In a jointly terminal high component with no four–five edge, every edge-containing passage-free unequal five–five subcomponent has a matched noncyclic vertex, a both-cyclic edge with a low double-private common neighbor, or a triangle of three different five-lists with a cyclic vertex in the subcomponent. None of the alternatives is excluded. Independently checked AI-assisted hand proof; not peer reviewed.
