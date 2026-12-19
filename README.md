@@ -112,6 +112,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 52. **Reused carriers rule out a four-label table at the leading rim endpoint.** [The exact sector restriction](shadow-exterior-reused-carriers-rim-exclusion-v1.md) excludes the leading endpoint table containing the two indicated original anchors, h and one remote aligned hue. [Separate low-endpoint activation constraints](shadow-exterior-pentagon-low-endpoint-activity-v1.md) give a spanning active path if both endpoints are low; an extra pair is not excluded. Neither proves that the underlying mixed edge is impossible.
 
+53. **A cyclic same-list neighbor forces a different high palette at distance two.** [The seam forces a high outsider switch](strict-equal-cyclic-neighbor-forces-high-switch-v1.md) when the equal neighbor's active graph is an exact five-cycle. The true interface arms needed at that neighbor follow from the strict endpoint; no strictness of the cyclic site is assumed. The original same-list edge is not excluded.
+
+54. **Pure exterior gaps are low and a four-site at V forces a reciprocal switch.** [The rim restriction](shadow-exterior-pure-rim-low-and-E-saturation-v1.md) bounds rank by three within each pure missing-color gap and forces exact-five fringe saturation if (h) occurs at E. [The conditional reciprocal chart](shadow-exterior-v-four-reciprocal-switch-v1.md) identifies its switch with the old point P if V has the specified exact-four list. No general E or V rank assertion or mixed-edge exclusion follows.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.

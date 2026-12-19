@@ -1,0 +1,13 @@
+# A four-site at V reuses the old attachments in reversed roles
+
+*Developed with GPT-6.2 Astra Ultra; independently checked. Not peer reviewed.*
+
+Dependency: [preceding rim restrictions](shadow-exterior-reused-carriers-rim-exclusion-v1.md).
+
+Use the same fixed sample in the normalized unique-switch chart, with a leading at E, b at V, c complementary private, aligned I at U,P and J at V, and known old h classes H₀,H₁. Suppose V is exact four {h,b,J,D} with D∈{c,I} occurring remotely from X. Thus the edge XV has two aligned shared colors b,J and three X anchors a,c,I. The following are consequences of this hypothesis only.
+
+The exterior X-rim for XV is the open bearing window (0°,240°). It contains a shortened original H₀ fringe near 60° and the actual H₁ pure interval (240°−2s,240°). Those classes are therefore its two exterior attachments by the same pure inward collar argument as in the reused-carrier theorem. Among its three new anchors, c and I already carry H₀: c by the original one-carrier theorem, and I by the actual H₀/I upper arc [U,P] of the original Γ_Y. Its remaining anchor a already carries H₁ by original switch robustness. Thus in the XV chart H₀ is dual and H₁ single, with no additional carrier or class. Its unique switch is exactly the original P: P is strictly inside X and strictly exterior to V, and at P the two robust pairs hc,hI are proved. Its complementary carrier is a.
+
+The single H₁ fringe of the XV chart must attach to the equilateral point B=exp(i240°), not to the other equilateral point Y, because the old H₁ class is distinct from h_Y. By the distinct-aligned-class theorem in this XV chart, the aligned hue at Y is J (the actual b_X class cannot contain Y, either because b is private or because it is the outward shared hue there). Hence its aligned hue at B is b, and B belongs to the actual b_X class. Because I contains the antipodal U, any local b/I intersection at X is contained in the intersection of the two antipodal closed unit disks about B,U, which is exactly {X}. Thus the robust pentagon at X is exact even if o=a.
+
+For completeness, among the new dual carriers c,I, the one at the opposite equilateral site Y is I (the old c hue is absent at Y). Thus in the four-site robust graph theorem for XV, the two new aligned hues played by the old I,J roles in that result are b,J respectively; the new outward shared hue is D, and its V-side carrier label in that rotated/reoriented chart is old I. Consequently V has robust cycle b–J–h–D–b and only optional edge JD. That optional edge is also absent when D=I. This is a reciprocal identification of the two local switch charts, not a contradiction or an assertion that V has this rank/list.
