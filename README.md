@@ -144,6 +144,12 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 68. [Five colors for a dense rotation closure of de Grey's graph](degrey-dense-rotation-closure.md). A single algebraic five-coloring handles all translations and all 5-integral rational rotations of the 1,581-vertex witness, but cannot be Lebesgue measurable; finite menus also admit robust six-color stripes. [Exact replay](verify_degrey_direction_closure.py). Independently checked AI-assisted proof; not peer reviewed.
 
+69. [An all-split five-site component cannot lie in a half-plane](split-halfplane-exclusion-two-consecutive-pins-v1.md). A [supporting unit progression](split-halfplane-support-rail-and-equilateral-pins-v1.md) and a [one-sided approach lemma](split-halfplane-apex-rank-and-approach-v1.md) force a same-hue arc pair with endpoints at distance two. Every such component has full closed convex hull; no such component is shown to exist. The [directional exit theorem](split-directed-support-exit-principle-v1.md) extends this to bounded projections of induced split branches with actual nonsplit exits. Independently checked AI-assisted proof; not peer reviewed.
+
+70. [A genuine fourth missing-hue block on the central rim](shadow-reciprocal-mandatory-fourth-h-wedge-v1.md). A [two-domain separator](shadow-reciprocal-low-E-off-rim-separator-v1.md) forces an open inward wedge of a fourth (h) block even when the switch band collapses to one point, in the fixed reciprocal low-E chart. This does not exclude the mixed edge. Independently checked AI-assisted proof; not peer reviewed.
+
+71. [Two extensions of the de Grey direction coloring](degrey-two-valuation-and-full-rational-orbits.md). Five colors handle all 67 axes at any two valuation levels, while six colors handle all rational rotations of 63 axes. Neither construction treats every unit direction. [Exact replay](verify_degrey_63_orbits.py). Independently checked AI-assisted proof; not peer reviewed.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
