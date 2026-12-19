@@ -122,6 +122,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 57. [Two continuously symmetric three-color domains cannot densely cover the plane](sliding-complementary-triples.md). A triangle-motion argument and the complementary-palette obstruction apply when the two domains have independent directions or centers, without assuming regularity of the fine coloring. [Local rigidity proof](sliding-triples-local-rigidity.md). Independently checked AI-assisted proof; not peer reviewed.
 
+58. [Two transverse line-constant backgrounds need at least eight selected colors](two-linear-backgrounds-selector.md). Unit shifts force the selector to alternate, so the two palettes are disjoint and each must use at least four colors. The result allows arbitrary selectors and does not construct eight colors or concern unconstrained plane coloring. Independently checked AI-assisted proof; not peer reviewed.
+
+59. **Actual inner-rim transport and a stronger local limit.** The [lower-arc calculation](shadow-lower-inner-arc-transport-and-four-site-matching-v1.md) gives connected hue paths and an exact two-edge active matching at the four-site in one branch. The [full rim calculation](shadow-full-inner-rim-and-outward-class-contact-v1.md) determines the outward class's contact with the closed disk. A separate [reciprocal four-patch fixture](shadow-X-E-reciprocal-actual-patch-obstruction-v1.md) limits local exclusions at the X–E pair. The mixed edge itself is not excluded.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
