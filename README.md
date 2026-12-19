@@ -138,6 +138,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 65. **Actual reciprocal alignment and exterior third classes.** The [four-site alignment](shadow-four-V-forces-same-private-h-class-v1.md) identifies the same missing-hue class at the old and reciprocal endpoints under the stated chart hypotheses. In the specified low-E subcase, [two positive-length outer arc germs](shadow-low-E-antipodal-remote-third-classes-v1.md) force third actual color classes. The underlying mixed edge is not excluded. Independently checked; not peer reviewed.
 
+66. [Split five-sites and surrounding high exits](split-five-semicircle-and-spatial-exits-v1.md). In a fixed ordinarily prepared sample, each open semicircle of a split five-site meets a high unit neighbor; a stopped walk forces reachable exits surrounding the starting site. Independently checked AI-assisted proof; not peer reviewed.
+
+67. [Robust finite-direction six-colorings via torus half-periods](robust-half-periods-v1.md). An explicit periodic six-color table transfers to finite binary-admissible direction lists; one physical example covers neighborhoods of 18 axes, not all unit directions. [Exact replay](verify_robust_half_periods.py). Independently checked AI-assisted construction; not peer reviewed.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
