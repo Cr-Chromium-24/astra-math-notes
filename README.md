@@ -104,6 +104,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 48. **A forced robust four-cycle and complementary arms in the two-aligned chart.** [The four-site has a robust cycle](shadow-exterior-four-site-robust-cycle-v1.md); [the interior endpoint is itself fully robust](shadow-exterior-p-fully-robust-and-actual-arms-v1.md) and gives actual complementary arms. The underlying mixed edge remains unexcluded.
 
+49. **Two angles are excluded between equal-five neighbors of a strict site.** [An equal-list equilateral triangle cannot contain an independently strict site](strict-equal-five-triangle-no-fork-v1.md) ([exact verifier](strict-equal-five-triangle-no-fork-v1.js)). The [antipodal block argument](strict-equal-no-antipodal-neighbors-v1.md) separately rules out opposite equal-list retainers. Neither forbids a single equal-list edge or all other angles.
+
+50. **A forced robust pentagon at the five-site of the two-aligned chart.** [The corrected angular proof](shadow-exterior-five-site-robust-pentagon-v2.md) forces the five cyclic contacts and leaves at most one chord, which is absent when the outward shared hue is the V-side carrier. This is a robust graph statement, not an active-graph or strict-site classification.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.

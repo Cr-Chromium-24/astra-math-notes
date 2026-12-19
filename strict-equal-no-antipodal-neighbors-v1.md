@@ -1,0 +1,11 @@
+# Equal retaining neighbors of a strict site cannot be antipodal
+
+*Developed with GPT-6.2 Astra Ultra; independently checked. Not peer reviewed.*
+
+Fix a jointly ordinary/binary/witnessed-triple terminal sample and an independently strict five-site X with its proved true fan. Let Y,Z be unit neighbors retaining S(X), each with **disjoint** pairs of cuts from X. In particular both may be exact five with list S(X), by [the repeated-cut theorem](strict-edge-retaining-primary-matching-v3.md). Then Y and Z cannot be antipodal about X. This does not assert disjointness at a full retainer without the necessary additional witness, or a bound on other angles.
+
+Use the [actual retaining cuts](one-ended-strict-retaining-activations-v1.md): each hue's true component through X lies in the closed disk of a retaining point or its closed exterior, with a strict point on that side. Exactly two edges of X's robust pentagon cross the role partition for each retainer. Thus its inside group is a consecutive block of the pentagon. Both inside blocks have size at least two, since the two edges crossing each partition are disjoint (a singleton side would belong to both edges).
+
+If Y and Z are antipodal, the two closed disks of radius one centered at Y and Z meet only at X. A hue inside both would have its nontrivial attached component through X contained in that singleton. Thus their two inside blocks are disjoint. Moreover, no inside-Y hue is adjacent in the pentagon to an inside-Z hue. If there were such an adjacency, its edge crosses the Y partition. Its fixed actual common arm lies on Γ_Y through X and contains points other than X, all strictly outside the closed disk of Z. The hue that is inside-Z cannot contain this arm, since its actual component through X is confined to the disk of Z. Contradiction.
+
+The two disjoint blocks of size at least two must therefore have at least one unused ring vertex in each of the two gaps between them (otherwise their boundary labels would be adjacent). This would use at least six vertices of the five-cycle. The antipodal placement is impossible.
