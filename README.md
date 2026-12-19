@@ -187,6 +187,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 94. [Four shared hue blocks force coincident centers](relay-free-four-block-midpoint.md): in a closed six-hue unit-block cover, sites with at least five labels lie in a single one-separated set and their unit-contact graph is planar. This does not establish the unit-block hypothesis for arbitrary colorings.
 95. [Radial cycle syndromes](radial-cycle-syndromes.md) ([induced example](radial-cycle-example.md) and [replay](verify_radial_cycle_example.js)): every finite unit graph with radial cycle-signature rank at most three is six-colorable, for any choice of center.
 
+96. [Five colors for a quadratic-field unit group and rotated de Grey axes](five-color-quadratic-unit-group.md) ([exact replay](verify_quadratic_unit_anchor.py)): one optimal five-coloring handles every unit shift over Q(√7) and all 67 anchor axes under a finite-index subgroup of the quadratic-field rotations and quarter turns.
+97. [Four leftover radial types suffice for six colors](radial-four-type-six-coloring.md): a parity repair using at most four radial types gives six-colorability at any rank. Includes exact examples of the two odd-cycle list cases.
+98. [Regular high-site rims and no five-core](relay-free-rim-mesh-and-core.md): in the genuine relay-free model there are at most five high sites on a unit circle, five force a regular-hexagon mesh, and the high-site graph empties in at most three rounds of deleting sites of degree at most four.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
