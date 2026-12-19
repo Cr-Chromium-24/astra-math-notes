@@ -156,6 +156,12 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 74. [A connected crosscut in the reciprocal low-E chart](shadow-reciprocal-full-lens-crosscut-v1.md). Mandatory anchors yield a full two-block passage and a connected seam across it, without excluding the mixed edge.
 
+75. [Generic unit contacts and single-vertex recoloring](generic-unit-contacts-and-recoloring-v1.md). In a dense-open proper sample, the genuine direct rigid placements of any finite exact unit template all induce colorings in one component under single-site updates. The component is stable under direct template symmetries. [Five-point positive control](five-point-half-turn-test-v1.md): the half-turn of a unit pentagon obstructs the three-hue version, not six hues. [Countable locally finite templates](countable-template-recoloring-homotopy-v1.md) admit a compatible continuous homotopy on all vertices.
+
+76. [The high locus is countable with unit blocks](relay-free-countable-high-locus-v1.md). In a fixed relay-free six-hue sample, outside countably many sites, any unit neighbors sharing a supported hue lie on one antipodal axis. The [shared-contact argument](common-support-antipodal-contact-axes-v1.md) also applies to an ordinary common-support continuum. This does not exclude ordinary six-colorings.
+
+77. [Six colors on a larger family of number-field rotations](degrey-congruence-rotation-coloring.md). A single construction covers all actual directions in four complete norm classes, including the principal congruence kernel and directions outside the previous orbit family. [Exact replay](verify_degrey_congruence_rotations.py). A separate [rank-two barrier](degrey-two-coordinate-quotient-barrier.md) rules out coloring the full earlier residue family through any two linear coordinates, even with arbitrary lookup ([exact replay](verify_degrey_rank_two_quotients.js)); it is not a lower bound for the actual unit-distance graph.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
