@@ -168,6 +168,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 80. [A finite strict-relay test for the unit-block branch](finite-strict-relay-subcoloring.md). Such a plane coloring exists exactly when every finite unit disk graph can be partitioned by hue into disjoint cliques. The [finite-transfer proof](half-graph-subcoloring-blowup.md) converts a finite unit-distance lower bound to a finite disk subcoloring lower bound; a [relay-energy criterion](finite-relay-energy-gap.md) gives an equivalent positive-gap target. No non-six-subcolorable witness is claimed.
 
+81. [Five-color fixed-orientation height extensions](five-color-fixed-ramified-heights.md): extends the full integral direction group by three nonintegral families simultaneously, including the fixed directions (3/5, 4/5) and (1, ±2)/√5; [residue replay](verify_fixed_ramified_heights.py).
+82. [Annular motion cores for six-subcoloring](annular-motion-core-subcoloring.md): a seven-subcolor witness needs at least 6,198 sites in sufficiently large near-unit components, plus a finer per-site motion-budget test; [exact constants replay](verify_annular_motion_core.py).
+83. [A repetitive dense-open plane coloring](repetitive-dense-open-plane-coloring.md): if a proper coloring exists, one has exact open-patch recurrence and simultaneous local returns along any prescribed countable set of vectors.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
