@@ -1,0 +1,13 @@
+# The robust graph at the four-site contains an oriented four-cycle
+
+*Developed with GPT-6.2 Astra Ultra; independently checked. Not peer reviewed.*
+
+Dependency: [preceding exterior switch proof](shadow-exterior-switch-fully-robust-and-aligned-cap-v1.md).
+
+Fix the same normalized sample and notation as the upper H₀/I arc and private-complementary-carrier theorems. In particular Y has exactly h,o,I,J, the common aligned classes I,J at X,Y contain U and V respectively, and H₀ contains U,P while h_Y is remote from H₀. Then the robust graph at Y contains the four-cycle I–J–h–o–I, with hI absent (indeed active), and its only possible extra edge is Jo. If o is the switch carrier b at V then this extra edge is impossible as well.
+
+We already know robust hJ and ho; the h/I intersection at Y is locally isolated because both would have to be exactly unit from the two distinct witnesses U,P (I inside their disks and h_Y outside). The open Γ_Y arc (U,P) has exact pair h,I, so hI is active at Y.
+
+For the new robust IJ conclusion work locally about Y in the open sector of directions strictly inside the X disk and strictly inside P. In the open tangent-angle interval (90°,270°−2s) these comparisons are strict to first order: the X inward normal is 180°, the P inward normal θ_E=180°−2s, with 0<s<30°. In this sector o_Y is absent by remoteness from o_X, and h_Y is absent by remoteness from H₀∋P. Only I,J remain. Select one fixed direction strictly between 90° and 150°, and a second strictly between 210° and 270°−2s (nonempty since s<30°). The first ray can only carry I by J∋V (V−Y at 240°), and the second only J by I∋U (U−Y at 120°). On the compact interval between these directions the basic X/P comparisons are uniformly strict for all sufficiently small radii. Binary crossing of arbitrarily small annular-sector rectangles gives nondegenerate compact IJ continua cofinal at Y.
+
+On the short upper Γ_X germ at Y (vertical positive tangent), local h is absent by remoteness from U (strictly inside U disk), and J is absent by J∋V (strictly outside V disk). These strict exclusions persist locally about each germ point. On the inside-X side o cannot occur; on the outside-X side I cannot occur. Thus I inside and o outside force a true common Io arc by closure, proving robust Io. Finally if o=b then V∈o_X, while J contains X,V. Any local intersection of J and o_Y would have to lie on both Γ_X and Γ_V by the opposing roles for both centers. These circles are distinct, so there is no nondegenerate common continuum at Y. The robust graph is then exactly the four-cycle, without a proof this case cannot occur.

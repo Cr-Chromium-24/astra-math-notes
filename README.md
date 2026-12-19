@@ -100,6 +100,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 46. **The unique exterior switch is a fully robust triple with a private complementary carrier.** [Complementary carrier](shadow-exterior-unique-switch-complementary-carrier-private-v1.md) · [remote exception at the rim](shadow-exterior-leading-carrier-remote-exception-v1.md) · [fully robust switch and aligned cap](shadow-exterior-switch-fully-robust-and-aligned-cap-v1.md). These restrictions hold in the stated fixed two-aligned chart; the original four–five edge has not been excluded.
 
+47. **Every high neighbor of a strict site is equal-list exact-five in the fixed no-four–five component.** [The localized short-path cone](strict-retaining-only-no-full-short-cone-v1.md) now excludes full neighbors; the earlier unequal-five exclusion and retaining degree count give at most two high neighbors. No existence or exclusion of equal-list edges is asserted.
+
+48. **A forced robust four-cycle and complementary arms in the two-aligned chart.** [The four-site has a robust cycle](shadow-exterior-four-site-robust-cycle-v1.md); [the interior endpoint is itself fully robust](shadow-exterior-p-fully-robust-and-actual-arms-v1.md) and gives actual complementary arms. The underlying mixed edge remains unexcluded.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
