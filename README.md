@@ -116,6 +116,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 54. **Pure exterior gaps are low and a four-site at V forces a reciprocal switch.** [The rim restriction](shadow-exterior-pure-rim-low-and-E-saturation-v1.md) bounds rank by three within each pure missing-color gap and forces exact-five fringe saturation if (h) occurs at E. [The conditional reciprocal chart](shadow-exterior-v-four-reciprocal-switch-v1.md) identifies its switch with the old point P if V has the specified exact-four list. No general E or V rank assertion or mixed-edge exclusion follows.
 
+55. **Exact rim-endpoint arcs and a local limit of the witness-cap method.** [A divided cap and two saturated active arcs](shadow-exterior-E-divided-cap-and-saturated-activity-v1.md) constrain the remaining exact palettes at E. [A small curved-sector fixture](shadow-exterior-E-local-sector-obstruction-v1.md) realizes the relevant local robust cycle and nonrobust exclusions under the listed witness caps. The fixture neither realizes the distant activation arcs nor provides a full coloring or a model of the whole mixed edge.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
