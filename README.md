@@ -183,6 +183,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 91. [Forest overlap and a narrow motion core](forest-overlap-and-narrow-core.md): graphs meeting a geometric forest budget have six-colorings; any counterexample to six colors in either sense needs at least 6,201 vertices with a neighbor in the narrow unit annulus. [Exact replay](verify_forest_overlap_and_tube.py).
 92. [Six-colored tubes around rectifiable curves](six-color-rectifiable-tubes.md): every length-at-most-ten curve admits a proper six-coloring on its closed radius-.035 neighborhood, also yielding a six-subcoloring on the associated disk graph.
 
+93. [A dyadic five-coloring for rational directions, a de Grey anchor and an exceptional power family](five-color-dyadic-rational-and-anchor.md) ([replay](verify_dyadic_anchor.py)): one five-coloring handles all rational unit shifts simultaneously with 67 fixed de Grey axes, specified rotations of them, and all powers of one irrational rotation. This is a restricted direction set.
+94. [Four shared hue blocks force coincident centers](relay-free-four-block-midpoint.md): in a closed six-hue unit-block cover, sites with at least five labels lie in a single one-separated set and their unit-contact graph is planar. This does not establish the unit-block hypothesis for arbitrary colorings.
+95. [Radial cycle syndromes](radial-cycle-syndromes.md) ([induced example](radial-cycle-example.md) and [replay](verify_radial_cycle_example.js)): every finite unit graph with radial cycle-signature rank at most three is six-colorable, for any choice of center.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
