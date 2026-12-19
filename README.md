@@ -130,6 +130,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 61. [Three offers give a six-color selector on seven infinite displaced hex-background lattice layers](fano-hex-seven-layer-construction.md). An explicit periodic table checks 7,056 sites and all 57,456 quotient unit edges, including cross-layer links. The domain is discrete, not a plane coloring. [Exact standard-library replay](verify_fano_hex_seven_layers.py). Independently checked AI-assisted construction; not peer reviewed.
 
+62. [A Fano-menu six-color selector for eight unit axes on the whole plane](fano-sixteen-directions-construction.md). One periodic table gives 16 specified directed displacements at every real point; the table has zero angular tolerance around each listed direction. [Exact table verifier](verify_fano_sixteen_directions.py). Independently checked; not peer reviewed.
+
+63. [Finite arithmetic states cannot select these Fano menus on the rotation ring](fano-finite-congruence-obstruction.md). A direct two-column obstruction and dense unit directions exclude all finite ring or additive states in the specified template, not geometric periods. [Optional finite replay](verify_fano_finite_congruence.py). Independently checked; not peer reviewed.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
