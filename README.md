@@ -177,6 +177,12 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 86. [No three-ended short-hop components](short-hop-no-three-ends.md): a hypothetical proper plane coloring can be chosen so no genuine same-color component splits into three unbounded pieces on bounded deletion.
 87. [Short-hop component hulls](short-hop-component-hulls.md): in the same chosen representative every unbounded genuine component has a line in its closed convex hull and no bounded bottom band in any direction.
 
+88. [Five colors for the fixed biquadratic S-unit direction group](five-color-biquadratic-sunit-directions.md): a single coloring keeps the previous direction anchor and also handles the full norm-one rotation group at the prime 5 in the stated field; [eight-stream digit replay](verify_biquadratic_sunit_digits.py).
+89. [Stationary joint terminal preparation](stationary-joint-terminal-preparation.md): if six colors suffice, a single sampled representative can satisfy the full ranked preparation together with recurrence and the short-hop geometric constraints.
+90. [Stationary relay-free packed graphs](stationary-relay-free-packed-graph.md): under the separate no-short-relay hypothesis, the packed high graph and five–five subgraphs have no three-ended component, and every unbounded component has a line in its closed convex hull.
+91. [Forest overlap and a narrow motion core](forest-overlap-and-narrow-core.md): graphs meeting a geometric forest budget have six-colorings; any counterexample to six colors in either sense needs at least 6,201 vertices with a neighbor in the narrow unit annulus. [Exact replay](verify_forest_overlap_and_tube.py).
+92. [Six-colored tubes around rectifiable curves](six-color-rectifiable-tubes.md): every length-at-most-ten curve admits a proper six-coloring on its closed radius-.035 neighborhood, also yielding a six-subcoloring on the associated disk graph.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
