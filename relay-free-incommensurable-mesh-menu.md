@@ -1,0 +1,19 @@
+# A finite menu of pairwise incommensurable triangular meshes misses positive density
+
+Fix a genuine relay-free four-core K as in the seven-step mesh escape theorem. For any fixed finite collection of translated, rotated unit triangular lattices Λ_i whose period lattices are pairwise incommensurable, at least a 1/225 fraction of the K-sites in large disks lie outside their union, in the uniform asymptotic lower sense
+liminf_(R→∞) inf_(z∈R²) |(K minus union Λ_i) ∩ D(z,R)| / |K ∩ D(z,R)| ≥ 1/225.
+In particular those outside sites form a Euclidean net (the covering radius here can depend on the finite menu), and no such finite menu contains a four-core. This is conditional, not an obstruction to arbitrary finite collections with commensurable meshes. An arbitrary finite set of orientations for edge *directions* is not the same as confinement of all sites to that many translated lattices.
+
+**Sparse unit contacts.** Write Λ_i=a_i+L_i. For unit triangular period lattices, incommensurability implies L_i∩L_j={0}: if they shared u≠0 then they would share also its 60-degree rotation, and the two independent periods generate a rank-two common sublattice of finite index in each. Thus any translate of one lattice intersects any translate of the other in at most a single point. Set C_ij={p∈Λ_i: there exists q∈Λ_j with |p−q|=1}. For any t∈L_i minus {0}, C_ij∩(C_ij+t) is finite. Indeed at any such p write p=q+u=q'+t+v with |u|=|v|=1 and q,q'∈Λ_j. There are only finitely many possibilities for d=q'−q+t of length at most two because q'−q∈L_j. None is zero, since t is not in L_j. For each fixed nonzero d, the equation u−v=d between unit vectors has at most two solutions. Thus p is in finitely many translates Λ_j+u, each meeting Λ_i in at most one point.
+
+Consequently C_ij has zero upper density uniformly in translates of growing disks: sup_z |C_ij∩D(z,R)|=o(R²). To see this, choose any N fixed distinct shifts t_k∈L_i; the sets C_ij+t_k have pairwise finite intersection, and all lie in Λ_i. Their total number of points in a disk is at most the lattice count O(R²) plus a constant depending on the shifts. Each translated count differs from that of C_ij in the original disk by O_(t_k)(R+1), uniformly in its center: the symmetric difference is in a fixed-width annulus and the lattice is one-separated. The constant in the leading O(R²) term is independent of N and the shifts. Divide by NR², take limsup_R, then N→∞. This elementary argument needs neither equidistribution nor assumptions on independent random mesh orientations.
+
+**Positive mass outside.** Write O for the core sites off the entire menu and C for the finite union of all ordered C_ij, i≠j. For x in K outside O choose one mesh Λ_i containing it. The seven-step theorem gives a path of length at most seven to a site outside Λ_i. At the first exit either its end lies in O or its starting site is in C_ij for a different mesh containing that end. Thus every K-site is within Euclidean distance seven of O∪C. A disk of radius seven contains at most 225 K-sites by packing disjoint open disks of radius 1/2 inside a disk of radius 7.5. Therefore
+|K∩D(z,R)| ≤225 (|O∩D(z,R+7)| + |C∩D(z,R+7)|).
+The second count is uniformly o(R²); the change in the first count from R to R+7 is uniformly O(R+1) by the same annular packing. A core is a Euclidean net by the earlier uniform covering-radius or convex-tiling theorem. If its covering radius is r>0, the disk D(z,R−r) is covered by r-disks centered at K-sites in D(z,R), yielding |K∩D(z,R)| ≥ (R−r)²/r² for R>r. Dividing gives the stated uniform lower fraction and hence positive lower spatial density.
+
+The two geometric inputs are the [seven-step off-mesh theorem](relay-free-four-core-off-mesh-seven.md) and the [four-core covering radius](relay-free-four-core-covering-radius.md).
+
+---
+
+AI-assisted research note, independently rechecked by separate AI agents; not peer reviewed. See the [project index](README.md).
