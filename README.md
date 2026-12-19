@@ -172,6 +172,11 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 82. [Annular motion cores for six-subcoloring](annular-motion-core-subcoloring.md): a seven-subcolor witness needs at least 6,198 sites in sufficiently large near-unit components, plus a finer per-site motion-budget test; [exact constants replay](verify_annular_motion_core.py).
 83. [A repetitive dense-open plane coloring](repetitive-dense-open-plane-coloring.md): if a proper coloring exists, one has exact open-patch recurrence and simultaneous local returns along any prescribed countable set of vectors.
 
+84. [One-dimensional cyclic words for unrestricted plane coloring](one-dimensional-cyclic-word-coloring.md): a quantitative finite cyclic energy sandwich and fixed-axis stripe criterion equivalent to ordinary plane coloring, not a construction; [exact control example](verify_cyclic_word_energy.py).
+85. [Reflected rational shells and the coarse joint quotient](reflected-shell-quotient-barrier.md): the 625-state residue graph needs at least nine colors, although the genuine rational unit-distance graph is bipartite; [exact replay](verify_reflected_shell_quotient.py).
+86. [No three-ended short-hop components](short-hop-no-three-ends.md): a hypothetical proper plane coloring can be chosen so no genuine same-color component splits into three unbounded pieces on bounded deletion.
+87. [Short-hop component hulls](short-hop-component-hulls.md): in the same chosen representative every unbounded genuine component has a line in its closed convex hull and no bounded bottom band in any direction.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
