@@ -120,6 +120,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 56. [A strict five-site is isolated in the specified high graph](strict-site-no-high-neighbor-three-activation-axes-v1.md). Three actual activation axes for each disjoint end pair force incompatible angular bounds, ruling out all high unit neighbors of an independently strict site in the fixed jointly terminal component with no four–five edge. Independently checked AI-assisted proof; not peer reviewed.
 
+57. [Two continuously symmetric three-color domains cannot densely cover the plane](sliding-complementary-triples.md). A triangle-motion argument and the complementary-palette obstruction apply when the two domains have independent directions or centers, without assuming regularity of the fine coloring. [Local rigidity proof](sliding-triples-local-rigidity.md). Independently checked AI-assisted proof; not peer reviewed.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
