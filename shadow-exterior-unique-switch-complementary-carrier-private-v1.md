@@ -1,0 +1,11 @@
+# The complementary carrier at the unique switch must be private to X
+
+*Developed with GPT-6.2 Astra Ultra; independently checked. Not peer reviewed.*
+
+Dependency: [preceding proof](shadow-exterior-inner-arc-distinct-aligned-and-private-degree-v1.md).
+
+Use the same normalized two-aligned mixed chart and all conclusions of the inner-arc theorem, in particular P=1+E is exact triple {h,c,I}, c is the hue of complementary carrier K₀, and S(Y)={h,o,I,J} with o outward. All shadow-supported-interface rules for exact triples hold in this identical sample. Then **c≠o**, so c is one of the two private hues of X.
+
+At P, the label h has the two nonparallel closed unit witnesses Y and z (since P−Y=E at bearing 180°−2s and P−z=exp(i60°)). It is not a robust leaf there by the exact-triple leaf rule. If c=o, then E,Y are two actual closed c unit witnesses at P (with potentially different class roles, irrelevant to the leaf rule): E belongs to K₀, Y supports o, and P−E=1 is not parallel to P−Y=E for 0<s<30°. So c would also not be a robust leaf. The connected robust graph of the exact triple would necessarily be its full triangle, not a three-vertex path with at least one of h,c a leaf.
+
+A fully robust triple requires complementary coverage on its entire unit circle (same capped-triple rule as the exceptional-switch package). On Γ_P near Y only J of the complementary hues is available: the exact Y list is h,o,I,J, and all of h,o,I are in P's hypothetical triple. Thus J would have a two-sided through-arc on Γ_P at Y. But J has closed unit witness X at Y and the line YX is nonparallel to YP (P−Y=E). Equivalently, the full local class J at Y lies in the closed X disk, and one open branch of Γ_P at Y exits the X disk transversely. Contradiction. Therefore c is private, and the robust h/contact graph at P must at least contain both hI and hc since h itself cannot be a leaf. This leaves o among the two switch carriers, possibly either one, and does not remove the last exact triple switch.

@@ -96,6 +96,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 44. **The unique exterior switch is an exact triple.** [The switch palette and remote inner witness](shadow-exterior-unique-switch-exact-three-and-inner-h-v1.md) and [the forced aligned inner arc](shadow-exterior-inner-arc-distinct-aligned-and-private-degree-v1.md) describe a remaining configuration in the fixed two-aligned crescent. The mixed edge has not been excluded.
 
+45. **A strict five-site has no unequal exact-five neighbor in the fixed no-four–five component.** [The forced two-unmatched triangle is impossible](strict-vs-two-unmatched-triangle-exclusion-v1.md), with an [exact finite verifier](strict-vs-two-unmatched-triangle-exclusion-v1.js). Together with the prior matched-neighbor results, this closes all unequal exact-five neighbors of a strict site in the stated ordinary/binary/witnessed-triple terminal sample. Equal-list and full neighbors and the global problem remain open.
+
+46. **The unique exterior switch is a fully robust triple with a private complementary carrier.** [Complementary carrier](shadow-exterior-unique-switch-complementary-carrier-private-v1.md) · [remote exception at the rim](shadow-exterior-leading-carrier-remote-exception-v1.md) · [fully robust switch and aligned cap](shadow-exterior-switch-fully-robust-and-aligned-cap-v1.md). These restrictions hold in the stated fixed two-aligned chart; the original four–five edge has not been excluded.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
