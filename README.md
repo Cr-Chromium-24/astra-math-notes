@@ -92,6 +92,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 42. **The two-carrier exterior class forces a unique switch.** In the fixed two-aligned mixed chart, [the class avoids the inner boundary](shadow-exterior-dual-class-inner-rim-avoidance-v1.md), and [a Jordan strip joins the different carrier sides](shadow-exterior-actual-switch-jordan-glue-v1.md), forcing an actual switch. [It is unique](shadow-exterior-unique-opposite-complementary-switch-v1.md), on the opposite equilateral branch and with complementary-anchor saturation. The original mixed edge is not yet excluded.
 
+43. **An unmatched unequal neighbor forces an actual triangle with two unmatched vertices.** [Two retaining primaries](strict-vs-unmatched-no-two-retainers-v1.md) and [one retainer with a low primary](strict-vs-unmatched-no-retainer-plus-low-v1.md) are excluded. [First verifier](strict-vs-unmatched-no-two-retainers-v1.js) · [second verifier](strict-vs-unmatched-no-retainer-plus-low-v1.js). Together with the both-low and matched-neighbor exclusions, a different-list unmatched primary is forced in the same fixed jointly prepared no-four–five component. Such a triangle is not ruled out here.
+
+44. **The unique exterior switch is an exact triple.** [The switch palette and remote inner witness](shadow-exterior-unique-switch-exact-three-and-inner-h-v1.md) and [the forced aligned inner arc](shadow-exterior-inner-arc-distinct-aligned-and-private-degree-v1.md) describe a remaining configuration in the fixed two-aligned crescent. The mixed edge has not been excluded.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
