@@ -162,6 +162,12 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 77. [Six colors on a larger family of number-field rotations](degrey-congruence-rotation-coloring.md). A single construction covers all actual directions in four complete norm classes, including the principal congruence kernel and directions outside the previous orbit family. [Exact replay](verify_degrey_congruence_rotations.py). A separate [rank-two barrier](degrey-two-coordinate-quotient-barrier.md) rules out coloring the full earlier residue family through any two linear coordinates, even with arbitrary lookup ([exact replay](verify_degrey_rank_two_quotients.js)); it is not a lower bound for the actual unit-distance graph.
 
+78. [Exactly five colors for 5-integral multiquadratic unit directions](five-integral-multiquadratic-directions.md). A finite-field construction covers all 67 de Grey axes and their entire generated rotation group; the restricted graph already needs five. An optional choice construction reaches full outer angular measure, not almost-everywhere coverage. [Exact residue replay](verify_mod5_multiquadratic_directions.py).
+
+79. [Borel repair for closed unit blocks](relay-free-borel-repair-unit-blocks.md). Any proper coloring without a monochromatic short relay, even a nonmeasurable one, admits a Borel repair within its closed supports. This retains the relay-free hypothesis.
+
+80. [A finite strict-relay test for the unit-block branch](finite-strict-relay-subcoloring.md). Such a plane coloring exists exactly when every finite unit disk graph can be partitioned by hue into disjoint cliques. The [finite-transfer proof](half-graph-subcoloring-blowup.md) converts a finite unit-distance lower bound to a finite disk subcoloring lower bound; a [relay-energy criterion](finite-relay-energy-gap.md) gives an equivalent positive-gap target. No non-six-subcolorable witness is claimed.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
