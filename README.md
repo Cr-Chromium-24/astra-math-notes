@@ -118,6 +118,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 55. **Exact rim-endpoint arcs and a local limit of the witness-cap method.** [A divided cap and two saturated active arcs](shadow-exterior-E-divided-cap-and-saturated-activity-v1.md) constrain the remaining exact palettes at E. [A small curved-sector fixture](shadow-exterior-E-local-sector-obstruction-v1.md) realizes the relevant local robust cycle and nonrobust exclusions under the listed witness caps. The fixture neither realizes the distant activation arcs nor provides a full coloring or a model of the whole mixed edge.
 
+56. [A strict five-site is isolated in the specified high graph](strict-site-no-high-neighbor-three-activation-axes-v1.md). Three actual activation axes for each disjoint end pair force incompatible angular bounds, ruling out all high unit neighbors of an independently strict site in the fixed jointly terminal component with no four–five edge. Independently checked AI-assisted proof; not peer reviewed.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
