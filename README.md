@@ -134,6 +134,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 63. [Finite arithmetic states cannot select these Fano menus on the rotation ring](fano-finite-congruence-obstruction.md). A direct two-column obstruction and dense unit directions exclude all finite ring or additive states in the specified template, not geometric periods. [Optional finite replay](verify_fano_finite_congruence.py). Independently checked; not peer reviewed.
 
+64. [A triangle of three different matching-only five-lists has a high exterior tip](matching-only-low-ports-v1.md). A one-low-port argument and a signed parity replay eliminate the all-low exterior tips in the specified fixed component; no strict-site existence is asserted. [Exact replay](matching-only-low-ports-v1.js). Independently checked; not peer reviewed.
+
+65. **Actual reciprocal alignment and exterior third classes.** The [four-site alignment](shadow-four-V-forces-same-private-h-class-v1.md) identifies the same missing-hue class at the old and reciprocal endpoints under the stated chart hypotheses. In the specified low-E subcase, [two positive-length outer arc germs](shadow-low-E-antipodal-remote-third-classes-v1.md) force third actual color classes. The underlying mixed edge is not excluded. Independently checked; not peer reviewed.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
