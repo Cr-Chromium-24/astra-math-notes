@@ -191,6 +191,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 97. [Four leftover radial types suffice for six colors](radial-four-type-six-coloring.md): a parity repair using at most four radial types gives six-colorability at any rank. Includes exact examples of the two odd-cycle list cases.
 98. [Regular high-site rims and no five-core](relay-free-rim-mesh-and-core.md): in the genuine relay-free model there are at most five high sites on a unit circle, five force a regular-hexagon mesh, and the high-site graph empties in at most three rounds of deleting sites of degree at most four.
 
+99. [Radial rank five guarantees six colors](radial-rank-five-six-coloring.md) ([exact torsion replay](verify_radial_rank_five.js)): any finite non-six-colorable unit-distance graph must have radial cycle-type rank at least six about every center.
+100. [At most four high sites on a unit circle](relay-free-four-per-unit-circle.md) ([exact replay](verify_relay_free_four_per_circle.js)): in the relay-free unit-block model, every unit circle has at most four high sites, and any four-core contains triangles with the stated proximity and density bounds.
+101. [A Bernstein rotation subgroup for an optimal five-coloring](five-color-bernstein-rotations.md): the restricted directions have full angular outer measure but zero inner measure, and every finite specified-edge pattern specializes back to the earlier arithmetic menu.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
