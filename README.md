@@ -128,6 +128,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 60. [Two offers per hue do not refine the fixed seven-color hexagonal tiling to six colors](hex-seven-two-menu-obstruction.md). A single exact 841-vertex window rejects all 1,594 reduced menu cores, even with arbitrary pointwise choices. [Exact Python replay](verify_hex_seven_two_menu.py). Independently checked AI-assisted proof; not peer reviewed.
 
+61. [Three offers give a six-color selector on seven infinite displaced hex-background lattice layers](fano-hex-seven-layer-construction.md). An explicit periodic table checks 7,056 sites and all 57,456 quotient unit edges, including cross-layer links. The domain is discrete, not a plane coloring. [Exact standard-library replay](verify_fano_hex_seven_layers.py). Independently checked AI-assisted construction; not peer reviewed.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
