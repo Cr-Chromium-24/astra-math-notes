@@ -150,6 +150,12 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 71. [Two extensions of the de Grey direction coloring](degrey-two-valuation-and-full-rational-orbits.md). Five colors handle all 67 axes at any two valuation levels, while six colors handle all rational rotations of 63 axes. Neither construction treats every unit direction. [Exact replay](verify_degrey_63_orbits.py). Independently checked AI-assisted proof; not peer reviewed.
 
+72. [One six-coloring for all 67 de Grey axes under number-field rotations](degrey-number-field-rotation-orbits.md). All axes lie in three explicit rotation classes over Q(√3,√5,√11). A single mod-11 construction handles these and four of five exponent residue classes in the enlarged family, but not all real unit directions. [Exact replay](verify_degrey_number_field_orbits.py).
+
+73. [Only countably many unit circles can be covered by two closed hues](binary-covered-unit-circles-countable-v1.md). Together with the [cone lemma](high-locus-cone-rectifiability-v1.md), all points with at least four supported hues lie on countably many Lipschitz graphs in a fixed dense-open proper sample. [Rigid translations](high-locus-rigid-translation-removal-v1.md) can avoid all such points with arbitrarily small detours; one small common translation also corrects [a prescribed countable motion](high-locus-prescribed-motion-v1.md) with low endpoints while preserving exact relative positions.
+
+74. [A connected crosscut in the reciprocal low-E chart](shadow-reciprocal-full-lens-crosscut-v1.md). Mandatory anchors yield a full two-block passage and a connected seam across it, without excluding the mixed edge.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
