@@ -90,6 +90,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 41. **Exactly two exterior missing-color classes and an actual different-carrier rim gap.** [The true relative boundary lies in its class's carrier union](shadow-exterior-carrier-boundary-and-rim-ends-v1.md), with transfer to strictly exterior rim-gap ends. [The opposing fringe gaps are incompatible](shadow-exterior-unique-carriers-impossible-v1.md) and the saturated single-fringe alternative fails. Thus in the fixed two-aligned chart one collar class uses two anchors, the other uses one, and one genuinely interior rim gap has ends on different carriers of the same class. This does not provide an interior boundary component connecting those ends or exclude the underlying mixed edge.
 
+42. **The two-carrier exterior class forces a unique switch.** In the fixed two-aligned mixed chart, [the class avoids the inner boundary](shadow-exterior-dual-class-inner-rim-avoidance-v1.md), and [a Jordan strip joins the different carrier sides](shadow-exterior-actual-switch-jordan-glue-v1.md), forcing an actual switch. [It is unique](shadow-exterior-unique-opposite-complementary-switch-v1.md), on the opposite equilateral branch and with complementary-anchor saturation. The original mixed edge is not yet excluded.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
