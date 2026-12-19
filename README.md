@@ -108,6 +108,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 50. **A forced robust pentagon at the five-site of the two-aligned chart.** [The corrected angular proof](shadow-exterior-five-site-robust-pentagon-v2.md) forces the five cyclic contacts and leaves at most one chord, which is absent when the outward shared hue is the V-side carrier. This is a robust graph statement, not an active-graph or strict-site classification.
 
+51. **Strict sites cannot be unit neighbors in the fixed no-four–five component.** [The local parity proof](equal-strict-edge-local-parity-no-neighbor-v1.md) excludes equal-list strict–strict edges under the already established local retaining conditions. [Single-strict angle confinement](strict-equal-neighbor-angular-confinement-v1.md) limits the high neighbors of such a site to two opposing open 60° sectors. A strict-to-nonstrict equal-list edge is not excluded.
+
+52. **Reused carriers rule out a four-label table at the leading rim endpoint.** [The exact sector restriction](shadow-exterior-reused-carriers-rim-exclusion-v1.md) excludes the leading endpoint table containing the two indicated original anchors, h and one remote aligned hue. [Separate low-endpoint activation constraints](shadow-exterior-pentagon-low-endpoint-activity-v1.md) give a spanning active path if both endpoints are low; an extra pair is not excluded. Neither proves that the underlying mixed edge is impossible.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.

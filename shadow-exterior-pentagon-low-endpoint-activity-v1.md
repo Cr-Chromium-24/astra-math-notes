@@ -1,0 +1,17 @@
+# Low endpoint activity in the robust-pentagon chart
+
+*Developed with GPT-6.2 Astra Ultra; independently checked. Not peer reviewed.*
+
+Dependency: [the two-carrier exterior gap](shadow-exterior-unique-carriers-impossible-v1.md).
+
+Keep the same normalized fixed chart of the robust five-site pentagon in v2. The exact X list is {a,b,c,I,J}, where o=a or b, and the rim endpoints E,V carry actual classes a,c and b,J, respectively. The proven robust edges include IJ.
+
+1. The pair oI is active at X. On the upper punctured Γ_X branch through Y all local h is absent by remoteness from H₀∋U and this branch lies strictly inside the U disk. J is absent by its V cap (the branch is strictly exterior to V). The private hues at X are absent in a neighborhood of the exact-four Y. Inside X only I of the two surviving hues can cover, and outside X only o_Y can cover, by their respective aligned/outward roles. Therefore on the branch the exact closed list is {o,I}. This argument involves neighborhoods disjoint from the missing colors at each punctured point, and hence does yield actual activity.
+
+2. If E is low, it is the previously proved fully robust {a,c,J_remote}. On the exterior X side near E only remote J can occur, and therefore it occurs on the nearby Γ_X by closure; in the interior X side J is absent. There only a,c can occur. The two tangents to Γ_X at E have bearings θ_E−90° and θ_E+90°. Along the first branch a is excluded by z (inward normal z−E=V bearing 300°, strict negative dot), along the second c is excluded by P (inward normal P−E of bearing 0°, strictly negative dot). For small punctured branches these strict exclusions persist in neighborhoods. Thus the first branch has exact {c,J} and the other exact {a,J}. Both pairs are active at X.
+
+3. If V is low, it must be exactly {b,J,c_remote}. Indeed its known b and J both have actual X classes; a short continuation of Γ_z on the exterior X side at V excludes both near V. Full robustness at z requires the complementary cover by c,I,J there. Hence c or I occurs at V, necessarily remotely from its X class (E∈c or U∈I are each farther than one from V). The two nonparallel unit witnesses X,z for b, and X,Y for J, make any such exact triple fully robust. The candidate {b,J,I_remote} would give a nondegenerate robust JI continuum near V sharing the actual J_X class with the known JI robust continuum near X but in a distinct I class. The cross-distances would all simultaneously be ≤1 (J diameter) and ≥1 (I class separation), impossible for two nondegenerate continua. Hence only remote c remains.
+
+4. In that low V case, its exterior X side near V has only remote c and its interior X side only b,J. On the Γ_X germ at V of tangent 30°, b is excluded by z (normal z−V=E, strict negative dot; θ_E>120°). On the opposite tangent 210°, J is excluded by Y (normal Y−V at 60°, strict negative dot). Closure from interior and exterior sides gives exact {c,J} and {c,b}, respectively, and both are active at X.
+
+In particular, if both endpoints are low, the four pairs oI,aJ,cJ,cb are active at X, where oI is either aI or bI. No fifth active pair is forced by this argument, and no rank above three, strictness, or transfer to a no-4–5 component has been asserted.
