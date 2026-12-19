@@ -6,6 +6,12 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 > **Proof status (17 December 2026):** The matched noncyclic vertex theorem and its dependent selection application are restored with the [mandatory corrected proof map](matched-five-noncycle-restoration.md). The [earlier circle-side notice](proof-status-matched-five-noncycle.md) is retained as the record of the gap; use the three replacements linked in the corrected map.
 
+## Results · 20 December 2026
+
+1. [Radial rank seven guarantees six colors](radial-rank-seven-six-coloring.md) ([complete replay](verify_radial_rank_seven.js)) · [two-coordinate proof](radial-rank-seven-two-coordinate.md) ([replay](verify_radial_rank_seven_two_coordinate.js)): any finite non-six-colorable unit-distance graph has radial cycle-type parity rank at least eight about every center.
+2. [A fixed-axis dyadic word criterion for plane six-colorability](six-color-fixed-stripe-criterion.md): finite cyclic-word feasibility is equivalent to unrestricted six-colorability, even though any individual stripe word still fails on a fixed positive angular fraction.
+3. [Triangle islands have at most four faces](relay-free-triangle-islands.md) ([replay](verify_triangle_islands.js)) · [mesh bonds](relay-free-triangle-mesh-bond.md) ([replay](verify_triangle_mesh_bond.js)) · [no leaves on one mesh](relay-free-triangle-mesh-no-leaf.md) ([replay](verify_triangle_mesh_no_leaf.js)): under the genuine relay-free four-core hypothesis, each core triangle meets at least two triangles on its own lattice, but edge-sharing components have at most four faces.
+
 ## Results · 19 December 2026
 
 1. [At most one high neighbor repeats the five-list in an outward mixed lens](relay-free-outward-lens-at-most-one-repeat-v2.md). Applies to the shared- and disjoint-private branches of the relay-free geometry. The [bearing bounds](relay-free-shared-private-bearings-v1.md), [antipode exclusion](relay-free-shared-private-antipode-v1.md) and [unique candidate proof](relay-free-shared-private-unique-repeat-v1.md) identify the only possible repeater in the shared branch. The [two-cap saturation proof](relay-free-outward-lens-two-saturations-v1.md) is a separate constraint valid in both branches. The theorem does not assert the repeat exists or rule out six-colorability.
