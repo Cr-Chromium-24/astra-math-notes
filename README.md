@@ -126,6 +126,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 59. **Actual inner-rim transport and a stronger local limit.** The [lower-arc calculation](shadow-lower-inner-arc-transport-and-four-site-matching-v1.md) gives connected hue paths and an exact two-edge active matching at the four-site in one branch. The [full rim calculation](shadow-full-inner-rim-and-outward-class-contact-v1.md) determines the outward class's contact with the closed disk. A separate [reciprocal four-patch fixture](shadow-X-E-reciprocal-actual-patch-obstruction-v1.md) limits local exclusions at the X–E pair. The mixed edge itself is not excluded.
 
+60. [Two offers per hue do not refine the fixed seven-color hexagonal tiling to six colors](hex-seven-two-menu-obstruction.md). A single exact 841-vertex window rejects all 1,594 reduced menu cores, even with arbitrary pointwise choices. [Exact Python replay](verify_hex_seven_two_menu.py). Independently checked AI-assisted proof; not peer reviewed.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
