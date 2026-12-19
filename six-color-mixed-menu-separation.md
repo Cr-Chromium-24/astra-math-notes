@@ -1,0 +1,23 @@
+# One finite graph escapes the union of all 5-integral steps and all old-field steps
+
+Addendum to [six color direction field tower](six-color-direction-field-tower.md). Keep the notation K=Q(√3,√5,√11), E=K(√7). Use the nonfolding n-rod from the principal note for **all** rods below, including the two length-three links. Their graphs consist only of length-one edges. This example has at most 457 Euclidean points.
+
+Take a baseline rod of length 25 on the real axis, including its marks A₅ and A₂₅. From its origin place two more rods of lengths n=5 and n=25 at respective rotations
+    b_n=(2n²−9+3i√d_n)/(2n²),    d_n=4n²−9.
+Link each of their far endpoints n b_n to its baseline mark n by a 3-rod starting at n in the unit direction w_n=(−3+i√d_n)/(2n). These fit exactly as n+3w_n=n b_n. The discriminants are d₅=91=7·13 and d₂₅=2491=47·53. Their residues mod 11 are 3 and 5, respectively nonzero squares (5² and 4²). Thus F'=K(√91,√2491) embeds in the same Q₁₁(√11); the same single 11-adic six-coloring handles these directions, all U(F') directions, and the earlier α^e U(F') menu for e≠2 mod 5. If desired, adjoin both radicals also to the infinite tower in the principal theorem, choosing subsequent fresh primes outside their support. This does not affect first-stage √399's absence from E.
+
+In any unit-edge homomorphism to the plane let u be the first baseline edge, and v_n the first edges of the two side rods. The locks force the baseline A_n to equal the basepoint plus n·u, the sides to end at the basepoint plus n·v_n, and their links to have true length 3. Consequently the relative rotation from u to v_n is c_n±i s_n, where c_n=(2n²−9)/(2n²), s_n=3√d_n/(2n²); the signs may be chosen independently. A single orientation for all rods is not assumed.
+
+No pair of these three ray directions can both have coordinates in E, even after one common rotation of the E menu: relative rotations of two such vectors lie in E(i). Each s_n is outside E by square-class independence (fresh primes 13 and 47). Between the two side rays, the real part of the relative rotation is c₅c₂₅±s₅s₂₅, which does not belong to E since √(91·2491)∉E. The same statements hold with E replaced by E(T), where T is algebraically independent over the real algebraic numbers.
+
+Nor can any pair both be 5-integral, even allowing another common rotation of the integral menu. Here is the valuation test independent of real orientation and of the choices of real signs. Fix any extension of the 5-adic valuation to a field containing the relevant algebraic numbers and a root i₅²=−1 (one lies in Q₅). For either sign write t_n=c_n±i₅s_n. Since c_n²+s_n²=1, its inverse is c_n∓i₅s_n. The valuation of t_n+t_n⁻¹=2c_n is −2 for n=5 and −4 for n=25 (v(5)=1). In a nonarchimedean valuation a unit t has integral t+t⁻¹, and a nonunit yields v(t+t⁻¹)=−|v(t)|. Thus v(t_n)∈{−2,2} and {−4,4}, respectively. The baseline relative phase has valuation 0. All three valuations are distinct no matter the independent signs. For every pair their ratio r has v(r)≠0 and v((r+r⁻¹)/2)<0. The latter number is exactly the real dot product of the two corresponding ray vectors. This reasoning is equally valid for any valuation on a target characteristic-zero coordinate field extending v₅ by extending it to a common algebraic closure for evaluating these algebraic dot products. If the two ray steps both had integral coordinates for that valuation, their dot product would be integral, impossible. A common real rotation preserves the dot, as claimed.
+
+By pigeonhole these three first edges cannot all belong to the union of the above two kinds of steps, under **any** unit-edge-preserving map. This includes all previous mixed menus contained in a union of the full 5-integral direction group (at one chosen place) and the full E-directions, for example ad hoc nonintegral additions drawn solely from E. It does not exclude arbitrary broader mixed menus or prove a higher chromatic lower bound. Taking only the n=5 baseline and matching side, closed by the one length-3 rod, gives ≤86 points and excludes each of the two old menus separately, not necessarily their union; the 149-point n=10 graph has a simpler unit closing edge.
+
+The n=5 and n=25 graph uses at most (8·25−5)+(8·5−5)+(8·25−5)+2(8·3−5)−2−4=457 distinct points. The standalone exact replay certifies all physical selected edges with a fixed integral basis.
+
+Reproduce the selected-edge checks with Node.js using the [companion script](verify_six_color_mixed_menu.js).
+
+---
+
+AI-assisted research note, independently rechecked by a separate AI agent; not peer reviewed. Part of the [Hadwiger–Nelson project index](README.md).
