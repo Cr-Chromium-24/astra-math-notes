@@ -142,6 +142,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 67. [Robust finite-direction six-colorings via torus half-periods](robust-half-periods-v1.md). An explicit periodic six-color table transfers to finite binary-admissible direction lists; one physical example covers neighborhoods of 18 axes, not all unit directions. [Exact replay](verify_robust_half_periods.py). Independently checked AI-assisted construction; not peer reviewed.
 
+68. [Five colors for a dense rotation closure of de Grey's graph](degrey-dense-rotation-closure.md). A single algebraic five-coloring handles all translations and all 5-integral rational rotations of the 1,581-vertex witness, but cannot be Lebesgue measurable; finite menus also admit robust six-color stripes. [Exact replay](verify_degrey_direction_closure.py). Independently checked AI-assisted proof; not peer reviewed.
+
 ## Results · 18 December 2026
 
 1. [Two low singles cannot flank a dual four–five edge](three-shared-dual-singles.md). In the ordinary terminal setting with T3 and R4, both common tips cannot be low singles.
