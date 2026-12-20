@@ -93,6 +93,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 52. [Exactly two low components force a six-chromatic high core](two-low-high-core-six-chromatic.md): a seven-vertex-critical planar unit-distance graph with a five-colorable high core must have at least three degree-six components, even when only marked unit edges are retained.
 
+53. [Connected off-axis rooms](stock-connected-offaxis-room.md) ([exact replay](verify_stock_connected_offaxis_room.js)): a positive-width branch joins a whole interior diamond to the periodic six-colored scaffold in each elementary cell, adding about 2.595 percentage points of colored area. Open gaps remain.
+
+54. [Deletion-resilient six-chromatic cores and local palettes](six-core-deletion-and-local-palette.md): in the exactly-two-low-component case, some rich pin pair can be deleted while the high core still needs six colors. At most 20 pins can be chosen whose closed high-neighborhood sees every hue in every proper high-core six-coloring.
+
 ## Results · 19 December 2026
 
 1. [At most one high neighbor repeats the five-list in an outward mixed lens](relay-free-outward-lens-at-most-one-repeat-v2.md). Applies to the shared- and disjoint-private branches of the relay-free geometry. The [bearing bounds](relay-free-shared-private-bearings-v1.md), [antipode exclusion](relay-free-shared-private-antipode-v1.md) and [unique candidate proof](relay-free-shared-private-unique-repeat-v1.md) identify the only possible repeater in the shared branch. The [two-cap saturation proof](relay-free-outward-lens-two-saturations-v1.md) is a separate constraint valid in both branches. The theorem does not assert the repeat exists or rule out six-colorability.
