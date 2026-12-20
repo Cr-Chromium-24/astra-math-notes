@@ -1,0 +1,25 @@
+# A four-junction local motif that survives every near-disk polygon
+
+*AI-assisted working manuscript, independently checked, not peer reviewed.*
+
+A genuine constructive escape from the cubic complementary-junction obstruction at the level of a local patch, not a complete plane coloring. The patch has two cubic source junctions with complementary triples, and two four-valent junctions at both unit-circle crossings. It works uniformly for every origin-symmetric polygonal unit ball K with (1−e)D⊂K⊂(1+e)D and 0≤e≤1/4096. The four small disks are disjoint. Every pair of points in the specified open cells, including pairs between different disks, strictly avoids K-unit distance if it has the same hue. Nothing is asserted on the surrounding plane's omitted area.
+
+Let r=1/128. Write a=(α,0), b=(0,β) for the positive radial points of ∂K on the two axes, α,β∈[1−e,1+e], and set u=0, v=a+b, y_a=a, y_b=b. The unit spheres about u and v pass through both targets. Work inside the four Euclidean open disks of radius r about these four centers. In the u disk use A₀, A₂, A₁ by the following priority:
+ * A₀ if ‖x−y_a‖_K<1;
+ * A₂ if ‖x−y_a‖_K>1 and ‖x−y_b‖_K<1;
+ * A₁ if both norms >1.
+In the v disk use precisely the same tests with B₀, B₂, B₁, a disjoint color triple. Points on relevant seams are left unassigned. At each source the two boundary pieces through the center cross transversely, as they have supports near orthogonal normals, and this priority cuts away one half of the second boundary. Hence in a neighborhood of both source centers there are exactly three open sectors and the two independent boundary germs plus one opposite continuation make a cubic junction. In Euclidean K these are genuine radius-one arcs. In polygonal K they are facets or short polylines.
+
+Partition each target disk into four open right-angle sectors centered at ±e₁, ±e₂, meaning that the dot product with the central direction exceeds the absolute dot product with its perpendicular. Let w be displacement from the target. Use the following fixed labels:
+   target         sector −e₁     +e₁      −e₂     +e₂
+   y_a            A₀             A₁       B₁      B₀
+   y_b            B₁             B₂       A₂      A₁ .
+The sectors meet at honest four-valent junctions and their hue labels alternate A,B around the point. At y_a, A₀ and A₁ do NOT share an edge even though they do share such an edge at u; similarly for the other source/target sign conflicts, explaining how the cubic sign-lock argument is escaped.
+
+Proof of exact avoidance on all open cells. Pairs within one disk have Euclidean distance <2r<1−e, so are always below K-unit. Between target disks the Euclidean distance exceeds √2(1−e)−2r>1+e, so cannot be K-unit. Source palettes differ outright. The only remaining comparison is between a source point x and a target point y+w in the same listed hue. If its target sector points toward the source along the corresponding axis, then `x` is strictly inside the unit ball centered at the unchanged y by its assigned source test. If the sector points away, `x` is strictly outside. The displacement w changes the K-norm in the same strict direction (decrease when toward, increase when away):
+
+For q=y−x or q=y+w−x, |q−(y−source)|≤2r and y−source is a signed radial axis vector. The corresponding unit Euclidean directions differ by at most 4r/(1−e) from this signed axis. Any outward supporting unit normal n at q/‖q‖_K differs from q/|q| by ≤2√e, by the supporting-distance estimate. As e≤1/4096, their combined deviation is <1/4; thus n·w has the same strict sign as the signed axis projection (absolute projection >|w|/√2 in target sector). For outward use a support form n·z/h_K(n) active at the old q=y−x as a lower bound at q+w. For inward use a support form active at q+w as a lower bound at q; the form has decreased strictly. Both prove the desired strict monotonicity, so the original same-hue norm comparison to 1 is reinforced. Every pair of open points has now been covered.
+
+One may assign proper boundary labels on this open disk union if desired, using a shared generic infinitesimal shift for a finite batch of points, then product compactness. The relevant seam sets in these polygon fixtures are finite unions of line segments and each point under discussion is in the interior of its disk; for any finite set, arbitrarily small common translations avoiding all seam sets exist, preserve all pair distances and preserve the labels of each originally open point. Thus finite satisfiability yields extension on the whole union of the four open disks. This optional step is not used for open-cell avoidance.
+
+This fixture isolates an exact, controllable way in which higher-valence curved/flat seams can defeat a cubic palette design criterion. It supplies no compatible intermediate-region labels or motif-to-motif packing. Natural next task is join or enlarge such patches, not count them as a six-color solution. The constructive ingredient is simultaneous exact circle/corner avoidance, not a discrete set of angular directions.

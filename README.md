@@ -59,6 +59,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 35. [A 217-dimensional bound in the minimum high-site case](high-anchor-dimension.md) ([integer replay](verify_high_anchor_dimension.js)): for a fixed 7-critical graph with exactly 438 vertices of degree at least seven, its planar unit-distance realization space has dimension at most 217 before quotienting by isometries.
 
+36. [Eliminating degree-six sites](degree-six-component-elimination.md) ([exact replay](verify_degree_six_component_elimination.js)) · [spare-color obstructions](high-only-spare-color-obstruction.md): with one degree-six component a finite 7-critical witness needs at least 476 vertices of degree at least seven; with two it needs at least 443. The numeric bounds use the published finite-edge theorem.
+
+37. [Complementary cubic junctions and short seams](cubic-junction-short-seams.md) · [cyclic rim exclusion](cubic-cyclic-rim.md) · [four-junction local construction](four-junction-local-construction.md): a transverse obstruction remains when unit-radius arcs are allowed in the stated cubic charts, but four-valent crossings can escape it on four open disks. No full plane tiling is obtained.
+
 ## Results · 19 December 2026
 
 1. [At most one high neighbor repeats the five-list in an outward mixed lens](relay-free-outward-lens-at-most-one-repeat-v2.md). Applies to the shared- and disjoint-private branches of the relay-free geometry. The [bearing bounds](relay-free-shared-private-bearings-v1.md), [antipode exclusion](relay-free-shared-private-antipode-v1.md) and [unique candidate proof](relay-free-shared-private-unique-repeat-v1.md) identify the only possible repeater in the shared branch. The [two-cap saturation proof](relay-free-outward-lens-two-saturations-v1.md) is a separate constraint valid in both branches. The theorem does not assert the repeat exists or rule out six-colorability.
