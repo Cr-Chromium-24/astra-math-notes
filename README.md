@@ -14,6 +14,9 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 3. [Two degree-six components force two distinct six-critical high cores](five-rings-two-low-cores.md): even for marked unit-distance graphs, a finite seven-vertex-critical graph with exactly two low components needs at least two different induced six-vertex-critical subgraphs in its high core. [Singleton and leafless cases](high-core-leafless-excluded.md), [mandatory triple exclusion](five-rings-no-mandatory-triple.md) ([replay](verify_five_rings_no_mandatory_triple.js)) and [five-site pool replay](verify_five_rings_no_five_site_pool.js).
 
+4. [Stock-only forced pair](stock-only-forced-pair.md), [all-cell stock repair](stock-all-cell-pin-escape.md), and [remaining left-seam obstruction](stock-left-seam-six-pin.md). A shape redesign admits both formerly incompatible disks in each cell of the periodic partial six-coloring; a separate open square still cannot be filled with the two prescribed left stock bodies unchanged. Exact scripts: [forced pair](verify-stock-only-forced-pair.js), [geometry repair](verify-stock-all-cell-pin-escape.js), [left seam](verify-stock-left-seam-six-pin.js).
+5. [Three high cores with a singleton](three-high-cores-singleton.md) or [a lone bridge opposite two leaves](three-high-cores-bridge-two-leaves.md). These branches of the exactly-two-degree-six-component case require at least three distinct induced six-critical subgraphs on the high vertices of a finite marked seven-vertex-critical Euclidean unit-distance graph.
+
 ## Results · 20 December 2026
 
 1. [Radial rank seven guarantees six colors](radial-rank-seven-six-coloring.md) ([complete replay](verify_radial_rank_seven.js)) · [two-coordinate proof](radial-rank-seven-two-coordinate.md) ([replay](verify_radial_rank_seven_two_coordinate.js)): any finite non-six-colorable unit-distance graph has radial cycle-type parity rank at least eight about every center.
