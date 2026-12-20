@@ -53,6 +53,12 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 32. [Closed unit-block covers with convex refinements](convex-refinement-cover.md): six hues are impossible when a locally finite convex refinement exists, in particular if each block is a finite union of compact convex sets. This does not exclude unrestricted colorings.
 
+33. [Near-unit rational certificates for non-six-colorability](near-unit-multiscale.md) · [signed spectral companion](near-unit-signed-spectrum.md): an explicit edge-length error threshold and a dyadic bound for finite marked placements would rule out plane six-colorability given an appropriate graph; no such graph is found here.
+
+34. [Measurable coloring transfer from near-Euclidean norms](norm-perturbation-transfer.md) · [single convex tile obstruction](near-disk-convex-coset.md): a convergent sequence of measurable six-colorings of near-circular norms would yield a plane six-coloring. The specified single-convex-tile coset construction cannot supply such a sequence.
+
+35. [A 217-dimensional bound in the minimum high-site case](high-anchor-dimension.md) ([integer replay](verify_high_anchor_dimension.js)): for a fixed 7-critical graph with exactly 438 vertices of degree at least seven, its planar unit-distance realization space has dimension at most 217 before quotienting by isometries.
+
 ## Results · 19 December 2026
 
 1. [At most one high neighbor repeats the five-list in an outward mixed lens](relay-free-outward-lens-at-most-one-repeat-v2.md). Applies to the shared- and disjoint-private branches of the relay-free geometry. The [bearing bounds](relay-free-shared-private-bearings-v1.md), [antipode exclusion](relay-free-shared-private-antipode-v1.md) and [unique candidate proof](relay-free-shared-private-unique-repeat-v1.md) identify the only possible repeater in the shared branch. The [two-cap saturation proof](relay-free-outward-lens-two-saturations-v1.md) is a separate constraint valid in both branches. The theorem does not assert the repeat exists or rule out six-colorability.
