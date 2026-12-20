@@ -75,6 +75,12 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 43. [Fixed central-pattern obstruction](stock-gap-pin.md) ([replay](verify_stock_gap_pin.js)) · [targeted local repair and a surviving pin](stock-pin-repair.md) ([replay](verify_stock_pin_repair.js)): the original central colors block an open disk; changing parts of three cells frees a smaller disk while preserving the synchronized compact network, but a second point is still blocked. No whole-plane extension is obtained.
 
+44. [Three disjoint pin pairs and the two-component dichotomy](three-pin-matchings.md) ([exact numerical checks](verify_two_low_wave_limits.js)): with exactly two degree-six components, a finite 7-critical planar unit-distance graph either has a six-chromatic high-site core or that core has at least 6,392 vertices and 230,109 edges.
+
+45. [Linear distortion and equality budget](wave-length-budget.md) ([exact numerical checks](verify_two_low_wave_limits.js)): the published periodic E-wave gives an explicit linear total-length criterion ensuring simultaneous six-color feasibility for near-unit edges and designated equalities. It also yields conditional bounds with multiple low components.
+
+46. [Sharp simultaneous pair selection](two-ring-pair-threshold.md) · [sharp separation ranges](two-ring-pair-separation.md) · [fixed-pin center loci](four-fixed-pin-locus.md): for two unit rings with at least three pins each and neither center among the other ring's pins, ten total pins is exactly the universal threshold for selecting independent pairs with independent union. Fixed four-versus-five pin failures have at most sixty possible opposing centers.
+
 ## Results · 19 December 2026
 
 1. [At most one high neighbor repeats the five-list in an outward mixed lens](relay-free-outward-lens-at-most-one-repeat-v2.md). Applies to the shared- and disjoint-private branches of the relay-free geometry. The [bearing bounds](relay-free-shared-private-bearings-v1.md), [antipode exclusion](relay-free-shared-private-antipode-v1.md) and [unique candidate proof](relay-free-shared-private-unique-repeat-v1.md) identify the only possible repeater in the shared branch. The [two-cap saturation proof](relay-free-outward-lens-two-saturations-v1.md) is a separate constraint valid in both branches. The theorem does not assert the repeat exists or rule out six-colorability.
