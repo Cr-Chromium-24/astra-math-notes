@@ -6,6 +6,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 > **Proof status (17 December 2026):** The matched noncyclic vertex theorem and its dependent selection application are restored with the [mandatory corrected proof map](matched-five-noncycle-restoration.md). The [earlier circle-side notice](proof-status-matched-five-noncycle.md) is retained as the record of the gap; use the three replacements linked in the corrected map.
 
+## Results · 21 December 2026
+
+1. [One remaining small-component shape and a finite algebraic interface](two-thick-small-interface.md): for three degree-six components and a five-colorable high core, when two pin covers exceed 156 the third must have selected-block word 01010, with at most 2,880 low-coordinate charts even for marked graphs. [Block restrictions](two-thick-small-blocks.md), [finite catalogue](two-thick-finite-catalogue.md), [geometric exclusions](two-thick-marked-path-exclusions.md), [rigid charts](two-thick-rigid-charts.md), [modular proof](two-thick-modular-exclusion.md), and [final two-triangle exclusion](two-thick-00110-exclusion.md); exact replays for [the six-vertex path](verify_two_thick_p6.py), [the catalogue](verify_two_thick_catalogue.js), and [the four-triangle word](verify_two_thick_modular.js).
+
 ## Results · 20 December 2026
 
 1. [Radial rank seven guarantees six colors](radial-rank-seven-six-coloring.md) ([complete replay](verify_radial_rank_seven.js)) · [two-coordinate proof](radial-rank-seven-two-coordinate.md) ([replay](verify_radial_rank_seven_two_coordinate.js)): any finite non-six-colorable unit-distance graph has radial cycle-type parity rank at least eight about every center.
