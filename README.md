@@ -45,6 +45,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 27. [Six colors on every annulus of width 21/20](unit-width-annulus.md) ([exact replay](verify_unit_width_annulus.js)): the whole closed annulus and its center admit six colors, without restrictions on the inner radius.
 28. [Mixed archimedean–local transfer](mixed-arch-split-full-transfer.md) · [two-coordinate compression obstruction](mixed-two-coordinate-compression.md): a regular mixed readout handling all exact unit shifts of one suitable field would six-color the plane; the stated two-coordinate linear compression with multiple active embeddings cannot supply such a readout.
 
+29. [Six colors on 186 parallel lines](projection-slit-186.md) ([exact replay](verify_projection_slit_186.js)): every finite non-six-colorable unit-distance graph has at least 187 distinct orthogonal projections in every direction. The same construction wraps onto at most 186 concentric circles when all positive radii are at least 10⁹.
+
 ## Results · 19 December 2026
 
 1. [At most one high neighbor repeats the five-list in an outward mixed lens](relay-free-outward-lens-at-most-one-repeat-v2.md). Applies to the shared- and disjoint-private branches of the relay-free geometry. The [bearing bounds](relay-free-shared-private-bearings-v1.md), [antipode exclusion](relay-free-shared-private-antipode-v1.md) and [unique candidate proof](relay-free-shared-private-unique-repeat-v1.md) identify the only possible repeater in the shared branch. The [two-cap saturation proof](relay-free-outward-lens-two-saturations-v1.md) is a separate constraint valid in both branches. The theorem does not assert the repeat exists or rule out six-colorability.
