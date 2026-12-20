@@ -81,6 +81,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 46. [Sharp simultaneous pair selection](two-ring-pair-threshold.md) · [sharp separation ranges](two-ring-pair-separation.md) · [fixed-pin center loci](four-fixed-pin-locus.md): for two unit rings with at least three pins each and neither center among the other ring's pins, ten total pins is exactly the universal threshold for selecting independent pairs with independent union. Fixed four-versus-five pin failures have at most sixty possible opposing centers.
 
+47. [Three low components with two spare hues](three-low-two-spares.md) · [rich-supplier refinement](three-low-rich-suppliers.md): in a finite 7-critical unit-distance graph with exactly three degree-six components, either the high-degree core needs at least five colors or it has at least 6,310 vertices of degree at least seven.
+
+48. [Exact continuous four-pin locus](four-pin-locus-continuous.md) · [anchored rich neighborhoods](anchored-rich-neighborhoods.md): for two pinned unit rings, incompatible opposing centers lie on at most two explicit circles outside a menu of at most 396 exceptions. Induced rich neighborhoods admit a finite coordinate reduction under the stated seed and incompatibility conditions.
+
 ## Results · 19 December 2026
 
 1. [At most one high neighbor repeats the five-list in an outward mixed lens](relay-free-outward-lens-at-most-one-repeat-v2.md). Applies to the shared- and disjoint-private branches of the relay-free geometry. The [bearing bounds](relay-free-shared-private-bearings-v1.md), [antipode exclusion](relay-free-shared-private-antipode-v1.md) and [unique candidate proof](relay-free-shared-private-unique-repeat-v1.md) identify the only possible repeater in the shared branch. The [two-cap saturation proof](relay-free-outward-lens-two-saturations-v1.md) is a separate constraint valid in both branches. The theorem does not assert the repeat exists or rule out six-colorability.
