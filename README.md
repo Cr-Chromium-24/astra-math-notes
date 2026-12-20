@@ -69,6 +69,12 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 40. [Paired-hue obstruction flats](paired-hue-flats.md) ([exact replay](verify_paired_hue_flats.js)): fixed high-site groupings have binary-affine obstruction sets for low components; an exact ranked set-partition calculation counts extendable high colorings in O*(2^(h+c)) time.
 
+41. [Four rainbow pins and the 1,633-high-site bound](four-pin-wave-rectangles.md) ([exact replay](verify_four_pin_wave_rectangles.js)): a finite 7-critical planar unit-distance graph whose degree-six subgraph is nonempty and connected must have at least 37,281 edges among its high sites and at least 1,633 sites of degree at least seven.
+
+42. [Doubly periodic compact brick network](compact-stock-brick.md): the connected six-colored open domain has complementary components of diameter at most √212, but leaves explicit open gaps. Dependencies: [base adapter](adjacent-source-turn.md), [one arm](adjacent-source-one-arm.md), [two arms](adjacent-source-two-arms.md), [three arms](three-stock-arms.md) and [brick gluing](stock-brick-network.md), with exact checks for the [adapter](verify_adjacent_source_turn.js), [arms](verify_adjacent_source_arms.js), [third arm](verify_three_stock_arms.js) and [palette transports](verify_stock_brick_network.js).
+
+43. [Fixed central-pattern obstruction](stock-gap-pin.md) ([replay](verify_stock_gap_pin.js)) · [targeted local repair and a surviving pin](stock-pin-repair.md) ([replay](verify_stock_pin_repair.js)): the original central colors block an open disk; changing parts of three cells frees a smaller disk while preserving the synchronized compact network, but a second point is still blocked. No whole-plane extension is obtained.
+
 ## Results · 19 December 2026
 
 1. [At most one high neighbor repeats the five-list in an outward mixed lens](relay-free-outward-lens-at-most-one-repeat-v2.md). Applies to the shared- and disjoint-private branches of the relay-free geometry. The [bearing bounds](relay-free-shared-private-bearings-v1.md), [antipode exclusion](relay-free-shared-private-antipode-v1.md) and [unique candidate proof](relay-free-shared-private-unique-repeat-v1.md) identify the only possible repeater in the shared branch. The [two-cap saturation proof](relay-free-outward-lens-two-saturations-v1.md) is a separate constraint valid in both branches. The theorem does not assert the repeat exists or rule out six-colorability.
