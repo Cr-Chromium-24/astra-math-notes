@@ -97,6 +97,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 54. [Deletion-resilient six-chromatic cores and local palettes](six-core-deletion-and-local-palette.md): in the exactly-two-low-component case, some rich pin pair can be deleted while the high core still needs six colors. At most 20 pins can be chosen whose closed high-neighborhood sees every hue in every proper high-core six-coloring.
 
+55. [Four-side room channel](stock-four-side-room-channel.md) ([exact replay](verify_stock_four_side_room_channel.js)): two proper crosscuts constrain every remaining uncolored component to diameter below 7.59. See [two portals](stock-two-portal-core-bridge.md) ([replay](verify_stock_two_portal_core_bridge.js)) and [the no-further-trim inter-room channel](stock-inter-room-channel.md) ([replay](verify_stock_inter_room_channel.js)), which gives diameter below 8.20.
+
+56. [At most four pins suffice for a local high-core palette certificate](high-core-local-triples.md): their closed high-neighborhood sees all six hues in every six-coloring. Two such certificates sharing at most two pins rule out a unique induced six-vertex-critical high core for the specified certificates.
+
 ## Results · 19 December 2026
 
 1. [At most one high neighbor repeats the five-list in an outward mixed lens](relay-free-outward-lens-at-most-one-repeat-v2.md). Applies to the shared- and disjoint-private branches of the relay-free geometry. The [bearing bounds](relay-free-shared-private-bearings-v1.md), [antipode exclusion](relay-free-shared-private-antipode-v1.md) and [unique candidate proof](relay-free-shared-private-unique-repeat-v1.md) identify the only possible repeater in the shared branch. The [two-cap saturation proof](relay-free-outward-lens-two-saturations-v1.md) is a separate constraint valid in both branches. The theorem does not assert the repeat exists or rule out six-colorability.
