@@ -85,6 +85,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 48. [Exact continuous four-pin locus](four-pin-locus-continuous.md) · [anchored rich neighborhoods](anchored-rich-neighborhoods.md): for two pinned unit rings, incompatible opposing centers lie on at most two explicit circles outside a menu of at most 396 exceptions. Induced rich neighborhoods admit a finite coordinate reduction under the stated seed and incompatibility conditions.
 
+49. [Finite coordinates for the entire low–high interface](finite-critical-interface.md) · [single odd cycles excluded](exclude-single-odd-cycle-components.md): for exactly two low components and a five-colorable high core, neither low component is a singleton or an odd cycle. In the induced case the entire low–high interface can be enumerated from a fixed suitable seed.
+
+50. [One-spare bundle hierarchy](one-spare-bundle-hierarchy.md) · [three-family small-supplier reduction](three-pin-small-supplier.md): one-spare recoloring gives ordered cover constraints for any number of low components. In the three-component case, if two pin covers exceed 156 the third is at most four and has at most 30 low vertices.
+
 ## Results · 19 December 2026
 
 1. [At most one high neighbor repeats the five-list in an outward mixed lens](relay-free-outward-lens-at-most-one-repeat-v2.md). Applies to the shared- and disjoint-private branches of the relay-free geometry. The [bearing bounds](relay-free-shared-private-bearings-v1.md), [antipode exclusion](relay-free-shared-private-antipode-v1.md) and [unique candidate proof](relay-free-shared-private-unique-repeat-v1.md) identify the only possible repeater in the shared branch. The [two-cap saturation proof](relay-free-outward-lens-two-saturations-v1.md) is a separate constraint valid in both branches. The theorem does not assert the repeat exists or rule out six-colorability.
