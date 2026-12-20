@@ -23,6 +23,9 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 8. [A terminal odd block opposite one leaf](three-high-cores-terminal-odd-one-leaf.md). This forces at least three distinct six-critical high cores when there are exactly two degree-six components. With exactly two high cores, the two components must now either both be leafless (at most 24 degree-six sites in total) or both be nontrivial two-leaf chains of bridges and internal triangles. Neither residual branch is excluded.
 
+9. [Both-leafless bound of eighteen](two-high-cores-leafless-eighteen.md). For a finite marked seven-critical unit-distance graph with exactly two leafless degree-six components and exactly two six-critical high cores, at most ten of the twelve possible rich sites are occupied and at most eighteen degree-six vertices occur in total.
+10. [A fixed-exterior obstruction inside the trapped pocket](stock-trapped-pocket-fixed-exterior.md). Six translated witnesses forbid an entire open square in the same trapped component. A specific notch permits that square to be colored while retaining the loop, but does not fill the pocket. [Exact replay](verify-stock-trapped-pocket-fixed-exterior.js).
+
 ## Results · 20 December 2026
 
 1. [Radial rank seven guarantees six colors](radial-rank-seven-six-coloring.md) ([complete replay](verify_radial_rank_seven.js)) · [two-coordinate proof](radial-rank-seven-two-coordinate.md) ([replay](verify_radial_rank_seven_two_coordinate.js)): any finite non-six-colorable unit-distance graph has radial cycle-type parity rank at least eight about every center.
