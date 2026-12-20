@@ -63,6 +63,12 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 37. [Complementary cubic junctions and short seams](cubic-junction-short-seams.md) · [cyclic rim exclusion](cubic-cyclic-rim.md) · [four-junction local construction](four-junction-local-construction.md): a transverse obstruction remains when unit-radius arcs are allowed in the stated cubic charts, but four-valent crossings can escape it on four open disks. No full plane tiling is obtained.
 
+38. [Uniform agreement away from unit distance](uniform-nonunit-agreement.md) · [weighted terminal clouds](uniform-terminal-clouds.md): if six colors suffice, then away from any fixed collar about unit distance a single proper coloring law yields uniform positive agreement, giving weighted finite obstruction criteria. No qualifying witness is found.
+
+39. [Gluing four-junction motifs across a strip](glued-four-junction-strip.md) · [filled rectangle](four-junction-filled-face.md) · [explicit quarter-row collars](glued-strip-quarter-row.md) · [fixed-core stacking obstruction](glued-strip-core-stack-obstruction.md): the prescribed motifs coexist on a strip with Euclidean width 5/(2√2), but two fixed copies cannot be joined across the stated small gaps even by freely recoloring the gap. No unrestricted width record or plane coloring is claimed.
+
+40. [Paired-hue obstruction flats](paired-hue-flats.md) ([exact replay](verify_paired_hue_flats.js)): fixed high-site groupings have binary-affine obstruction sets for low components; an exact ranked set-partition calculation counts extendable high colorings in O*(2^(h+c)) time.
+
 ## Results · 19 December 2026
 
 1. [At most one high neighbor repeats the five-list in an outward mixed lens](relay-free-outward-lens-at-most-one-repeat-v2.md). Applies to the shared- and disjoint-private branches of the relay-free geometry. The [bearing bounds](relay-free-shared-private-bearings-v1.md), [antipode exclusion](relay-free-shared-private-antipode-v1.md) and [unique candidate proof](relay-free-shared-private-unique-repeat-v1.md) identify the only possible repeater in the shared branch. The [two-cap saturation proof](relay-free-outward-lens-two-saturations-v1.md) is a separate constraint valid in both branches. The theorem does not assert the repeat exists or rule out six-colorability.
