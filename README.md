@@ -28,6 +28,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 11. [No sole odd cycle](two-high-cores-no-sole-odd.md) and [seven partial sites and terminal triangles](two-high-cores-partial-seven-terminal-triangles.md). In the both-leafless, exactly-two-high-core branch, neither component is a sole cycle; all terminal blocks are triangles and no two terminal triangles share a cut vertex. The remaining terminal counts are 2+2 or 2+3, not yet excluded here.
 
+12. [Both leafless low components force three high cores](three-high-cores-both-leafless.md). If a finite marked seven-vertex-critical unit-distance graph has exactly two degree-six components and neither has a leaf, its high induced graph contains at least three distinct induced six-vertex-critical subgraphs. This closes the both-leafless branch under the two-high-core hypothesis; the both-leafful chain branch is not addressed.
+
 ## Results · 20 December 2026
 
 1. [Radial rank seven guarantees six colors](radial-rank-seven-six-coloring.md) ([complete replay](verify_radial_rank_seven.js)) · [two-coordinate proof](radial-rank-seven-two-coordinate.md) ([replay](verify_radial_rank_seven_two_coordinate.js)): any finite non-six-colorable unit-distance graph has radial cycle-type parity rank at least eight about every center.
