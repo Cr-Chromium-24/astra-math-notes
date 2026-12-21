@@ -41,6 +41,11 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 - [Universal leaf keys never cross](three-high-cores-no-cross-leaf-keys-no-p4.md): If there are exactly two degree-six components and either is a four-vertex path, at least three high critical cores are necessary, irrespective of the opposite component.
 - [Every high pin is signed-neutral](two-high-cores-full-signed-neutrality.md): In the two-core chain residual, zero-sum block weights give zero marked neighbor-weight sum at every high vertex, including the four key vertices.
 
+### 15. Longer bridge runs and fixed flower cores
+
+- [Longer bridge runs and integral block differences](two-high-cores-long-bridge-runs-integral.md): In the two-core residual, a low chain with k ≥ 1 triangles has at least 5k + 6 low vertices.
+- [Three-flower rigidity](hex-flower-petal-rigidity.md): For this explicit hexagonal motif, keeping the shrunken petal cores prevents completion under every choice of local color permutations. [Exact replay](verify-hex-flower-petals.js).
+
 ## Results · 20 December 2026
 
 1. [Radial rank seven guarantees six colors](radial-rank-seven-six-coloring.md) ([complete replay](verify_radial_rank_seven.js)) · [two-coordinate proof](radial-rank-seven-two-coordinate.md) ([replay](verify_radial_rank_seven_two_coordinate.js)): any finite non-six-colorable unit-distance graph has radial cycle-type parity rank at least eight about every center.
