@@ -36,6 +36,11 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 - [Signed block conservation and the shortest one-triangle chain](two-high-cores-signed-chain-short-triangle.md): The signed invariant excludes a side with one triangle and exactly two bridges at each end in that branch.
 - [Two three-bridge low paths force three high critical cores](three-high-cores-two-p4-chains.md): When both degree-six components are four-vertex paths, at least three high critical cores are necessary.
 
+### 14. Single three-bridge chains and full signed neutrality
+
+- [Universal leaf keys never cross](three-high-cores-no-cross-leaf-keys-no-p4.md): If there are exactly two degree-six components and either is a four-vertex path, at least three high critical cores are necessary, irrespective of the opposite component.
+- [Every high pin is signed-neutral](two-high-cores-full-signed-neutrality.md): In the two-core chain residual, zero-sum block weights give zero marked neighbor-weight sum at every high vertex, including the four key vertices.
+
 ## Results · 20 December 2026
 
 1. [Radial rank seven guarantees six colors](radial-rank-seven-six-coloring.md) ([complete replay](verify_radial_rank_seven.js)) · [two-coordinate proof](radial-rank-seven-two-coordinate.md) ([replay](verify_radial_rank_seven_two_coordinate.js)): any finite non-six-colorable unit-distance graph has radial cycle-type parity rank at least eight about every center.
