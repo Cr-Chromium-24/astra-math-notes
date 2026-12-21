@@ -1,0 +1,48 @@
+# Signed block conservation, and exclusion of the shortest one-triangle chain
+
+Related reductions: [both leafless](three-high-cores-both-leafless.md), [mixed leafless and leaf-bearing](three-high-cores-terminal-odd-one-leaf.md), and [many leaves](three-high-cores-many-leaves.md). See also the [parity and pin constraints](two-high-cores-leafful-parity.md).
+**Theorem.** In the surviving exactly-two-high-core setting (exactly two degree-six low components, both with two leaves, each a bridge/triangle block path), retain the earlier four-key set K: each pair of same-side leaves has exactly two common marked high pins, and the two sides' pairs are disjoint. For either low component choose arbitrary real weights a_v on its lows such that the sum on every original Gallai block is zero. Then every high pin outside K has marked neighbor-weight sum zero in that component, and the total low weight is zero. For a pure bridge path this means every non-key high pin has equally many marked neighbors on the two path parities. It also **excludes a component consisting of one internal triangle and exactly two terminal bridges on each side**, regardless of the geometry of the opposite chain. We give a further short pure-path restriction and explicit local example at the end.
+
+The theorem uses the Cold-approved universal-key parity proof's structural prerequisites, not its modulo-two conclusion for the weighted step. Specifically, that proof's type-A cluster intersections show that any failed type-B comparison triple consists of three of K (indeed one of two fixed triples); an independent two-pin type-A certificate is impossible under exactly two high cores; and bad Gallai degree lists give, for each hue, a disjoint union of whole original blocks as its availability set. All incidence assertions use marked edges except explicitly geometric contacts. No numerical search is required.
+
+## 1. Signed conservation
+
+For a high pin w with nonzero marked low neighbor-weight sum, choose any opposing five-pin leaf ring B omitting w. It has at least three pins geometrically nonunit from w (its circle intersects the circle centered at w at most twice), so a geometric nonunit pair P among them exists. Compare recoloring just P to a permissibly absent hue σ with recoloring P and w to the same hue, from the same proper high coloring with w initially not σ. The leaf repeat extends the opposite component in both assignments. If the selected component remains bad, there is no repeat at any of its lows and its lists have exactly their low degrees. The total weight of the σ-bearing lows is zero in both assignments by whole-block coverage and the zero block weights. Yet the change is the removal of the marked neighbors of w and their nonzero total weight. (A neighbor already lacking σ would instead acquire a repeat and immediately extend.) Thus the comparison fails and yields the type-B triple P∪{w}. If w were not in K, some opposing leaf would omit it because their intersection is the opposing universal key pair; the failed triple would then contain a non-key, contrary to the universal cluster theorem. This proves zero marked neighbor-weight sum for all non-keys.
+
+If the total low weight L were nonzero, in a bad component under a proper six-coloring of H every hue σ must be forbidden by high pins at lows with total weight L (all available lows have total weight 0). No repeat means one σ-pin per forbidden low. Hence the high pins of hue σ have marked neighbor-weight sums totaling L, and in particular at least one is nonzero. All such pins are in K of size four, insufficient for all six hues. Thus the selected component would extend in every proper H coloring. At any opposing leaf a nonunit high pair P would then give a two-pin type-A certificate, since recoloring it to any hue absent from its open high neighborhood would extend both components. This was excluded under exactly two high cores by the audited near-core bound, giving L=0.
+
+## 2. A pure three-bridge path
+
+For the pure path a-u-v-b, weights +1,−1,+1,−1 on those lows satisfy the block test. A non-key high pin on leaf a cannot also attach to b, because the two universal own-side keys already use both geometric common unit neighbors of a,b. To have signed neighbor sum zero, it must attach to u and not v. By geometric common-neighbor codegree at most two such non-keys exist. Leaf a has five high pins and only its two own keys plus at most one opposite universal key (the two common unit neighbors of the opposite keys are already its opposite leaves). Thus a has exactly the two own keys, one opposite key, and two non-keys, the latter both attached to u. The argument for b is symmetric; the two opposite keys used by a,b must differ, or it would be a third common high pin. This does not exclude the pure three-bridge path.
+
+## 3. No one triangle with two terminal bridges on each side
+
+Write the seven lows as terminal chains a-u-v and w-x-b plus triangle v,w,t. Use weights +1,−1,+1,−1 on a,u,v,t respectively, zero elsewhere: both bridges on this end and the triangle sum to zero, as do the opposite bridges. Similarly put +1,−1,+1,−1 on b,x,w,t respectively. By signed conservation, any non-key high pin of t must attach to at least one of a,v and to at least one of b,w, to cancel its negative contribution in both rows.
+
+Such a pin cannot touch both leaves a,b, because the distinct two own universal keys already occupy all their common unit neighbors. Hence it must touch at least one of v,w. There is at most one high pin shared by v,t (triangle low w already occupies one geometric common apex), and at most one shared by w,t (the other apex already occupied by v). So t has at most two non-key high pins. It has four high pins total and at most one key from each side's universal pair (t is not a leaf), so it has exactly two non-key pins, precisely one on v,t and the other on w,t. They cannot both be the same common pin, since the two capacity slots are needed by the two distinct non-keys; in particular the one touching v must hit b and the one touching w must hit a. Let p denote t's own-side key, which is an actual pin of both a,b.
+
+Normalize t=0, v=1 and w=ω=e^{iπ/3}, reflecting if needed. The non-key high pin shared by t,v is h_L=1−ω=ω̄ (the second apex besides w). The one shared by t,w is h_R=ω−1=−h_L (second apex besides v). Unit circles about p,h_R pass through both t=0 and a, so a=p+h_R by the two-apex sum identity. Likewise b=p+h_L. Thus |a−b|=2, and a,b have only one geometric common unit neighbor, contrary to their two distinct own universal keys. The shortest one-triangle component, with only seven lows, is impossible. By the prior even terminal-run condition, an allowed one-triangle component must now have at least nine low sites.
+
+## 4. Local incidence example for both short pure paths (not a critical graph)
+
+The signed constraint and the universal-pair geometry by themselves do not exclude two three-bridge paths. Here is an exact local chart, allowing unmarked unit coincidences as in the theorem. It does NOT satisfy the entire leaf-cluster compatibility restriction or exhibit a seven-critical graph.
+
+Use complex coordinates with u=1, v=ω=e^{iπ/3}, z=3/5−(4/5)i. Pick the four key sites 0, u+v, u+z, v+z, and the four respective leaf sites u,v on the first path, z,u+v+z on the second. Attach key pins according to each unit difference u,v,z: leaves u,v share keys 0,u+v and each have one of u+z,v+z; leaves z,u+v+z share keys u+z,v+z and one of 0,u+v respectively. On the first choose the path
+
+    u → u+i → v+i → v.
+
+On the second put η=e^{iπ/6}, s=(sqrt(3)−1)/2, t₀=sqrt(1−s²), and choose
+
+    z → z+η → z+η+η(s+i t₀) → z+u+v.
+
+These are three unit bridges on each path since |v−u|=1, |s±it₀|=1 and u+v=η sqrt(3)=η(1+2s). For each low edge a-b on either path introduce its two equilateral apices a+ω(b−a), a+ω̄(b−a) as non-key high pins attached exactly to that edge's endpoints. All 24 sites (eight lows, four keys, twelve non-key pins) are distinct; for a direct exact-interval check the following are ordered real/imaginary centers rounded to three decimals in rows of lows, keys, and the apices in edge order. Each coordinate lies within 0.002 of the printed value, by 1.73205<sqrt(3)<1.73206 and 0.93060<t₀<0.93062; these bounds follow by squaring. The resulting boxes of side 0.004 are pairwise disjoint.
+
+    first lows   (1,0) (1,1) (.500,1.866) (.500,.866)
+    second lows  (.600,-.800) (1.466,-.300) (1.318,.689) (2.100,.066)
+    key sites    (0,0) (1.500,.866) (1.600,-.800) (1.100,.066)
+    first apices (.134,.500) (1.866,.500) (0,1) (1.500,1.866) (1.366,1.366) (-.366,1.366)
+    second apices (.600,.200) (1.466,-1.300) (.535,.066) (2.248,.323) (2.248,1.055) (1.169,-.300)
+
+Mark no other low incidences. Thus every leaf has five pins (three key, two non-key), every internal low has four marked pins, each same-side leaf pair has precisely its intended two common keys, and each non-key has one low neighbor of each parity. The chart deliberately has no assertion that its assigned high sites can be completed to a graph of the claimed high chromatic structure. Indeed the two non-key first-edge apices at leaf u and the two non-key first-edge apices at leaf z form a compatible four-union omitting all keys (their cross distances are visibly not one by the boxes). Hence the global compulsory compatible-choice triples are not satisfied. This makes explicit which kinds of local information alone are insufficient, without claiming a counterexample to the full residual restrictions.
+
+*AI-assisted research, independently checked; not peer-reviewed.*

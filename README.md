@@ -30,6 +30,12 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 12. [Both leafless low components force three high cores](three-high-cores-both-leafless.md). If a finite marked seven-vertex-critical unit-distance graph has exactly two degree-six components and neither has a leaf, its high induced graph contains at least three distinct induced six-vertex-critical subgraphs. This closes the both-leafless branch under the two-high-core hypothesis; the both-leafful chain branch is not addressed.
 
+### 13. The shortest low-component chains
+
+- [Even-block parity and universal pin syndromes](two-high-cores-leafful-parity.md): In the exactly-two-core branch, the odd attachment syndrome is supported on four shared pins, with constraints on the bridge-run lengths.
+- [Signed block conservation and the shortest one-triangle chain](two-high-cores-signed-chain-short-triangle.md): The signed invariant excludes a side with one triangle and exactly two bridges at each end in that branch.
+- [Two three-bridge low paths force three high critical cores](three-high-cores-two-p4-chains.md): When both degree-six components are four-vertex paths, at least three high critical cores are necessary.
+
 ## Results · 20 December 2026
 
 1. [Radial rank seven guarantees six colors](radial-rank-seven-six-coloring.md) ([complete replay](verify_radial_rank_seven.js)) · [two-coordinate proof](radial-rank-seven-two-coordinate.md) ([replay](verify_radial_rank_seven_two_coordinate.js)): any finite non-six-colorable unit-distance graph has radial cycle-type parity rank at least eight about every center.
