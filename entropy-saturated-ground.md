@@ -1,0 +1,61 @@
+# Entropy-saturated fuzzy angular ground states and robust support margins
+
+*AI-assisted working manuscript, independently cross-checked on 24 December 2026; not peer reviewed.*
+
+This is a companion to the independently reviewed angular ground-state theorem ([ground-states-mixed-support.md](ground-states-mixed-support.md)), not a solution of the plane six-color problem. We state its exact prerequisites to avoid conflating angular minimizers with arbitrary proper colorings.
+
+Let X be the space of local L² equivalence classes of measurable simplex-valued f:R²→Delta_{k−1}, with the compact metrizable local weak L² topology. Let sigma be normalized circle measure, P_i=K*f_i where K*f(x)=integral_{S¹} f(x+u) d sigma(u). A ground state is one that cannot lower oriented angular equal-color energy by a measurable simplex-valued change of bounded support. Use the previous theorem's assertions (proved there): (a) the nonempty ground set G is closed in X; bounded changes have energy difference
+    Delta(f,g)=2 sum_i integral (g_i−f_i) P_i
+                +sum_i integral (g_i−f_i) K*(g_i−f_i),
+and Delta≥0 at ground states; (b) f_i>0 implies P_i=min_j P_j almost everywhere; (c) any bounded zero-energy modification of a ground state is again one; (d) any measurable g supported pointwise in the original f (coordinatewise positive support subset almost everywhere) is again a ground state, without restricting support of the change; (e) for each i the mixed support set M_i={x:f_i(x)>0 and at least two f coordinates positive} has zero product-measure unit incidence with itself; (f) all ground states have oriented square-window energy tending uniformly in window position to the same optimal periodic badness p*_k.
+
+## 1. Entropy saturation
+
+**Theorem.** There exists a fuzzy ground state whose pointwise vector is the uniform probability on the ENTIRE set of labels of minimum angular potential:
+    I(x)={i:P_i(x)=min_j P_j(x)},
+    f_i(x)=1_{i in I(x)}/|I(x)|   for almost every x.
+Consequently for that ground state every measurable selection of a label from the complete argmin palette, not merely a subset fixed in advance, remains a ground state. Two mixed argmin palettes at unit-related points are disjoint almost everywhere in plane-position × angular measure.
+
+Proof. Fix a strictly positive, bounded, integrable weight rho(x), for example exp(−|x|²), and maximize
+    H(f)=integral rho(x) [−sum_i f_i(x) log f_i(x)] dx
+over G, with 0 log 0=0. This functional is upper semicontinuous in local weak L². Indeed on any fixed square it is concave and norm-continuous: the finite simplex entropy is bounded and uniformly continuous, strong L² convergence implies convergence in measure and hence L¹ convergence of the bounded entropy; multiplication by the bounded weight preserves it. A continuous concave functional on a convex norm-closed simplex constraint set is weakly upper semicontinuous (negative epigraph/hypograph separation by Hahn–Banach, or Mazur's lemma). Truncating outside larger squares changes H by at most (log k) times the tail integral of rho, uniformly over X. Thus H is a uniform limit of upper semicontinuous functionals. Compactness and closedness of G give a maximizer f.
+
+Partition the plane into countably many half-open squares of side less than 1/sqrt(2), each of diameter strictly less than one. In one such square B, replace f by g uniform on I(x), and retain f elsewhere. The argmin index sets are measurable (finite comparisons of measurable P_i); they are nonempty. The pointwise min condition implies the linear energy difference is zero, since both f and g have their support among minimizers almost everywhere. The quadratic term is exactly zero, since a unit pair cannot have both endpoints in B. Thus Delta=0 and g is a ground state. On that square, original f is supported on I(x), and entropy on the finite simplex over that index set has a unique maximizer, uniform on the full set (strict concavity including endpoint conventions). Hence H(g)≥H(f), with strict inequality if f differed from that uniform vector on a set of positive area: rho is strictly positive and the entropy gain is nonnegative and pointwise strictly positive there. Maximality rules this out on each square. Their countable union proves the displayed identity. Assertions (d),(e) give the other conclusions. No uniqueness, periodicity or continuous representation is asserted; null modifications preserve all integrated identities.
+
+The result strengthens the previous support-rounding theorem by ensuring that every minimizing index is simultaneously present, and the available mixture weights are from the finite set {1,1/2,...,1/k}. It is a variational statement about an entropy-maximizing representative, not a new general regularity theorem for all minimizing pure colorings.
+
+## 2. Exact worst-rounding margin at every ground state
+
+This inequality holds even before entropy saturation, with S(x)={i:f_i(x)>0} the original support. Define
+    L_a(x)=sigma{u:a in S(x+u)},
+    Q_b(x)=sigma{u:S(x+u)={b}}.
+Then, for almost every x and every a in S(x), every b≠a satisfies
+    L_a(x) ≤ Q_b(x).                                   (1)
+
+Indeed for each of the finitely many ordered pairs (a,b), choose a fixed global measurable pure rounding g^{ab}: at each x choose a if available in S(x); otherwise choose any label in S(x) other than b if possible (break residual ties by least index); otherwise choose b. This is supported in S, hence is a ground state by (d). Its classes for a,b are exactly the measurable sets {a in S} and {S={b}} respectively, up to null sets. At every almost-everywhere x with a in S(x), this rounding has actual label a. The pointwise min-potential condition applied to g^{ab} proves (1). Only finitely many ordered pairs are involved, so one conull set works for all. The proof uses no uncountable choice of rounding depending on the evaluation point.
+
+At an entropy-saturated state S=I almost everywhere; thus inequality (1) explicitly compares the worst possible angular incidence of a currently minimizing label with the least possible angular incidence of every other label under *all* admissible support roundings. It is considerably stronger than comparing only the original fractional potentials whenever the alternative has mutable neighboring incidence. For example, writing q(x)=sigma{u:|S(x+u)|=1} and noting that L_a≥Q_a, summing (1) plus Q_a gives (k−1)L_a+Q_a≤q. For x with a mixed palette, assertion (e) makes L_a=Q_a for every a in S(x) almost everywhere, so L_a≤q/k there. At a zero-energy ground state (1) is automatically satisfied with L_a=0 for active a; it does not alone contradict six-colorability.
+
+## 3. At zero badness: saturated independent cover and maximum palette cardinality
+
+If p*_k=0, at least one zero-energy field exists by the weak-compactness proof of the zero criterion (or the known ordinary-to-weak measurable transfer). We restrict entropy maximization in §1 to the compact nonempty set of fuzzy fields with zero angular energy on every bounded window. Closedness follows from the local weak L² compact-kernel argument, and every such field is a ground state. The single-cell replacement used in §1 has zero bounded-change energy, so it remains a zero-energy field: all new contributions are nonnegative and the change in the complete halo integral is zero. Consequently this restricted maximization yields an entropy-saturated ZERO-energy state. We do not assert that every nonperiodic ground state at p*=0 is globally zero; a localized defect could have zero density.
+
+For such a state set A_i={x:i in I(x)}. The positive support lower bound f_i≥1/k on A_i implies zero unit incidence of A_i with itself. They cover almost all of the plane. Zero energy also gives min_i P_i=0 almost everywhere, so
+    A_i={P_i=0}={K*1_{A_i}=0} a.e.
+The second equality holds since (1/k)1_{A_i}≤f_i≤1_{A_i} a.e; these inequalities pass through convolution almost everywhere by Fubini. Thus each hue support is saturated in the sense that almost every point outside it has strictly positive angular measure of neighbors belonging to it, and almost every point inside has zero such measure.
+
+For k≥3, no k−2 specified hue supports can overlap in positive area. One can adapt the stronger prior binary-center separation lemma (OpenAI, *The Euclidean plane is not five-colorable*, §5.3 Lemma 5.5; the exposition assumes a weak five-partition, and measurable selection plus typical-circle Fubini extends the argument to finite k), or the finite two-unit-circle obstruction in accompanying manuscript [two-unit-circles-exact-bipartite.md](two-unit-circles-exact-bipartite.md) §6. The latter only needs density-point properness, Steinhaus intersection of a positive-measure set with a small translate, and a finite odd cycle on the two circles about those translated centers. Thus |I(x)|≤k−3 almost everywhere in the zero-energy entropy maximizer, in particular ≤3 if k=6. The local three-support disk plus annular nine-sector coloring given in the companion shows this bound cannot be improved by considering only an arbitrarily small center disk and its unit neighborhood: that configuration genuinely has three possible center hues and three other annulus hues. It is not a full-plane construction.
+
+Source credit: the positive-measure overlap restriction follows from stronger existing weak angular palette separation; it is not claimed as a new lower bound for the plane. New content here is entropy saturation, the exact worst-rounding inequality, and their combination with the known zero-transfer condition and the finite geometric companion. These conditions are necessary if p*_6=0, but still do not decide whether it vanishes.
+
+## 4. A uniform high-multiplicity bound for nonzero ground-state energy
+
+Here is a quantitative consequence of robust rounding and mixed-support disjointness, rather than an assumed regularity of the interfaces. Let k≥3 and f be any ground state. Set S=support f and m(x)=min_i P_i(x). Pointwise min-potential gives sum_i f_i(x)P_i(x)=m(x), so its oriented energy with starts in a square Q is integral_Q m(x). Let A={x:|S(x)|≥k−1}. For almost every x∈A, almost every unit neighbor has singleton support: a mixed neighbor palette of size at least two would have to intersect S(x), prohibited by the mixed-support theorem. Thus all values of P_i(x) for this x equal their respective singleton-neighbor angular masses. If |S(x)|=k−1, let b be the missing label. Its angular mass is 1−(k−1)m(x). Therefore on the unit circle about x, comparing theta and theta+pi/3, both points have that same singleton label b on a set of angular measure at least 1−2(k−1)m(x) by the union bound and rotational invariance. If |S(x)|=k, all P_i(x)=m(x)=1/k, so the same lower bound is nonpositive (k≥3) and trivially holds. Let c be any measurable pure support selection, a ground state by (d). Combining both cases and ignoring only Fubini-null angular exceptional sets gives
+    1_A(x)[1−2(k−1)m(x)] ≤
+        integral 1{ c(x+u)=c(x+R u)} d sigma(u)
+for a.e. x, where R is the pi/3 rotation. The integrand compares actual unit neighbors because |Ru−u|=1.
+
+Integrate over square Q of side L. For each angle, the map y=x+u translates the x-integral, and direction Ru−u is a fixed rotation of u, so the integrated right hand side is at most the oriented energy of c for starting points in the Euclidean unit halo of Q, contained in the concentric square Q^+ of side L+2. It follows that
+    |A ∩ Q| ≤ 2(k−1) integral_Q m(x)
+                + energy_start(c,Q^+).
+By the previous uniform-window theorem (f),(d), after division by L² these terms tend, uniformly in the center of Q, to 2(k−1)p*_k and p*_k respectively. In particular the upper large-square density (uniform over all centers) of the set of points with at least k−1 available support hues is at most (2k−1)p*_k. At k=6, using the known published complete-wave upper p*_6≤4.077146893978·10^(-6), it is at most 4.485×10^(-5). This numerical corollary is conditional on the reviewed p* upper and applies to high multiplicity in ANY fuzzy ground state, not to the density of five-label boundary vertices of arbitrary maps, nor to the existence of a zero-energy plane coloring. Lower multiplicities remain unbounded by this argument.
