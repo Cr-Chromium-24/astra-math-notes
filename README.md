@@ -6,6 +6,14 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 > **Proof status (17 December 2026):** The matched noncyclic vertex theorem and its dependent selection application are restored with the [mandatory corrected proof map](matched-five-noncycle-restoration.md). The [earlier circle-side notice](proof-status-matched-five-noncycle.md) is retained as the record of the gap; use the three replacements linked in the corrected map.
 
+## Results · 25 December 2026
+
+1. **[Two-sided weighted-grid angular-energy certificates](weighted-grid-energy-cert.md).** The periodic measurable probabilistic infimum satisfies a uniform explicit bracket using finite weighted max-k-cut, with lower error 5√h and square-periodization upper error 4/(πL)−1/(πL²). This makes the infimum a computable real, not a decision procedure for zero; no numerical solution for k=6. Includes adaptive dyadic penalties and [exact rational-weight replay](verify-grid-energy-cert.js).
+
+2. **[Unconditional three- and four-core palette packing](ring-deficits-three-four-core-packing.md).** Gallai ring deficits bound physical failed triples by 18 for exactly three induced six-critical cores, and by 12,672 for exactly four cores. The [general geometric sunflower alternative](sunflower-geometric-nucleus.md) forces a near-two-circle core if the certificate family is sufficiently large (with explicit size caps 78 or 93 for t=5). These are structural conditions, not exclusion of all seven-color witnesses.
+
+3. **[Coarse hexagon labels cannot be refined into six colors](coarse-hex-bipartite.md).** For open regular hexagon tiles of circumradius 2/5 through 1/2, assigning each tile one of three disjoint two-hue palettes cannot produce a proper coloring, even with arbitrary pointwise refinement, without measurability or periodicity. [Exact contact-port replay](verify-coarse-hex-bipartite.js). This does not exclude other coarse partitions or unrestricted six-colorings.
+
 ## Results · 24 December 2026
 
 1. **[Three high critical cores for every exactly-two-low-component witness](three-high-cores-both-leafful-final.md).** A finite marked seven-vertex-critical Euclidean unit-distance graph whose degree-six subgraph has exactly two connected components must contain at least three distinct induced six-vertex-critical subgraphs in its high graph. The remaining both-leafful branch is now excluded for two high cores, with no bound on the chain length. Supporting proofs: [geometric cross-unit key edge exclusion](two-high-cores-no-cross-unit-leaf-keys.md) ([exact replay](verify-cross-unit-leaf-keys.js)) and [independent keys and mixed mandatory triples](two-high-cores-independent-keys-mixed-triples.md). This strengthens the December 21 two-core lower bound but does not resolve six-colorability of the plane.
