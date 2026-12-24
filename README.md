@@ -6,6 +6,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 > **Proof status (17 December 2026):** The matched noncyclic vertex theorem and its dependent selection application are restored with the [mandatory corrected proof map](matched-five-noncycle-restoration.md). The [earlier circle-side notice](proof-status-matched-five-noncycle.md) is retained as the record of the gap; use the three replacements linked in the corrected map.
 
+## Results · 24 December 2026
+
+1. **[Three high critical cores for every exactly-two-low-component witness](three-high-cores-both-leafful-final.md).** A finite marked seven-vertex-critical Euclidean unit-distance graph whose degree-six subgraph has exactly two connected components must contain at least three distinct induced six-vertex-critical subgraphs in its high graph. The remaining both-leafful branch is now excluded for two high cores, with no bound on the chain length. Supporting proofs: [geometric cross-unit key edge exclusion](two-high-cores-no-cross-unit-leaf-keys.md) ([exact replay](verify-cross-unit-leaf-keys.js)) and [independent keys and mixed mandatory triples](two-high-cores-independent-keys-mixed-triples.md). This strengthens the December 21 two-core lower bound but does not resolve six-colorability of the plane.
+
 ## Results · 21 December 2026
 
 1. [One remaining small-component shape and a finite algebraic interface](two-thick-small-interface.md): for three degree-six components and a five-colorable high core, when two pin covers exceed 156 the third must have selected-block word 01010, with at most 2,880 low-coordinate charts even for marked graphs. [Block restrictions](two-thick-small-blocks.md), [finite catalogue](two-thick-finite-catalogue.md), [geometric exclusions](two-thick-marked-path-exclusions.md), [rigid charts](two-thick-rigid-charts.md), [modular proof](two-thick-modular-exclusion.md), and [final two-triangle exclusion](two-thick-00110-exclusion.md); exact replays for [the six-vertex path](verify_two_thick_p6.py), [the catalogue](verify_two_thick_catalogue.js), and [the four-triangle word](verify_two_thick_modular.js).
