@@ -1,0 +1,63 @@
+# Extreme exact-five repeated-cusp sites have a simple five-plus unit witness
+
+AI-assisted working manuscript, independently cross-checked on 25 December 2026; not peer reviewed. This is a new incidence consequence of the exact-five repeated angular shape theorem; restricted to its strict extreme equal-width branch. The middle-width branch is handled separately in the companion all-simple-witness theorem. No arbitrary high-site or plane exclusion.
+
+## 1. Setting and theorem
+
+Use the joint normalized degree/balanced map hypotheses of 'exact5-repeated-tangent-shapes.md', including the double-FAR witness preparation for repeated hues. The source p is exact five, with repeated hue H and four singly occurring positive sectors in cyclic order 0,1,2,3. Choose limiting cusp rays at angles 0 and 180°, so the four sector widths are a,180°−a,b,180°−b. In the extreme branch the previous theorem gives a=b, either 0<a<60° or 120°<a<180°. The missing hue is M.
+
+**Claim.** At least one of p's two antipodal repeated-hue witness points is adjacent along S(p,1) to BALANCED arcs on BOTH punctured half-arcs. Those two balanced arcs have the distinct source pairs {0,2} and {1,3}, so the witness support contains all five hues of L(p) (including H by double-FAR prep). It is full or exact-five. Moreover it is SIMPLE (six distinct sectors if full; five distinct sectors if exact-five), not another repeated-cusp exact-five site. In particular every extreme repeated exact-five site has a unit neighbor in the simple five-plus class.
+
+We use the previous checked full no-repeat theorem ('full-no-repeated-cusp.md') and, for the precise degree-five repeat shape/witness axis at any exact-five repeated neighbor, the previous exact-five shape theorem plus double-FAR prep.
+
+## 2. Six-angle transition at the cusp-normal phase
+
+Take the physical unit-rim angles of q_j to be alpha+90°+60°j. Their NEAR direction semicircles at p have lower tangent rays alpha+60°j. At alpha=0 the repeated-hue witness points are q_0,q_3. The source sectors in angle coordinates are
+             [0,a], [a,180], [180,180+a], [180+a,360].
+At generic alpha immediately on either side of zero, the available singles near q_j and far q_j are determined by containment of the whole sector in the respective open semicircle (endpoints generic), as in the previous exact chart theorem. One may take integer representative (a,alpha)=(30°,±1°) for the entire first strict extreme interval, and (150°,±1°) for the other: for every a in its specified open interval, use a sufficiently small positive/negative phase near zero so the order of sector boundaries relative to the six equally spaced tangent rays is exactly the same as for those representatives. The exact phase zero comparisons use closed semicircle containment and likewise have the same order type for the whole interval. No claim is made that all metric features at those representative angles are identical; only these categorical angle-containment tests are used.
+
+At each side phase the possible ordered rim palettes are singleton M or a pair (inside near h,outside far k) of distinct single hues; adjacent palette sets are disjoint. These constraints are already justified in the preceding shape theorem. The first extreme case has two allowed LEFT orbit states (0303 chart) and six allowed RIGHT states (1212 or cyclic rotation, with our fixed position indexing); the second case has six left and two right. Thus there are 12 candidate transitions in each case, without assuming the two sides' global phase continuity beyond their actual limiting half-arc labels. Other angular breakpoints can be avoided by taking sufficiently small nonzero phases.
+
+We now give a necessary local transition coverage test at every q_i of the exact six-angle orbit alpha=0.
+
+## 3. Exact strict sign-cell conditions at a transition
+
+Let L_i,R_i denote the two ordered palettes on the short clockwise-before and counterclockwise-after rim half-arcs at q_i. Each actual adjoining connected hue region on a sufficiently short half-arc is fixed, by semialgebraicity/local finiteness. The possible support hues at q_i are M and the source singles satisfying the closed limiting near/far half-plane inclusion at the exact angle. All four singles have strictly positive widths, so each can be eligible on at most one sign (or neither). Add H only at i=0,3, eligible FAR relative p by the double-FAR witness condition. These are upper bounds on actual available hues, allowing extra unobserved sectors; an impossible coverage with this superset is a valid obstruction.
+
+For a source hue present in either half-arc palette as its inside/outside label, its sign relative p is respectively NEAR/FAR. This must agree with the closed semicircle test; any contrary or inconsistent left/right sign is impossible. M is not supported at p, so has no imposed sign relative p.
+
+The two other centers x=q_(i−1) and z=q_(i+1) are also unit-separated from q_i. If the same hue occurs on both q_i's before half-arc and x's after half-arc, their angular gaps on S(p) are slightly less than 60°, thus there exist strict distance<1 pairs of actual same-hue points by approximation of the rim half-arcs. The connected product and fixed sign uniqueness then force that hue's incident regions at q_i to have NEAR sign relative x. If it occurs on q_i's after and x's before half-arcs, the sign is FAR (angular separation slightly greater than60°). For z the corresponding signs are reversed: before at q_i and after at z give FAR, after and before give NEAR. Any conflicting forced signs are impossible. If a sign is not forced by these comparisons leave it unconstrained, even if there could be additional actual support at the neighbor; this is a conservative relaxation.
+
+The three unit circles centered at p,x,z cross near q_i in six strict angular sign cells. In order of the signs relative (p,x,z), the six patterns are precisely
+                 (F,F,F), (F,F,N), (N,F,N),
+                 (N,N,N), (N,N,F), (F,N,F).
+For a direct check place q_i=(1,0) and p=(0,0), x=(1/2,−sqrt(3)/2), z=(1/2,sqrt(3)/2). From q_i the rays to p,x,z have angles 180°,240°,120°. Take small displacements with angles 0°,60°,120°,180°,240°,300° respectively. Their corresponding dot products with these center directions have the listed NEAR/FAR signs (negative = FAR), all nonzero. For sufficiently small positive radius the linear term of each distance identity dominates its quadratic term, giving actual open regions with those six patterns. Hence all six patterns must be covered by some supported hue whose previously imposed signs agree with that pattern, by density and finite incident-region neighborhoods. No inference beyond this necessary coverage is made; in particular no assumption that one hue can actually realize several disconnected sectors is imposed by the test.
+
+The actual connected-region sign comparisons above are sound even at an exceptional transition q_i with additional sectors or cusps: each chosen open hue half-arc neighborhood approaches q_i, the common hue support at the neighbor is determined likewise, and the fixed sign lemma applies to all incident regions of that hue. There is no use of a boundary hue assignment.
+
+## 4. Exact replay and mandatory B/B witness
+
+The accompanying script 'verify-exact5-extreme-witness.js' computes angle containment in integer degrees for the two order-type representatives described in Section2, enumerates all six-slot left and right ordered palettes, and applies exactly Section3's six strict sign-cell coverage conditions at all six sites.
+
+For each extreme interval there are exactly 12 candidate transitions and four survivors. The statuses of the two witness positions are counted by the number of B half-arc palettes (0=M/M, 1=B/M or M/B, 2=B/B). For a=30° representative, the four surviving status pairs (in the verifier's enumeration order) are (0,2),(1,2),(2,0),(2,1). For a=150° they are (0,2),(2,0),(2,1),(1,2). Thus every surviving transition forces at least one of q_0,q_3 B/B. The enumeration asserts all counts and records the full exact state sequences. It uses small integer ray-order comparisons, finite permutations of options, no floating geometry, solver or inferred continuous phase realization. The representatives do NOT imply angular feasibility of any survivor elsewhere around the rim.
+
+At q_0, whose lower near tangent at phase zero is angle0, immediately before phase zero the only eligible balanced pair is (0,2) (near sector 0, far sector 2), and immediately after it is (1,3). Indeed sector widths are all positive, and the tangent lines slide infinitesimally across the two opposite cusp endpoints; the two sectors ending at those endpoints change between being wholly within one semicircle or cut by the tangent line. At q_3 the pairs are reversed, (2,0) before and (3,1) after. Thus a B/B witness has four distinct source single hues in its closure support, two different INSIDE and two different OUTSIDE labels. The repeated hue H is supported at that witness by the standing double-FAR preparation. So L(q) contains all five hues of L(p). In particular a five-plus unit neighbor is forced, not just an additional low rim point.
+
+## 5. Why this witness is simple
+
+If q is full, the previous full-no-repeat theorem ensures it has six distinct local sectors (which may include zero-opening single sectors); no assumption of positive openings at full q is used.
+
+Suppose q is exact-five. Its palette is exactly L(p). If q were repeated, its joint normalized profile has one repeated hue J in two antipodal zero-opening cusp sectors, and (by the preceding exact-five shape theorem) four single sectors all of positive opening, two in each limiting semicircle delimited by J's two tangent rays. Since p supports ALL of q's hues, p supports J and is at unit distance, so p lies on q's normal axis perpendicular to those cusp rays by the repeated hue directional restriction. The double-FAR prep at q gives J FAR relative to p.
+
+At q relative to S(p,1), the four positive sectors therefore have precisely two NEAR (their limiting directions are on the half-plane toward p) and two FAR (opposite half-plane), and both J cusps FAR. These signs follow from the limiting necessary condition, since each positive sector has a strict interior direction on its designated half-plane and p shares that hue. All actual near q hue regions have these strict signs by finite incident-region neighborhoods.
+
+On a sufficiently small centered circle about q, its six actual local sector intervals occur in the order of two consecutive NEAR sectors between the two actual FAR cusp intervals of J, and the two positive FAR sectors on the other side. The whole strict interval inside B(p,1) consists exactly of the two NEAR sectors, because EVERY local hue sign is now fixed (p supports every hue) and both near and far are covered by the six sector intervals except the finite boundary points. Consequently the two intersections of the small circle with S(p,1) are the transitions between the NEAR group and the two FAR J cusp intervals at its two ends. Each outgoing half-arc of S(p,1) from q thus has hue J on its OUTSIDE adjoining side, on a sufficiently short punctured portion. This uses the actual sector order at positive small radius, not merely limiting directions or straight cusp rays. Equivalently each of the two near-to-far interface germs necessarily lies on S(p) by their strict signs, and its immediate far label is J.
+
+This contradicts Section4's B/B witness whose two actual OUTSIDE half-arc labels are distinct (2 and 3, or 0 and 1 at the opposite witness). So q cannot be exact-five repeated. Together with the normalized degree shape, q is a simple exact-five vertex.
+
+## 6. Limits
+
+The incidence theorem applies only to the strict extreme profile a=b in (0°,60°) or (120°,180°), not their boundary values or the middle [60°,120°] branch. It is valid with arbitrary source and witness curved inner boundaries subject to the stated regular finite-incidence geometry. The surviving six-angle transition assignments are necessary conditions, not actual continuous rim realizations or locally complete map patterns. The conclusion is a unit neighbor in the simple five-plus class; we do not eliminate these extreme sites, force such sites to exist, or solve the high-support regular-map branch.
+
+
+**Related work.** The map-contact and unit-rim techniques build on Georgy Sokolov and Vsevolod Voronov, *On the chromatic number of the plane for map-type colorings*, [arXiv:2502.01958](https://arxiv.org/abs/2502.01958), DOI 10.1016/j.disc.2026.115321. The present conclusions have only their stated regular-map scope.
