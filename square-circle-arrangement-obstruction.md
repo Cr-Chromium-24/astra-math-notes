@@ -1,0 +1,57 @@
+# Finite six-color obstruction for the square lattice unit-circle arrangement cells
+
+AI-assisted working manuscript, independently cross-checked on 25 December 2026; not peer reviewed.
+
+This is a concrete obstruction to a natural GLOBAL curved-cell construction, not to general six-colorings. Let A be the arrangement of *all* unit circumferences centered at points of the integer square lattice Z². There is no way to color each connected open cell of R² minus A monochromatically with six hues such that the open-region coloring is proper for unit distances. This excludes arbitrary aperiodic choices of hues on the arrangement cells, not merely periodic phase permutations. A finite set of 29 of its actual open cells (contained in a 3×3 patch of square indices; the edge cells can cross the patch's square boundaries) already forces more than six hues. The exact checker finds 208 compulsory cell-adjacencies using strictly interior rational witnesses and exhausts six-color assignments. No assertion is made when additional boundary cuts subdivide these cells, when the lattice is deformed/replaced, or when color classes are arbitrary inside cells.
+
+The motivation was the exact cusp-row construction (six-hue closure at its integer row centers). In any proper open-region coloring, if a point belongs to closures of all six hue classes, its entire unit circle must be outside all open hue regions: a same-hue unit contact between an interior point and a closure point is impossible. If one imagines every integer-square lattice site to be such a six-hue closure center, all arrangement circles are forced into the singular set. A particularly natural proposed global construction is then to use those circles as the entire boundary system. The theorem rules out that proposal even with completely free choices of which cell has which hue. It says such a construction would need additional cuts or other structural changes. It does NOT show that all six-hue centers on a square lattice are impossible when additional cuts are allowed.
+
+## A. Actual arrangement cells and their connectedness
+
+The family of circles is locally finite because centers are a discrete lattice and every circle has radius one. A point off the circles has a locally constant finite membership set L(z)={integer centers at distance <1 from z}. We describe all connected open cells of the arrangement by their membership sets. First consider the open square Q=(0,1)² and label its corners in cyclic order
+                   c0=(0,0), c1=(1,0), c2=(1,1), c3=(0,1).
+No other lattice center is at distance <1 from any point inside this square (one coordinate difference is strictly greater than one). Every such interior point lies within at least one disk of each pair of opposite corners. Indeed if x+y≤1 then x²+y²<(x+y)²≤1, while if x+y≥1 the point is similarly within the disk of c2; for the other opposite pair use reflection in a vertical side. Thus an off-circle point has either two, three or four disk memberships, and in the two-member case the two corners are adjacent.
+
+The seven translation types of ACTUAL open cells are as follows. Index a cell by (i,j,t) with integer i,j and t∈{0,...,6}; translate the indicated base cell by (i,j).
+
+- t=0,1,2,3: the triple-disk corner cell in Q missing corner c_(t+2 mod 4). For t=0 it is the region inside disks c0,c1,c3 and outside the closed disk c2. It is connected: if z=(x,y) is in it, scaling towards c0 by any factor λ∈(0,1] preserves membership. For disks at c1,c3 this follows by convexity, since c0 is on their boundaries and z is strictly interior (any λ>0); for c0 it is immediate. As x,y∈(0,1), scaling down increases each coordinate distance to c2, so the outside condition stays strict. Any two rays from c0 with directions in (0,π/2) can be connected by a sufficiently small centered circular arc of positive radius within this corner cell; the compact angular interval between their directions gives uniform strict small-radius membership of c1,c3 (e.g. r<2cosθ, r<2sinθ), and c2 stays outside for small r. Scaling along the two rays and connecting thus proves path-connectedness. The rotated cases are the same. Conversely membership in these three disks confines the region to the indicated open square: in the t=0 case membership of c1 implies x>0, c3 implies y>0, and c0 implies x,y<1. Outside every other lattice disk is then automatic; the description is exact.
+
+- t=4: the intersection of the four open unit disks centered at c0,c1,c2,c3. It is nonempty and convex (hence connected) and confined to Q by the intersection of their horizontal and vertical coordinate bounds. Its membership set is exactly the four corners.
+
+- t=5: the horizontal lens/sliver cell with membership exactly the two centers (0,0),(1,0). It crosses the bottom edge of Q and is
+                 0<x<1,   |y| < f(min(x,1−x)),
+        where f(u)=1−sqrt(1−u²).
+  To check this, being inside the two disks forces 0<x<1 and |y|<1. In y≥0, the strict exclusion of both above-row centers (0,1),(1,1) gives respectively y<f(x), y<f(1−x) by solving their squared-distance inequalities; in y<0 the reflected below-row centers give the identical |y| bound. Conversely f(min(x,1−x))<min(x,1−x) for x∈(0,1) implies the two required disk memberships strictly, and the four immediately above/below-row exclusions hold by the displayed bound (farther lattice centers cannot come within one). It is connected via the y=0 line segment and its nonempty vertical intervals over 0<x<1. No boundary circle lies along that segment; only its lattice endpoints are on unit circles.
+
+- t=6: the corresponding vertical lens between (0,0),(0,1), by exchanging x and y.
+
+The other adjacent-pair two-member regions in Q are the translated lens cells on its other sides, crossing the corresponding square side. Integer grid sides between lattice vertices lie inside the appropriate lenses, and lattice vertices themselves are on some of the unit circles. This verifies the description of the entire arrangement, though only the seven connected cells listed and their translates are needed below.
+
+For maximality of these cells, note that the finite membership set is locally constant on the complement of all circles and hence constant on any connected component. Each listed membership region was proved to be a single nonempty connected open set, confined to the indicated square or adjacent-edge lens, with no other disk memberships possible and no residual boundary circles inside. It is thus the actual component of the arrangement, not merely a sampled patch or a possibly disconnected union of pieces.
+
+## B. Compulsory adjacency and the finite list
+
+For two connected open cells U,V, if there are two (not necessarily common-endpoint) point pairs from U×V whose distances are respectively less than and greater than one, then U×V, being connected, has a continuous distance image containing one. Thus there exists an actual unit pair across the cells, which cannot have the same monochromatic hue in a proper coloring. This inference uses connectedness of the REAL regions proved in A, not an approximate intersection of bounding boxes.
+
+Here are the 29 selected distinct cells, in the specified order (i,j,t):
+
+[[0,0,2],[0,1,0],[0,1,1],[0,1,2],[0,1,3],[0,1,4],[0,2,1],[0,2,5],[1,0,0],[1,0,1],[1,0,2],[1,0,3],[1,0,4],[1,1,0],[1,1,1],[1,1,2],[1,1,3],[1,1,4],[1,1,5],[1,1,6],[1,2,1],[1,2,3],[1,2,4],[2,0,3],[2,0,6],[2,1,1],[2,1,3],[2,1,4],[2,1,6]]
+
+Run the companion verify-square-circle-arrangement-obstruction.js. It uses the exact rational grid with scale U=96. In the open square, sample rational points (x/U,y/U) with x,y odd integers 1,…,95 and discard any point on a circle. Integer squared-distance comparisons with U² determine membership of the four corner disks. The resulting rational sample counts are 296 for each corner type, 720 for the central type, and 200 for each edge-lens type (reflect the corresponding half-lens across the shared square side). The script also independently checks each selected sample's actual full lattice membership and strict boundary exclusions with BigInt integer arithmetic over all centers in [-2,2]²: beyond this finite box a coordinate difference is strictly greater than U, since all sample local coordinates lie between −U and U. It explicitly compares the actual disk set against the expected exact set for that type. Thus every rational sample is strictly inside the claimed genuine cell.
+
+For each unordered pair of the 29 selected cells, the script checks differences between their two sets of rational sample points after the specified integer translations. Integer squared distances are exact ordinary JS Numbers in the search (absolute coordinates/differences are far below 1000 in these scale units, so their squared sums fall well below 2^53); the two witness distances of every resulting edge are also recomputed with BigInt. It adds an edge ONLY when it finds both a strict integer squared distance <96² and a strict integer squared distance >96². These are genuine compelled adjacencies by the connected-product argument. No bounding-box test, rounded near-unit distance, or false abstract composition is used. The script does not need to find every possible actual cell conflict, since adding more actual edges can never restore six-colorability.
+
+Replay yields:
+  samples = [296,296,296,296,720,200,200],
+  selected cells = 29,
+  certified edges = 208.
+
+It then solves the finite 29-vertex graph by exhaustive backtracking over six hues. At each step choose an uncolored vertex of maximum color saturation, breaking ties by uncolored-neighbor degree and stable index; compute available hues directly from currently assigned neighboring hues. If any uncolored vertex has zero available hues, backtrack. Try all available hues at the chosen vertex, and restore its assignment on failure. Only the first selected vertex's hue is fixed to hue zero, which is without loss of generality by a global permutation of the six names. No timeout, branch cutoff, stochastic search, heuristic unsatisfiability assumption or numerical tolerance is used in this part. The check terminates with:
+  recursive nodes = 51447,
+  maximum depth = 25,
+  sixColorable = false.
+A six-coloring of the arrangement would color these 29 cells, respecting every certified edge, giving a contradiction.
+
+## C. Implication and scope
+
+This is a finite cell-conflict obstruction over genuinely curved unit-circle arrangement cells. It is not a finite seven-chromatic *point* unit-distance graph in the Euclidean plane: edges of the cell graph are realized by potentially different point pairs in the same connected cells, and the implication only applies when every cell interior receives a single hue. Consequently it does not bypass the unrestricted Hadwiger–Nelson problem. It does show that the square lattice of six-hue centers cannot be completed simply by labeling the open cells of their forced unit-circle arrangement: at least one cell among the explicitly listed 29 would require an extra internal cut or a nonmonochromatic assignment, assuming all these circles remain boundaries. Additional arbitrary curves inside such cells, or a different lattice or spacing, are not tested by this certificate.
