@@ -1,0 +1,4 @@
+// BigInt rational verification of the sharp archimedean threshold tables.
+const Q=(n,d=1n)=>[BigInt(n),BigInt(d)], add=(a,b)=>Q(a[0]*b[1]+b[0]*a[1],a[1]*b[1]), sub=(a,b)=>Q(a[0]*b[1]-b[0]*a[1],a[1]*b[1]), mul=(a,b)=>Q(a[0]*b[0],a[1]*b[1]), div=(a,b)=>Q(a[0]*b[1],a[1]*b[0]), cmp=(a,b)=>{let c=a[0]*b[1]-b[0]*a[1];return c>0n?1:c<0n?-1:0},pow=(a,n)=>Q(a[0]**BigInt(n),a[1]**BigInt(n)),one=Q(1);
+for(let [m,n,r,s] of [[1,1,21,10],[1,2,7,4],[2,2,8,5],[2,3,17,12]]){let R=Q(r,s),inv=Q(s,r),u=pow(inv,2*m),v=pow(inv,2*n),uv=mul(u,v),ep=add(uv,div(pow(add(u,v),2),mul(sub(one,u),sub(one,v)))),low=sub(one,ep),loF=add(inv,mul(R,uv)),hi=add(one,ep),hiF=sub(R,mul(inv,uv));if(cmp(low,loF)<=0||cmp(hi,hiF)>=0)throw Error("failed complex bound");console.log("complex PASS",m,n,r,s)}
+for(let [m,r,s] of [[1,3,2],[2,9,7],[3,6,5]]){let R=Q(r,s),u=pow(Q(s,r),2*m);if(cmp(add(one,div(pow(u,2),sub(one,u))),R)>=0)throw Error("failed real bound");console.log("real PASS",m,r,s)}
