@@ -1,0 +1,12 @@
+const fs=require("node:fs"),path=require("node:path"),zlib=require("node:zlib");
+const dir=__dirname;
+const data=JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(dir,"plane6-i234-endpoint128-proof.json.gz"))).toString("utf8"));
+const decode=new Function(fs.readFileSync(path.join(dir,"plane6-i234-endpoint128-codec.js"),"utf8")+"\nreturn decodePhase;")();
+const check=new Function(fs.readFileSync(path.join(dir,"plane6-i234-endpoint128-exact.js"),"utf8").replace("maxN=32768","maxN=1000000")+"\nconstants(234);return replayPhase;")();
+if(data.mask!==128||data.kind!==1)throw Error("unexpected panel");
+const expectedLo=[577350269189,777861913430,1000000000000,1461902200081,1732050807568],expectedHi=[777861913431,1000000000000,1229296667788,1777861913431,2000000000000];
+if(JSON.stringify(data.lo)!==JSON.stringify(expectedLo)||JSON.stringify(data.hi)!==JSON.stringify(expectedHi))throw Error("unexpected initial bounds");
+const tree=decode(data.packed.b64,data.packed.dict),r=check(tree,data.lo,data.hi,128,1);
+const q={nodes:r.nodes,leaves:r.leaves,empty:r.empty,frontier:r.frontier.length,depth:r.deep,maxN:r.maxNSeen,elapsed:r.elapsed};
+if(q.frontier!==0||q.nodes!==622511||q.leaves!==254314||q.empty!==56942)throw Error(JSON.stringify(q));
+console.log(JSON.stringify({PASS:true,...q}));

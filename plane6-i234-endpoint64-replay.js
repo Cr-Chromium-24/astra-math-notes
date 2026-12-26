@@ -1,0 +1,9 @@
+const fs=require("node:fs"),path=require("node:path"),zlib=require("node:zlib");
+const read=n=>fs.readFileSync(path.join(__dirname,n));
+const data=JSON.parse(zlib.gunzipSync(read("plane6-i234-endpoint64-proof.json.gz")));
+const decode=new Function(read("plane6-i234-endpoint64-codec.js").toString("utf8")+"\nreturn decodePhase;")();
+const check=new Function(read("plane6-i234-endpoint64-exact.js").toString("utf8")+"\nconstants(234);return replayPhase;")();
+const lo=[577350269189,777861913430,1000000000000,1461902200081,1732050807568],hi=[777861913431,1000000000000,1229296667788,1777861913431,2000000000000];
+let r=check(decode(data.b64,data.dict),lo,hi,64,1);
+let q=[r.nodes,r.leaves,r.empty,r.deep,r.maxNSeen,r.frontier.length];if(JSON.stringify(q)!==JSON.stringify([225627,53468,59346,46,512,0]))throw Error(JSON.stringify(q));
+console.log(JSON.stringify({PASS:true,nodes:r.nodes,leaves:r.leaves,empty:r.empty,depth:r.deep,maxWinding:r.maxNSeen,frontier:r.frontier.length,elapsed:r.elapsed}));
