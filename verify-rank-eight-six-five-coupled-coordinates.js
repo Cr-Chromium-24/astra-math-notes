@@ -1,0 +1,357 @@
+// Exact rank-eight shortest-six radial systems: q=5 exclusion.
+// Standalone binary JS checker; no approximate geometry or solver answers.
+'use strict';
+
+const enc=(a,b)=>64*Math.min(a,b)+Math.max(a,b), xy=e=>[e>>6,e%64], seq=n=>Array.from({length:n},(_,i)=>i);
+const distinct=a=>[...new Set(a)];
+const ekey=a=>a.slice().sort((x,y)=>x-y).join(',');
+function graph(E,F=[]){
+ let vs=distinct(E.concat(F).flatMap(xy)).sort((a,b)=>a-b), D=new Map(vs.map((v,i)=>[v,i])), n=vs.length, W=seq(n).map(()=>Array(n).fill(0));
+ for(let [arr,c] of [[E,1],[F,2]])for(let e of arr){let [a,b]=xy(e);let i=D.get(a),j=D.get(b);if(W[i][j])throw Error('duplicate');W[i][j]=W[j][i]=c;}
+ return W;
+}
+function comps(W){
+ let seen=new Set(),ret=[];for(let v=0;v<W.length;v++)if(!seen.has(v)){let V=[v];seen.add(v);for(let i=0;i<V.length;i++)for(let j=0;j<W.length;j++)if(W[V[i]][j]&&!seen.has(j)){V.push(j);seen.add(j)}ret.push(V.map(i=>V.map(j=>W[i][j])))}return ret;
+}
+const kmemo=new Map;
+function canon(E,F=[]){
+ const raw=ekey(E)+';'+ekey(F);
+ if(kmemo.has(raw))return kmemo.get(raw);
+ let words=[];
+ for(let W of comps(graph(E,F))){
+ let n=W.length,grp=new Map;
+ for(let i=0;i<n;i++){let s=W[i][i]+','+W[i].filter(x=>x===1).length+','+W[i].filter(x=>x===2).length;if(!grp.has(s))grp.set(s,[]);grp.get(s).push(i)}
+ let groups=[...grp.keys()].sort().map(k=>grp.get(k)),best=null;
+ function rec(g,p,word){if(g===groups.length){if(best===null||word<best)best=word;return}
+ function perm(q,rem){if(!rem.length){let next=word+q.map((v,t)=>p.concat(q.slice(0,t+1)).map(w=>W[v][w]).join('')).join('');if(best!==null&&next>best.slice(0,next.length))return;rec(g+1,p.concat(q),next);return}for(let j=0;j<rem.length;j++)perm(q.concat(rem[j]),rem.filter((_,k)=>k!==j));}
+ perm([],groups[g]);
+ }
+ rec(0,[],'');words.push(best);
+ }
+ let key=words.sort().join('|');if(kmemo.size>200000)kmemo.clear();kmemo.set(raw,key);return key;
+}
+function compact(E,F=[]){let lab=new Map;function trans(e){let [a,b]=xy(e);for(let v of [a,b])if(!lab.has(v))lab.set(v,lab.size);return enc(lab.get(a),lab.get(b));}return [E.map(trans),F.map(trans)]}
+function expand(n){let arr=[];for(let i=0;i<=n;i++)for(let j=i;j<=n+(i===n?1:0);j++)arr.push(enc(i,j));return arr}
+function family(k){let all=[new Map([['',[]]])];for(let t=0;t<k;t++){let D=new Map;for(let E of all[t].values()){let n=E.length?Math.max(...E.flatMap(xy))+1:0;for(let e of expand(n))if(!E.includes(e)){let P=E.concat(e),key=canon(P);if(!D.has(key))D.set(key,P)}}all.push(D)}return all}
+function radial3(W){
+ let c=W.map(()=>-1),ord=seq(W.length).sort((a,b)=>W[b].filter(Boolean).length-W[a].filter(Boolean).length);
+ function rec(i){if(i===ord.length)return true;let x=ord[i];for(let k=0;k<3;k++){if(W[x].some((v,j)=>v&&j!==x&&c[j]===k))continue;c[x]=k;if(rec(i+1))return true;c[x]=-1}return false}return rec(0);
+}
+function good(W){return comps(W).every(C=>{
+ let R=C.map((r,i)=>!!r[i]);
+ if(!R.some(Boolean))return radial3(C);
+ let a=new Set(seq(C.length));let change=true;
+ while(change){change=false;for(let v of a)if(!R[v]&&[...a].filter(w=>v!==w&&C[v][w]).length<=1){a.delete(v);change=true}}
+ if(a.size<=2)return true;
+ let rr=[...a].filter(v=>R[v]);return a.size===3&&rr.length===2&&!C[rr[0]][rr[1]];
+})}
+function passes(E){let W=graph(E);if(good(W))return true;for(let v=0;v<W.length;v++){let T=W.map((r,i)=>r.map((e,j)=>i!==j&&(v===i||v===j)?1-e:e));if(good(T))return true}return false}
+const passmemo=new Map;
+function pass(E){let k=canon(E);if(!passmemo.has(k))passmemo.set(k,passes(E));return passmemo.get(k)}
+function bip(W){let c=W.map(()=>-1);for(let s=0;s<W.length;s++)if(c[s]<0){c[s]=0;let Q=[s];for(let i=0;i<Q.length;i++)for(let j=0;j<W.length;j++)if(W[Q[i]][j]){if(c[j]<0){c[j]=1-c[Q[i]];Q.push(j)}else if(c[j]===c[Q[i]])return false}}return true}
+function stages(BAD,q,m=7,crossOnly=true){
+ let B=new Map;
+ for(let A of BAD)for(let mask=0;mask<1<<A.length;mask++){let F=A.filter((_,i)=>mask>>i&1);if(F.length!==q||(crossOnly&&F.some(e=>{let [a,b]=xy(e);return a===b})))continue;let U=A.filter(e=>!F.includes(e)),k=canon(U,F);if(!B.has(k))B.set(k,[U,F]);}
+ let rounds=[B.size];
+ while(true){
+ let N=new Map;
+ for(let [key,[U,F]] of B){
+ let ok=true;for(let i=0;i<U.length;i++){
+ let e=U[i],[a,b]=xy(e);if(a===b)continue;let rest=U.filter((_,j)=>j!==i),fixed=rest.concat(F),lab=distinct(fixed.flatMap(xy)),n=lab.length?Math.max(...lab)+1:0;lab.push(n,n+1,n+2);let W=lab.map(()=>lab.map(()=>0));
+ for(let v=0;v<lab.length;v++)for(let w=v+1;w<lab.length;w++){let z=enc(lab[v],lab[w]);if(!fixed.includes(z)&&B.has(canon(rest.concat(z),F)))W[v][w]=W[w][v]=1}
+ if(bip(W)){ok=false;break}
+ }
+ if(ok)N.set(key,[U,F]);
+ }
+ if(N.size===B.size)break;
+ B=N;rounds.push(B.size);
+ }
+ return{rounds,B};
+}
+function allSubsets(arr,k){let ret=[];for(let mask=0;mask<1<<arr.length;mask++){let T=arr.filter((_,i)=>mask>>i&1);if(T.length===k)ret.push(T)}return ret}
+function span(vectors){let rows=new Map;let reduce=x=>{while(x){let i=x.toString(2).length-1;let y=rows.get(i);if(y===undefined)break;x^=y}return x};for(let v of vectors){let x=reduce(v);if(x)rows.set(x.toString(2).length-1,x);}return reduce;}
+
+function pairedCore(A,B,j){
+ let q=A+B-j,ma=(1<<A)-1,mb=((1<<j)-1)|(((1<<(B-j))-1)<<A),F=1<<q,G=1<<(q+1),
+ config=seq(q).map(i=>1<<i);
+ for(let i=0;i<q;i++)if(ma>>i&1)config.push(F|(1<<i));for(let i=0;i<q;i++)if(mb>>i&1)config.push(G|(1<<i));
+ return {q,ma,mb,config};
+}
+function shortTests(config,q,extra=2){
+ let k=config.length,S=(1<<q)-1,tests=[];
+ function dfs(i,L,x){if(L.length>q+extra)return;if(i===k){if(L.length>=q&&x===S)tests.push(L);return}dfs(i+1,L,x);dfs(i+1,L.concat(config[i]),x^config[i]);}
+ dfs(0,[],0);return tests;
+}
+function orderFast(config,q,tests){
+ let ans=config.slice(0,q),left=config.slice(q),given=new Set(ans);
+ while(left.length){let best=-1,k=-1;
+ for(let i=0;i<left.length;i++){let v=left[i],cnt=[0,0,0];for(let T of tests)if(T.includes(v)){let rest=T.filter(x=>x!==v&&!given.has(x)).length;if(rest<=2)cnt[rest]+=(T.length===q?10:1);}let z=cnt[0]*1000000+cnt[1]*1000+cnt[2];if(z>best){best=z;k=i;}}
+ let x=left.splice(k,1)[0];ans.push(x);given.add(x);
+ }return ans;
+}
+function fastFrame(A,B,j,pools,raw,extraRelax=true,explicitExtras=0,opts={}) {
+ let {q,ma,mb,config}=pairedCore(A,B,j),F=1<<q,G=1<<(q+1),D=q;
+ if(explicitExtras&1)config.push(F|ma);if(explicitExtras&2)config.push(G|mb);
+ let extra=[];
+ if(extraRelax&&!(explicitExtras&1)&&(A===2||A===3))extra.push(ma);
+ if(extraRelax&&!(explicitExtras&2)&&(B===2||B===3))extra.push(mb);
+ let valTests=shortTests(config,q,opts.more??2),c0=config;config=orderFast(config,q,valTests);
+ let tests=valTests.map(T=>T.map(v=>config.indexOf(v)).sort((a,b)=>a-b)),k=config.length,S=(1<<q)-1,testByMax=Array.from({length:k},()=>[]);for(let t of tests)testByMax[t[t.length-1]].push(t);
+ let keys=Object.fromEntries(Object.entries(pools).map(([q,T])=>[q,new Set(T.map(([U,F])=>canon(U,F)))])),testCache=new Map,passCache=new Map,frames=0,feasible=0,levels=Array(k-q+1).fill(0),survive=[];
+ function check(U,F){
+  let key=ekey(U)+';'+ekey(F);if(testCache.has(key))return testCache.get(key);let z;
+  if(F.length===q){let loops=F.filter(e=>{let[a,b]=xy(e);return a===b}),cross=F.filter(e=>!loops.includes(e));z=keys[cross.length].has(canon(U.concat(loops),cross));}
+  else{let A=U.concat(F),raw=ekey(A);if(passCache.has(raw))z=passCache.get(raw);else{z=!pass(A);if(passCache.size>100000)passCache.clear();passCache.set(raw,z);}}
+  if(testCache.size>250000)testCache.clear();testCache.set(key,z);return z;
+ }
+ function ok(U,st,ids){return check(U,ids.map(i=>st[i]))}
+ function emb(m,c,tags){let z=0n;for(let i=0;i<D;i++)if(c>>i&1)z^=m<<BigInt(i*tags);return z}
+ function complete(U,st,n){
+  frames++;if(opts.noMom){feasible++;if(survive.length<10000)survive.push({U,st,n});return;}
+  let mom=e=>{let[a,b]=xy(e);return (1n<<BigInt(Math.min(n,a)))^(1n<<BigInt(Math.min(n,b)))^(1n<<BigInt(n+1))},rhs=emb(1n<<BigInt(n+1),S,n+2),L=[],options=[],used=new Set(U.concat(st));
+  for(let i=0;i<k;i++){
+   rhs^=emb(mom(st[i]),config[i],n+2);let T=[];
+   for(let e of expand(n))if(!used.has(e)){let r=st.slice();r[i]=e;if(tests.filter(T=>T.includes(i)).every(T=>ok(U,r,T))){L.push(emb(mom(e),config[i],n+2));T.push(e)}}
+   options.push(T);
+  }
+  for(let x of extra){for(let r=1;r<=n;r++)L.push(emb((1n<<BigInt(r))^1n,x,n+2));L.push(emb(1n<<BigInt(n+1),x,n+2));}
+  if(span(L)(rhs)===0n){feasible++;if(survive.length<10000)survive.push({U,st,n,opts:options});}
+ }
+ let groups=[];for(let x of [1,2,3]){let I=seq(q).filter(i=>((ma>>i&1)|((mb>>i&1)<<1))===x);if(I.length)groups.push(I)}
+ for(let [U,T] of raw[q]){let [V,W]=compact(U,T),n=Math.max(...V.concat(W).flatMap(xy))+1;
+  function dfs(st,n){levels[st.length-q]++;if(st.length===k){complete(V,st,n);return}let idx=st.length,used=new Set(V.concat(st));for(let e of expand(n)){if(used.has(e))continue;let t=st.concat(e);if(testByMax[idx].every(ids=>ok(V,t,ids)))dfs(t,Math.max(n,1+e%64));}}
+  function assign(g,R,P){
+   if(g===groups.length){if(tests.filter(t=>t[t.length-1]<q).every(ids=>ok(V,P,ids)))dfs(P,n);return}
+   let I=groups[g];function choose(start,chosen){if(chosen.length===I.length){let Q=P.slice();I.forEach((v,i)=>Q[v]=chosen[i]);assign(g+1,R.filter(e=>!chosen.includes(e)),Q);return;}for(let i=start;i<R.length;i++)choose(i+1,chosen.concat(R[i]));}
+   choose(0,[]);
+  }
+  assign(0,W,Array(q).fill(null));
+ }
+ return {A,B,j,q,config,extra,tests:tests.length,frames,feasible,levels,survive};
+}
+
+const fcache=new Map;
+function frameCanon(U,st,autos){
+ let raw=ekey(U)+';'+st.join(',');if(fcache.has(raw))return fcache.get(raw);
+ let best=null;
+ for(let p of autos){
+ let E=Array(st.length);for(let i=0;i<st.length;i++)E[p[i]]=st[i];
+ let lab=distinct(U.concat(E).flatMap(xy)),lmap=new Map(lab.map((v,i)=>[v,i])),n=lab.length,W=seq(n).map(()=>Array(n).fill(0));
+ let place=(e,c)=>{let [a,b]=xy(e).map(x=>lmap.get(x));if(W[a][b])throw Error('dupframe');W[a][b]=W[b][a]=c};
+ for(let e of U)place(e,1);for(let i=0;i<E.length;i++)place(E[i],2+i);
+ let words=[];
+ for(let C of comps(W)){
+ let m=C.length,gr=new Map;
+ for(let i=0;i<m;i++){let k=C[i][i]+':'+C[i].filter(Boolean).sort((a,b)=>a-b).join(',');if(!gr.has(k))gr.set(k,[]);gr.get(k).push(i)}
+ let groups=[...gr.keys()].sort().map(k=>gr.get(k)),vbest=null;
+ function rec(i,ord,s){if(i===groups.length){if(vbest===null||s<vbest)vbest=s;return}
+ function perm(q,r){if(!r.length){let t=s+q.map((v,j)=>ord.concat(q.slice(0,j+1)).map(w=>String.fromCharCode(65+C[v][w])).join('')).join('');if(vbest!==null&&t>vbest.slice(0,t.length))return;rec(i+1,ord.concat(q),t);return}for(let j=0;j<r.length;j++)perm(q.concat(r[j]),r.filter((_,k)=>k!==j))}
+ perm([],groups[i]);
+ }rec(0,[],'');words.push(vbest);
+ }
+ let key=words.sort().join('|');if(best===null||key<best)best=key;
+ }
+ if(fcache.size>300000)fcache.clear();fcache.set(raw,best);return best;
+}
+
+function demand(got,want,tag){if(JSON.stringify(got)!==JSON.stringify(want))throw Error(tag+': '+JSON.stringify(got)+' != '+JSON.stringify(want));}
+let fam=family(6),bad=[...fam[6].values()].filter(E=>!pass(E)),all={},pools={};
+demand(fam.map(x=>x.size),[1,2,5,14,38,107,318],'unflagged');demand(bad.length,8,'bad');
+let AR=[[8,0],[37,0],[84,3,1],[110,14,10],[84,25,23],[37,22],[8]],CR=[[8,0],[25,0],[39,3,1],[33,8],[14,7],[3],[0]];
+for(let q=0;q<=6;q++){let a=stages(bad,q,6,false),b=stages(bad,q,6,true);demand(a.rounds,AR[q],'all flag '+q);demand(b.rounds,CR[q],'cross flag '+q);all[q]=[...a.B.values()];pools[q]=[...b.B.values()];}
+function pairAnyQ(A,B,j,q,pools,raw,opts={}) {
+ let ma=(1<<A)-1,mb=((1<<j)-1)|(((1<<(B-j))-1)<<A),F=1<<q,G=1<<(q+1),D=q,config=seq(q).map(i=>1<<i).concat(seq(q).filter(i=>ma>>i&1).map(i=>F|(1<<i)),seq(q).filter(i=>mb>>i&1).map(i=>G|(1<<i))),explicitExtras=0,extraRelax=false;
+ if(explicitExtras&1)config.push(F|ma);if(explicitExtras&2)config.push(G|mb);
+ let extra=[];
+ if(extraRelax&&!(explicitExtras&1)&&(A===2||A===3))extra.push(ma);
+ if(extraRelax&&!(explicitExtras&2)&&(B===2||B===3))extra.push(mb);
+ let valTests=shortTests(config,q,opts.more??2),c0=config;config=orderFast(config,q,valTests);
+ let tests=valTests.map(T=>T.map(v=>config.indexOf(v)).sort((a,b)=>a-b)),k=config.length,S=(1<<q)-1,testByMax=Array.from({length:k},()=>[]);for(let t of tests)testByMax[t[t.length-1]].push(t);
+ let keys=Object.fromEntries(Object.entries(pools).map(([q,T])=>[q,new Set(T.map(([U,F])=>canon(U,F)))])),testCache=new Map,passCache=new Map,frames=0,feasible=0,levels=Array(k-q+1).fill(0),survive=[];
+ function check(U,F){
+  let key=ekey(U)+';'+ekey(F);if(testCache.has(key))return testCache.get(key);let z;
+  if(F.length===q){let loops=F.filter(e=>{let[a,b]=xy(e);return a===b}),cross=F.filter(e=>!loops.includes(e));z=keys[cross.length].has(canon(U.concat(loops),cross));}
+  else{let A=U.concat(F),raw=ekey(A);if(passCache.has(raw))z=passCache.get(raw);else{z=!pass(A);if(passCache.size>100000)passCache.clear();passCache.set(raw,z);}}
+  if(testCache.size>250000)testCache.clear();testCache.set(key,z);return z;
+ }
+ function ok(U,st,ids){return check(U,ids.map(i=>st[i]))}
+ function emb(m,c,tags){let z=0n;for(let i=0;i<D;i++)if(c>>i&1)z^=m<<BigInt(i*tags);return z}
+ function complete(U,st,n){
+  frames++;if(opts.noMom){feasible++;if(survive.length<10000)survive.push({U,st,n});return;}
+  let mom=e=>{let[a,b]=xy(e);return (1n<<BigInt(Math.min(n,a)))^(1n<<BigInt(Math.min(n,b)))^(1n<<BigInt(n+1))},rhs=emb(1n<<BigInt(n+1),S,n+2),L=[],options=[],used=new Set(U.concat(st));
+  for(let i=0;i<k;i++){
+   rhs^=emb(mom(st[i]),config[i],n+2);let T=[];
+   for(let e of expand(n))if(!used.has(e)){let r=st.slice();r[i]=e;if(tests.filter(T=>T.includes(i)).every(T=>ok(U,r,T))){L.push(emb(mom(e),config[i],n+2));T.push(e)}}
+   options.push(T);
+  }
+  for(let x of extra){for(let r=1;r<=n;r++)L.push(emb((1n<<BigInt(r))^1n,x,n+2));L.push(emb(1n<<BigInt(n+1),x,n+2));}
+  if(span(L)(rhs)===0n){feasible++;if(survive.length<10000)survive.push({U,st,n,opts:options});}
+ }
+ let groups=[];for(let x of [0,1,2,3]){let I=seq(q).filter(i=>((ma>>i&1)|((mb>>i&1)<<1))===x);if(I.length)groups.push(I)}
+ for(let [U,T] of raw[q]){if(opts.stop&&frames)break;let [V,W]=compact(U,T),n=Math.max(...V.concat(W).flatMap(xy))+1;
+  function dfs(st,n){if(opts.stop&&frames)return; levels[st.length-q]++;if(st.length===k){complete(V,st,n);return}let idx=st.length,used=new Set(V.concat(st));for(let e of expand(n)){if(used.has(e))continue;let t=st.concat(e);if(testByMax[idx].every(ids=>ok(V,t,ids)))dfs(t,Math.max(n,1+e%64));}}
+  function assign(g,R,P){if(opts.stop&&frames)return;
+   if(g===groups.length){if(tests.filter(t=>t[t.length-1]<q).every(ids=>ok(V,P,ids)))dfs(P,n);return}
+   let I=groups[g];function choose(start,chosen){if(chosen.length===I.length){let Q=P.slice();I.forEach((v,i)=>Q[v]=chosen[i]);assign(g+1,R.filter(e=>!chosen.includes(e)),Q);return;}for(let i=start;i<R.length;i++)choose(i+1,chosen.concat(R[i]));}
+   choose(0,[]);
+  }
+  assign(0,W,Array(q).fill(null));
+ }
+ return {A,B,j,q,config,extra,tests:tests.length,frames,feasible,levels,survive};
+}
+
+
+const pc=x=>x?1+pc(x&(x-1)):0;
+const perm3=[[0,1,2],[0,2,1],[1,0,2],[1,2,0],[2,0,1],[2,1,0]];
+function offs(mask){let A=pc(mask),s=[];for(let i=0;i<6;i++)if(mask>>i&1)s.push(1<<i);if(A===0)return[[0]];if(A===1)return[[0,...s]];if(A===2)return[s,[0,...s],[0,...s,mask]];if(A===3)return[s,[0,...s],[...s,mask]];return[s,[0,...s]];}
+function stab(T){const Z=new Set(T);return Array.from({length:64},(_,i)=>i).filter(v=>T.every(t=>Z.has(t^v)))}
+function typ(a,t){return pc(a)+':'+t.length+':'+t.includes(0)}
+function keyOf(r){let a=[r.a,r.b,r.c],t=[r.x,r.y,r.w],s=Array.from(new Set(stab(t[0]).flatMap(u=>stab(t[1]).flatMap(v=>stab(t[2]).map(w=>u^v^w))))),best=null;
+ for(let P of perm3){let a2=P.map(i=>a[i]),types=P.map(i=>typ(a[i],t[i])).join(';');
+ for(let z of s){let c=r.z^z,prof=Array.from({length:6},(_,i)=>((a2[0]>>i&1)|((a2[1]>>i&1)<<1)|((a2[2]>>i&1)<<2)|((c>>i&1)<<3))).sort((a,b)=>a-b).join(',');let key=types+'#'+prof;if(best===null||key<best)best=key;}}
+ return best;
+}
+function fullSig(r){return [1,2,4,8,16,32,...r.x.map(x=>64|x),...r.y.map(x=>128|x),...r.w.map(x=>192|(x^r.z))]}
+function shortestSigSets(sig){let S=63,out=sig.slice(6),ret=[],shorter=0;
+ for(let mask=0;mask<1<<out.length;mask++){let x=0,L=[];for(let i=0;i<out.length;i++)if(mask>>i&1){x^=out[i];L.push(out[i])}if(x>>6)continue;let y=x^S,R=[1,2,4,8,16,32].filter(v=>y&v).concat(L);if(R.length<6)shorter++;if(R.length===6)ret.push(R)}
+ return{ret,shorter};
+}
+function menu(T){let a=T.reduce((v,x)=>v|(x^T[0]),0),A=pc(a);if(A>=4)return{bad:'A>=4'};
+ let choices=offs(a).filter(L=>L.length===T.length);for(let L of choices){let S=new Set(L);for(let v of L){let d=T[0]^v;if(T.every(t=>S.has(t^d)))return{a,A,L,d};}}
+ throw Error('no menu '+T);
+}
+function newProfile(sig,B){
+ let vals=[0];for(let v of B){if(vals.includes(v))throw Error('dependent');vals=vals.concat(vals.map(x=>x^v));}
+ let basis=B.slice();for(let v of sig)if(!vals.includes(v)){basis.push(v);vals=vals.concat(vals.map(x=>x^v));if(vals.length===256)break;}
+ if(vals.length!==256)throw Error('rank');
+ let C=sig.map(v=>vals.indexOf(v)),G=[1,2,3].map(x=>C.filter(c=>c>>6===x).map(c=>c&63));
+ if(G.some(T=>!T.length))return{bad:'two groups'};
+ let M=G.map(menu);if(M.some(m=>m.bad))return{bad:'A>=4'};
+ let [a,b,c]=M.map(x=>x.a),[x,y,w]=M.map(m=>m.L),z=M.reduce((v,m)=>v^m.d,0),q=pc(a|b|c|z);
+ return{a,b,c,x,y,w,z,q,A:pc(a),B:pc(b),C:pc(c),N:sig.length};
+}
+function configFrom(r){
+ let indices=seq(6).filter(i=>((r.a|r.b|r.c|r.z)>>i&1));
+ let m=x=>indices.reduce((s,i,j)=>s|((x>>i&1)<<j),0),q=r.q,F=1<<q,G=1<<(q+1),a=m(r.a),b=m(r.b),c=m(r.c),z=m(r.z);
+ let cfg=seq(q).map(i=>1<<i).concat(r.x.map(x=>F|m(x)),r.y.map(x=>G|m(x)),r.w.map(x=>F|G|m(x^r.z)));
+ return{q,F,G,a,b,c,z,cfg};
+}
+function testSet(config,q,maxExtra=2){
+ let out=config.slice(q),S=(1<<q)-1,rows=[];
+ for(let mask=0;mask<1<<out.length;mask++){let x=0,L=[];for(let i=0;i<out.length;i++)if(mask>>i&1){x^=out[i];L.push(out[i])}if(x>>q)continue;let y=x^S,R=seq(q).map(i=>1<<i).filter(v=>y&v).concat(L);if(R.length>=q&&R.length<=q+maxExtra)rows.push(R)}
+ return rows;
+}
+const fullKeys=Object.fromEntries(Object.entries(pools).map(([q,T])=>[q,new Set(T.map(([U,F])=>canon(U,F)))]));
+const fullTestMemo=new Map;
+function generalTest(U,F,q){
+ let raw=ekey(U)+';'+ekey(F)+';'+q;if(fullTestMemo.has(raw))return fullTestMemo.get(raw);
+ let z;if(F.length===q){let loops=F.filter(e=>{let[a,b]=xy(e);return a===b}),cross=F.filter(e=>!loops.includes(e));z=fullKeys[cross.length].size!==0&&fullKeys[cross.length].has(canon(U.concat(loops),cross))}
+ else z=!passes(U.concat(F));
+ if(fullTestMemo.size>250000)fullTestMemo.clear();fullTestMemo.set(raw,z);return z;
+}
+function orderMoment(cfg,q,tests,weight=1){
+ let D=q+2,rows=[];
+ for(let alpha=1;alpha<1<<D;alpha++){let L=cfg.filter(c=>pc(c&alpha)%2);if(L.length)rows.push({L,w:(L.length<=2?40:L.length===3?20:L.length===4?8:2)*weight});}
+ let ans=cfg.slice(0,q),left=cfg.slice(q),given=new Set(ans);
+ while(left.length){let best=-1,k=-1;for(let i=0;i<left.length;i++){let v=left[i],cnt=[0,0,0];
+  for(let T of tests)if(T.includes(v)){let rest=T.filter(x=>x!==v&&!given.has(x)).length;if(rest<=2)cnt[rest]+=(T.length===q?10:1);}
+  for(let {L,w} of rows)if(L.includes(v)){let rest=L.filter(x=>x!==v&&!given.has(x)).length;if(rest<=2)cnt[rest]+=w;}
+  let score=cnt[0]*1000000+cnt[1]*1000+cnt[2];if(score>best){best=score;k=i;}
+ }let x=left.splice(k,1)[0];ans.push(x);given.add(x);}
+ return ans;
+}
+function threeCaseProject(r,opts={}){
+ let {q,F,G,a,b,c,z,cfg}=configFrom(r),D=q+2,S=(1<<q)-1,
+ valTests=testSet(cfg,q,opts.extra??2),config=opts.order?orderMoment(cfg,q,valTests,opts.order):orderFast(cfg,q,valTests),
+ k=config.length,tests=valTests.map(T=>T.map(v=>config.indexOf(v)).sort((a,b)=>a-b)),
+ testByMax=Array.from({length:k},()=>[]),testBySig=Array.from({length:k},()=>[]),frames=0,unique=0,feasible=0,levels=Array(k-q+1).fill(0),survive=[];
+ tests.sort((a,b)=>a.length-b.length);for(let T of tests){testByMax[T[T.length-1]].push(T);for(let i of T)testBySig[i].push(T)}
+ function ok(U,st,ids){return generalTest(U,ids.map(i=>st[i]),q)}
+ function emb(m,c,tags){let z=0n;for(let i=0;i<D;i++)if(c>>i&1)z^=m<<BigInt(i*tags);return z}
+ const seenFrames=new Set,identity=[seq(k)];fcache.clear();
+ const rows=[];for(let alpha=1;alpha<1<<D;alpha++){let I=seq(k).filter(i=>pc(alpha&config[i])%2);if(I.length)rows.push({alpha,I});}rows.sort((a,b)=>a.I.length-b.I.length);const rowAt=Array.from({length:k},()=>[]);for(let r of rows)rowAt[Math.max(...r.I)].push(r);let rowPrune=Array(k-q+1).fill(0),dedup=Array(k-q+1).fill(0),seenDepth=Array.from({length:k-q+1},()=>new Set);
+ const projections=Array(k+1).fill(null);
+ for(let l=q;l<k;l++){
+  let eligible=rows.filter(r=>Math.max(...r.I)<l),basis=[],span0=[0];
+  for(let r of eligible)if(!span0.includes(r.alpha)){basis.push(r);span0=span0.concat(span0.map(v=>v^r.alpha));}
+  if(basis.length){
+   let pcfg=config.map(c=>basis.reduce((z,r,i)=>z|((pc(c&r.alpha)%2)<<i),0)),pS=basis.reduce((z,r,i)=>z|((pc(S&r.alpha)%2)<<i),0),I=seq(l).filter(i=>pcfg[i]);
+   projections[l]={basis,pcfg,pS,I};
+  }
+ }
+ function partial(U,st,n){
+  let l=st.length,P=projections[l];if(!P)return true;
+  let mom=e=>{let[a,b]=xy(e);return (1n<<BigInt(Math.min(n,a)))^(1n<<BigInt(Math.min(n,b)))^(1n<<BigInt(n+1))},u=1n<<BigInt(n+1),used=new Set(U.concat(st)),choices=expand(n).filter(e=>!used.has(e)),M=Array(l).fill(null);
+  function get(i){if(M[i]!==null)return M[i];let T=testBySig[i].filter(T=>T[T.length-1]<l),L=[];for(let e of choices){let old=st[i];st[i]=e;if(T.every(T=>ok(U,st,T)))L.push(mom(e));st[i]=old;}M[i]=L;return L;}
+  for(let {alpha,I} of P.basis){let rhs=(pc(alpha&S)%2)?u:0n,L=[];for(let i of I){rhs^=mom(st[i]);L.push(...get(i))};if(span(L)(rhs)!==0n)return false;}
+  if(P.basis.length===1)return true;
+  let embed=(m,c)=>{let r=0n;for(let j=0;j<P.basis.length;j++)if(c>>j&1)r^=m<<BigInt(j*(n+2));return r};
+  let rhs=embed(u,P.pS),L=[];for(let i of P.I){let c=P.pcfg[i];rhs^=embed(mom(st[i]),c);for(let m of get(i))L.push(embed(m,c));}
+  return span(L)(rhs)===0n;
+ } function complete(U,st,n){
+  frames++;let key=frameCanon(U,st,identity);if(seenFrames.has(key))return;seenFrames.add(key);unique++;
+  let mom=e=>{let[a,b]=xy(e);return (1n<<BigInt(Math.min(n,a)))^(1n<<BigInt(Math.min(n,b)))^(1n<<BigInt(n+1))},u=1n<<BigInt(n+1),used=new Set(U.concat(st)),choices=expand(n).filter(e=>!used.has(e)),options=Array(k).fill(null);
+  function get(i){if(options[i]!==null)return options[i];let T=[];for(let e of choices){let old=st[i];st[i]=e;if(testBySig[i].every(T=>ok(U,st,T)))T.push(e);st[i]=old;}options[i]=T;return T;}
+  for(let {alpha,I} of rows){
+   let rhs=(pc(alpha&S)%2)?u:0n,L=[];
+   for(let i of I){rhs^=mom(st[i]);for(let e of get(i))L.push(mom(e))}
+   if(span(L)(rhs)!==0n)return;
+  }
+  let rhs=emb(u,S,n+2),L=[];
+  for(let i=0;i<k;i++){rhs^=emb(mom(st[i]),config[i],n+2);for(let e of get(i))L.push(emb(mom(e),config[i],n+2))}
+  if(span(L)(rhs)===0n){feasible++;if(survive.length<(opts.cap??20000))survive.push({U,st:st.slice(),n,opts:options});}
+ }
+ let groupMap=new Map;
+ for(let i=0;i<q;i++){let v=(a>>i&1)|((b>>i&1)<<1)|((c>>i&1)<<2)|((z>>i&1)<<3);if(!groupMap.has(v))groupMap.set(v,[]);groupMap.get(v).push(i)}
+ let groups=[...groupMap.values()];
+ for(let [U,T] of all[q]){let [V,W]=compact(U,T),n=Math.max(...V.concat(W).flatMap(xy))+1;
+  function dfs(st,n){levels[st.length-q]++;if(opts.dedup&&st.length<k){let key=frameCanon(V,st,[seq(st.length)]),D=seenDepth[st.length-q];if(D.has(key)){dedup[st.length-q]++;return;}D.add(key);}if(st.length<k&&!partial(V,st,n)){rowPrune[st.length-q]++;return;}if(st.length===k){complete(V,st,n);return}let idx=st.length,used=new Set(V.concat(st));for(let e of expand(n)){if(used.has(e))continue;st.push(e);if(testByMax[idx].every(ids=>ok(V,st,ids)))dfs(st,Math.max(n,1+e%64));st.pop();}}
+  function assign(g,R,P){
+   if(g===groups.length){if(tests.filter(t=>t[t.length-1]<q).every(ids=>ok(V,P,ids)))dfs(P,n);return}
+   let I=groups[g];function choose(start,chosen){if(chosen.length===I.length){let Q=P.slice();I.forEach((v,i)=>Q[v]=chosen[i]);assign(g+1,R.filter(e=>!chosen.includes(e)),Q);return;}for(let i=start;i<R.length;i++)choose(i+1,chosen.concat(R[i]));}
+   choose(0,[]);
+  }
+  assign(0,W,Array(q).fill(null));
+ }
+ return{r,q,config,tests:tests.length,frames,unique,feasible,levels,rowPrune,dedup,survive};
+}
+
+
+let z=pairAnyQ(3,3,2,5,pools,all,{noMom:true});
+demand([z.frames,z.levels],[0,[1320,25320,12954,1170,26724,1022,0]],'zero paired core');
+function hasZeroPair(r){let M=[r.a,r.b,r.c];for(let i=0;i<3;i++)for(let j=i+1;j<3;j++)if(pc(M[i])===3&&pc(M[j])===3&&pc(M[i]&M[j])===2)return true;return false;}
+let raw=[];
+function norm(L,n,k){
+ if(n===0){
+  let [a,b,c,z]=[0,0,0,0];L.forEach((v,i)=>{if(v&1)a|=1<<i;if(v&2)b|=1<<i;if(v&4)c|=1<<i;if(v&8)z|=1<<i});let A=pc(a),B=pc(b),C=pc(c),q=pc(a|b|c|z);if(A>3||A<B||B<C||q!==5)return;
+  for(let x of offs(a))for(let y of offs(b))for(let w of offs(c)){let N=6+x.length+y.length+w.length;if(N<12||N>16)continue;if(!x.every(i=>y.every(j=>w.every(h=>pc(i^j^h^z)<=3))))continue;raw.push({A,B,C,q,N,a,b,c,z,x,y,w});}return;
+ }
+ for(let i=k;i<16;i++)norm(L.concat(i),n-1,i);
+}
+norm([],6,0);demand(raw.length,696,'raw q5');let map=new Map;
+for(let r of raw){let k=keyOf(r);if(!map.has(k))map.set(k,r);}
+let profiles=[...map.values()];demand(profiles.length,207,'q5 profiles');
+function score(r){let t=shortestSigSets(fullSig(r)).ret.length,sc=[0,0,1,10,23,22,8][r.q],S=Array(16).fill(0);for(let i=0;i<6;i++){let p=((r.a>>i&1)|((r.b>>i&1)<<1)|((r.c>>i&1)<<2)|((r.z>>i&1)<<3));if(p)S[p]++};let fact=n=>n<=1?1:n*fact(n-1),num=fact(r.q)/S.reduce((v,w)=>v*fact(w),1);return r.q*1e6+sc*num*100-t;}
+let stats={},orbits=new Map;
+for(let r of profiles){
+ let sig=fullSig(r),{ret,shorter}=shortestSigSets(sig),bad=null,keys=new Set;
+ if(shorter)bad='shorter';else if(hasZeroPair(r))bad='direct';else for(let B of ret){
+  let p=newProfile(sig,B);if(p.bad){bad=p.bad;break;}let k=keyOf(p);if(!map.has(k))throw Error('missing q5 key');if(hasZeroPair(p)){bad='alt direct';break;}keys.add(k);
+ }
+ let k=bad??'remain';stats[k]=(stats[k]??0)+1;
+ if(!bad){let all=[...keys].sort(),key=all[0],choices=[...keys].map(k=>map.get(k)).sort((a,b)=>score(a)-score(b));if(!orbits.has(key))orbits.set(key,{r:choices[0],keys:all,score:score(choices[0])});}
+}
+demand(stats,{"remain":64,"two groups":35,"A>=4":71,"direct":26,"alt direct":11},'q5 census');
+demand(orbits.size,44,'unrooted GL orbits');console.log(stats);
+let expected=[{"mode":0,"r":{"A":3,"B":2,"C":0,"q":5,"N":12,"a":56,"b":6,"c":0,"z":56,"x":[8,16,32],"y":[2,4],"w":[0]},"config":[1,2,4,8,16,36,40,48,65,66,124],"tests":14,"frames":0,"unique":0,"feasible":0,"levels":[220,1163,414,0,0,0,0],"rowPrune":[120,80,411,0,0,0,0],"dedup":[40,199,3,0,0,0,0]},{"mode":0,"r":{"A":3,"B":2,"C":0,"q":5,"N":13,"a":56,"b":6,"c":0,"z":56,"x":[8,16,32],"y":[0,2,4],"w":[0]},"config":[1,2,4,8,16,36,40,48,65,66,124,64],"tests":28,"frames":0,"unique":0,"feasible":0,"levels":[220,1163,414,7,0,0,0,0],"rowPrune":[120,80,345,7,0,0,0,0],"dedup":[40,199,3,0,0,0,0,0]},{"mode":0,"r":{"A":3,"B":2,"C":0,"q":5,"N":13,"a":14,"b":48,"c":0,"z":48,"x":[2,4,8],"y":[0,16,32],"w":[0]},"config":[1,2,4,8,16,33,34,36,64,120,72,80],"tests":28,"frames":0,"unique":0,"feasible":0,"levels":[220,3426,1450,7,0,0,0,0],"rowPrune":[0,0,1347,7,0,0,0,0],"dedup":[40,598,16,0,0,0,0,0]},{"mode":0,"r":{"A":3,"B":2,"C":0,"q":5,"N":14,"a":14,"b":48,"c":0,"z":48,"x":[0,2,4,8],"y":[0,16,32],"w":[0]},"config":[1,2,4,8,16,33,34,36,32,64,120,72,80],"tests":56,"frames":0,"unique":0,"feasible":0,"levels":[220,3426,1450,7,0,0,0,0,0],"rowPrune":[0,0,1347,7,0,0,0,0,0],"dedup":[40,598,16,0,0,0,0,0,0]},{"mode":0,"r":{"A":3,"B":2,"C":0,"q":5,"N":12,"a":14,"b":48,"c":0,"z":0,"x":[2,4,8],"y":[16,32],"w":[0]},"config":[1,2,4,8,16,33,34,36,72,80,96],"tests":16,"frames":0,"unique":0,"feasible":0,"levels":[220,2153,991,1,0,0,0],"rowPrune":[66,18,948,1,0,0,0],"dedup":[40,372,7,0,0,0,0]},{"mode":0,"r":{"A":3,"B":2,"C":0,"q":5,"N":13,"a":14,"b":48,"c":0,"z":0,"x":[2,4,8],"y":[0,16,32],"w":[0]},"config":[1,2,4,8,16,33,34,36,72,80,64,96],"tests":32,"frames":0,"unique":0,"feasible":0,"levels":[220,3426,1450,7,0,0,0,0],"rowPrune":[0,0,1347,7,0,0,0,0],"dedup":[40,598,16,0,0,0,0,0]},{"mode":0,"r":{"A":3,"B":2,"C":0,"q":5,"N":13,"a":14,"b":48,"c":0,"z":0,"x":[0,2,4,8],"y":[16,32],"w":[0]},"config":[1,2,4,8,16,33,34,36,32,72,80,96],"tests":32,"frames":0,"unique":0,"feasible":0,"levels":[220,3426,1450,7,0,0,0,0],"rowPrune":[0,0,1347,7,0,0,0,0],"dedup":[40,598,16,0,0,0,0,0]},{"mode":0,"r":{"A":3,"B":2,"C":0,"q":5,"N":14,"a":14,"b":48,"c":0,"z":0,"x":[0,2,4,8],"y":[0,16,32],"w":[0]},"config":[1,2,4,8,16,33,34,36,32,72,80,64,96],"tests":56,"frames":0,"unique":0,"feasible":0,"levels":[220,3426,1450,7,0,0,0,0,0],"rowPrune":[0,0,1347,7,0,0,0,0,0],"dedup":[40,598,16,0,0,0,0,0,0]},{"mode":0,"r":{"A":3,"B":0,"C":0,"q":5,"N":12,"a":14,"b":0,"c":0,"z":48,"x":[0,2,4,8],"y":[0],"w":[0]},"config":[1,2,4,8,16,33,34,36,32,64,120],"tests":16,"frames":0,"unique":0,"feasible":0,"levels":[220,1179,441,1,0,0,0],"rowPrune":[119,70,434,1,0,0,0],"dedup":[40,219,4,0,0,0,0]},{"mode":0,"r":{"A":3,"B":2,"C":2,"q":5,"N":13,"a":28,"b":34,"c":34,"z":60,"x":[4,8,16],"y":[2,32],"w":[2,32]},"config":[1,2,4,8,16,34,36,40,65,80,127,110],"tests":24,"frames":0,"unique":0,"feasible":0,"levels":[440,2294,808,0,0,0,0,0],"rowPrune":[232,156,802,0,0,0,0,0],"dedup":[90,398,6,0,0,0,0,0]},{"mode":0,"r":{"A":3,"B":2,"C":2,"q":5,"N":13,"a":14,"b":48,"c":48,"z":32,"x":[2,4,8],"y":[16,32],"w":[16,32]},"config":[1,2,4,8,16,33,34,36,72,80,120,96],"tests":28,"frames":0,"unique":0,"feasible":0,"levels":[440,4189,1922,2,0,0,0,0],"rowPrune":[128,36,1836,2,0,0,0,0],"dedup":[90,726,14,0,0,0,0,0]},{"mode":0,"r":{"A":3,"B":2,"C":2,"q":5,"N":14,"a":14,"b":48,"c":48,"z":32,"x":[0,2,4,8],"y":[16,32],"w":[16,32]},"config":[1,2,4,8,16,33,34,36,32,72,80,120,96],"tests":56,"frames":0,"unique":0,"feasible":0,"levels":[440,6650,2802,12,0,0,0,0,0],"rowPrune":[0,0,2608,12,0,0,0,0,0],"dedup":[90,1160,30,0,0,0,0,0,0]},{"mode":0,"r":{"A":3,"B":1,"C":1,"q":5,"N":13,"a":14,"b":16,"c":32,"z":0,"x":[2,4,8],"y":[0,16],"w":[0,32]},"config":[1,2,4,8,16,33,34,36,72,112,64,96],"tests":32,"frames":0,"unique":0,"feasible":0,"levels":[440,6650,2802,12,0,0,0,0],"rowPrune":[0,0,2608,12,0,0,0,0],"dedup":[90,1160,30,0,0,0,0,0]},{"mode":0,"r":{"A":3,"B":1,"C":1,"q":5,"N":14,"a":14,"b":16,"c":32,"z":0,"x":[0,2,4,8],"y":[0,16],"w":[0,32]},"config":[1,2,4,8,16,33,34,36,32,72,112,64,96],"tests":56,"frames":0,"unique":0,"feasible":0,"levels":[440,6650,2802,12,0,0,0,0,0],"rowPrune":[0,0,2608,12,0,0,0,0,0],"dedup":[90,1160,30,0,0,0,0,0,0]},{"mode":0,"r":{"A":3,"B":1,"C":0,"q":5,"N":12,"a":14,"b":16,"c":0,"z":32,"x":[2,4,8],"y":[0,16],"w":[0]},"config":[1,2,4,8,16,33,34,36,72,112,64],"tests":16,"frames":0,"unique":0,"feasible":0,"levels":[440,2619,1052,0,0,0,0],"rowPrune":[213,108,1019,0,0,0,0],"dedup":[90,436,5,0,0,0,0]},{"mode":0,"r":{"A":3,"B":1,"C":0,"q":5,"N":13,"a":14,"b":16,"c":0,"z":32,"x":[0,2,4,8],"y":[0,16],"w":[0]},"config":[1,2,4,8,16,33,34,36,32,72,112,64],"tests":32,"frames":0,"unique":0,"feasible":0,"levels":[440,6650,2802,12,0,0,0,0],"rowPrune":[0,0,2608,12,0,0,0,0],"dedup":[90,1160,30,0,0,0,0,0]},{"mode":0,"r":{"A":3,"B":3,"C":0,"q":5,"N":13,"a":38,"b":56,"c":0,"z":56,"x":[2,4,32],"y":[8,16,32],"w":[0]},"config":[1,2,4,8,16,33,34,48,68,72,80,124],"tests":28,"frames":0,"unique":0,"feasible":0,"levels":[660,9296,4532,22,0,0,0,0],"rowPrune":[0,0,3751,22,0,0,0,0],"dedup":[170,1598,186,0,0,0,0,0]},{"mode":0,"r":{"A":3,"B":3,"C":0,"q":5,"N":14,"a":38,"b":56,"c":0,"z":56,"x":[0,2,4,32],"y":[8,16,32],"w":[0]},"config":[1,2,4,8,16,33,34,48,32,68,72,80,124],"tests":48,"frames":0,"unique":0,"feasible":0,"levels":[660,9296,4532,22,0,0,0,0,0],"rowPrune":[0,0,3751,22,0,0,0,0,0],"dedup":[170,1598,186,0,0,0,0,0,0]},{"mode":0,"r":{"A":3,"B":3,"C":1,"q":5,"N":14,"a":38,"b":56,"c":32,"z":0,"x":[2,4,32],"y":[8,16,32],"w":[0,32]},"config":[1,2,4,8,16,33,34,48,68,72,80,112,96],"tests":48,"frames":0,"unique":0,"feasible":0,"levels":[660,9296,4532,22,0,0,0,0,0],"rowPrune":[0,0,3751,22,0,0,0,0,0],"dedup":[170,1598,186,0,0,0,0,0,0]},{"mode":0,"r":{"A":3,"B":3,"C":1,"q":5,"N":15,"a":38,"b":56,"c":32,"z":0,"x":[2,4,32],"y":[0,8,16,32],"w":[0,32]},"config":[1,2,4,8,16,68,72,80,64,33,34,48,112,96],"tests":80,"frames":0,"unique":0,"feasible":0,"levels":[660,9296,4532,22,0,0,0,0,0,0],"rowPrune":[0,0,3751,22,0,0,0,0,0,0],"dedup":[170,1598,186,0,0,0,0,0,0,0]},{"mode":0,"r":{"A":3,"B":3,"C":1,"q":5,"N":16,"a":38,"b":56,"c":32,"z":0,"x":[0,2,4,32],"y":[0,8,16,32],"w":[0,32]},"config":[1,2,4,8,16,33,34,48,32,68,72,80,112,64,96],"tests":128,"frames":0,"unique":0,"feasible":0,"levels":[660,9296,4532,22,0,0,0,0,0,0,0],"rowPrune":[0,0,3751,22,0,0,0,0,0,0,0],"dedup":[170,1598,186,0,0,0,0,0,0,0,0]},{"mode":0,"r":{"A":3,"B":3,"C":0,"q":5,"N":13,"a":38,"b":56,"c":0,"z":32,"x":[2,4,32],"y":[8,16,32],"w":[0]},"config":[1,2,4,8,16,33,34,48,68,72,80,112],"tests":32,"frames":0,"unique":0,"feasible":0,"levels":[660,9296,4532,22,0,0,0,0],"rowPrune":[0,0,3751,22,0,0,0,0],"dedup":[170,1598,186,0,0,0,0,0]},{"mode":0,"r":{"A":3,"B":3,"C":0,"q":5,"N":14,"a":38,"b":56,"c":0,"z":32,"x":[2,4,32],"y":[0,8,16,32],"w":[0]},"config":[1,2,4,8,16,68,72,80,64,33,34,48,112],"tests":48,"frames":0,"unique":0,"feasible":0,"levels":[660,9296,4532,22,0,0,0,0,0],"rowPrune":[0,0,3751,22,0,0,0,0,0],"dedup":[170,1598,186,0,0,0,0,0,0]},{"mode":0,"r":{"A":3,"B":3,"C":0,"q":5,"N":15,"a":38,"b":56,"c":0,"z":32,"x":[0,2,4,32],"y":[0,8,16,32],"w":[0]},"config":[1,2,4,8,16,33,34,48,32,68,72,80,112,64],"tests":80,"frames":0,"unique":0,"feasible":0,"levels":[660,9296,4532,22,0,0,0,0,0,0],"rowPrune":[0,0,3751,22,0,0,0,0,0,0],"dedup":[170,1598,186,0,0,0,0,0,0,0]},{"mode":0,"r":{"A":3,"B":3,"C":0,"q":5,"N":13,"a":38,"b":56,"c":0,"z":0,"x":[2,4,32],"y":[8,16,32],"w":[0]},"config":[1,2,4,8,16,33,34,48,68,72,80,96],"tests":28,"frames":0,"unique":0,"feasible":0,"levels":[660,5796,3096,4,0,0,0,0],"rowPrune":[182,50,2724,4,0,0,0,0],"dedup":[170,994,100,0,0,0,0,0]},{"mode":0,"r":{"A":3,"B":3,"C":0,"q":5,"N":14,"a":38,"b":56,"c":0,"z":0,"x":[2,4,32],"y":[0,8,16,32],"w":[0]},"config":[1,2,4,8,16,68,72,80,64,33,34,48,96],"tests":52,"frames":0,"unique":0,"feasible":0,"levels":[660,9296,4532,22,0,0,0,0,0],"rowPrune":[0,0,3751,22,0,0,0,0,0],"dedup":[170,1598,186,0,0,0,0,0,0]},{"mode":0,"r":{"A":3,"B":3,"C":0,"q":5,"N":15,"a":38,"b":56,"c":0,"z":0,"x":[0,2,4,32],"y":[0,8,16,32],"w":[0]},"config":[1,2,4,8,16,33,34,48,32,68,72,80,64,96],"tests":88,"frames":0,"unique":0,"feasible":0,"levels":[660,9296,4532,22,0,0,0,0,0,0],"rowPrune":[0,0,3751,22,0,0,0,0,0,0],"dedup":[170,1598,186,0,0,0,0,0,0,0]},{"mode":0,"r":{"A":2,"B":2,"C":1,"q":5,"N":12,"a":6,"b":24,"c":32,"z":0,"x":[2,4],"y":[8,16],"w":[0,32]},"config":[1,2,4,8,16,33,34,68,72,112,96],"tests":16,"frames":0,"unique":0,"feasible":0,"levels":[660,3614,1728,1014,76,0,0],"rowPrune":[300,154,1630,75,76,0,0],"dedup":[170,592,55,101,0,0,0]},{"mode":1,"r":{"A":2,"B":2,"C":1,"q":5,"N":13,"a":6,"b":24,"c":32,"z":0,"x":[2,4],"y":[0,8,16],"w":[0,32]},"config":[1,2,4,8,16,33,34,112,68,72,96,64],"tests":32,"frames":0,"unique":0,"feasible":0,"levels":[660,9296,4532,15277,257,0,0,0],"rowPrune":[0,0,3751,404,257,0,0,0],"dedup":[170,1598,186,1763,0,0,0,0]},{"mode":1,"r":{"A":2,"B":2,"C":1,"q":5,"N":14,"a":6,"b":24,"c":32,"z":0,"x":[0,2,4],"y":[0,8,16],"w":[0,32]},"config":[1,2,4,8,16,33,34,68,72,112,32,64,96],"tests":56,"frames":0,"unique":0,"feasible":0,"levels":[660,9296,4532,15277,745,0,0,0,0],"rowPrune":[0,0,3751,404,745,0,0,0,0],"dedup":[170,1598,186,1763,0,0,0,0,0]},{"mode":1,"r":{"A":2,"B":2,"C":0,"q":5,"N":12,"a":6,"b":24,"c":0,"z":32,"x":[2,4],"y":[0,8,16],"w":[0]},"config":[1,2,4,8,16,33,34,112,68,72,64],"tests":16,"frames":0,"unique":0,"feasible":0,"levels":[660,3014,1311,332,10,0,0],"rowPrune":[334,208,1256,16,10,0,0],"dedup":[170,519,41,44,0,0,0]},{"mode":1,"r":{"A":2,"B":2,"C":0,"q":5,"N":13,"a":6,"b":24,"c":0,"z":32,"x":[0,2,4],"y":[0,8,16],"w":[0]},"config":[1,2,4,8,16,33,34,112,68,72,32,64],"tests":32,"frames":0,"unique":0,"feasible":0,"levels":[660,9296,4532,15277,257,0,0,0],"rowPrune":[0,0,3751,404,257,0,0,0],"dedup":[170,1598,186,1763,0,0,0,0]},{"mode":0,"r":{"A":3,"B":2,"C":2,"q":5,"N":13,"a":38,"b":40,"c":48,"z":0,"x":[2,4,32],"y":[8,32],"w":[16,32]},"config":[1,2,4,8,16,33,34,48,68,104,80,112],"tests":32,"frames":0,"unique":0,"feasible":0,"levels":[1320,17610,8436,36,0,0,0,0],"rowPrune":[0,0,7125,36,0,0,0,0],"dedup":[390,3000,318,0,0,0,0,0]},{"mode":0,"r":{"A":3,"B":2,"C":2,"q":5,"N":14,"a":38,"b":40,"c":48,"z":0,"x":[2,4,32],"y":[8,32],"w":[0,16,32]},"config":[1,2,4,8,16,33,34,48,68,104,80,112,96],"tests":48,"frames":0,"unique":0,"feasible":0,"levels":[1320,17610,8436,36,0,0,0,0,0],"rowPrune":[0,0,7125,36,0,0,0,0,0],"dedup":[390,3000,318,0,0,0,0,0,0]},{"mode":0,"r":{"A":3,"B":2,"C":2,"q":5,"N":15,"a":38,"b":40,"c":48,"z":0,"x":[2,4,32],"y":[0,8,32],"w":[0,16,32]},"config":[1,2,4,8,16,33,34,48,68,104,80,112,64,96],"tests":80,"frames":0,"unique":0,"feasible":0,"levels":[1320,17610,8436,36,0,0,0,0,0,0],"rowPrune":[0,0,7125,36,0,0,0,0,0,0],"dedup":[390,3000,318,0,0,0,0,0,0,0]},{"mode":0,"r":{"A":3,"B":2,"C":2,"q":5,"N":14,"a":38,"b":40,"c":48,"z":0,"x":[0,2,4,32],"y":[8,32],"w":[16,32]},"config":[1,2,4,8,16,33,34,48,32,68,104,80,112],"tests":48,"frames":0,"unique":0,"feasible":0,"levels":[1320,17610,8436,36,0,0,0,0,0],"rowPrune":[0,0,7125,36,0,0,0,0,0],"dedup":[390,3000,318,0,0,0,0,0,0]},{"mode":0,"r":{"A":3,"B":2,"C":2,"q":5,"N":15,"a":38,"b":40,"c":48,"z":0,"x":[0,2,4,32],"y":[8,32],"w":[0,16,32]},"config":[1,2,4,8,16,33,34,48,32,68,104,80,112,96],"tests":80,"frames":0,"unique":0,"feasible":0,"levels":[1320,17610,8436,36,0,0,0,0,0,0],"rowPrune":[0,0,7125,36,0,0,0,0,0,0],"dedup":[390,3000,318,0,0,0,0,0,0,0]},{"mode":0,"r":{"A":3,"B":2,"C":2,"q":5,"N":16,"a":38,"b":40,"c":48,"z":0,"x":[0,2,4,32],"y":[0,8,32],"w":[0,16,32]},"config":[1,2,4,8,16,33,34,48,32,68,104,80,112,64,96],"tests":128,"frames":0,"unique":0,"feasible":0,"levels":[1320,17610,8436,36,0,0,0,0,0,0,0],"rowPrune":[0,0,7125,36,0,0,0,0,0,0,0],"dedup":[390,3000,318,0,0,0,0,0,0,0,0]},{"mode":0,"r":{"A":3,"B":2,"C":1,"q":5,"N":13,"a":22,"b":24,"c":32,"z":0,"x":[2,4,16],"y":[8,16],"w":[0,32]},"config":[1,2,4,8,16,33,34,40,68,112,72,96],"tests":28,"frames":0,"unique":0,"feasible":0,"levels":[1320,6783,3190,0,0,0,0,0],"rowPrune":[573,292,3018,0,0,0,0,0],"dedup":[390,1108,90,0,0,0,0,0]},{"mode":0,"r":{"A":3,"B":2,"C":1,"q":5,"N":14,"a":22,"b":24,"c":32,"z":0,"x":[2,4,16],"y":[0,8,16],"w":[0,32]},"config":[1,2,4,8,16,33,34,40,68,112,72,64,96],"tests":52,"frames":0,"unique":0,"feasible":0,"levels":[1320,17610,8436,36,0,0,0,0,0],"rowPrune":[0,0,7125,36,0,0,0,0,0],"dedup":[390,3000,318,0,0,0,0,0,0]},{"mode":0,"r":{"A":3,"B":2,"C":1,"q":5,"N":14,"a":22,"b":24,"c":32,"z":0,"x":[0,2,4,16],"y":[8,16],"w":[0,32]},"config":[1,2,4,8,16,33,34,40,32,68,112,72,96],"tests":52,"frames":0,"unique":0,"feasible":0,"levels":[1320,17610,8436,36,0,0,0,0,0],"rowPrune":[0,0,7125,36,0,0,0,0,0],"dedup":[390,3000,318,0,0,0,0,0,0]},{"mode":0,"r":{"A":3,"B":2,"C":1,"q":5,"N":15,"a":22,"b":24,"c":32,"z":0,"x":[0,2,4,16],"y":[0,8,16],"w":[0,32]},"config":[1,2,4,8,16,33,34,40,32,68,112,72,64,96],"tests":88,"frames":0,"unique":0,"feasible":0,"levels":[1320,17610,8436,36,0,0,0,0,0,0],"rowPrune":[0,0,7125,36,0,0,0,0,0,0],"dedup":[390,3000,318,0,0,0,0,0,0,0]},{"mode":0,"r":{"A":3,"B":2,"C":0,"q":5,"N":12,"a":22,"b":24,"c":0,"z":32,"x":[2,4,16],"y":[8,16],"w":[0]},"config":[1,2,4,8,16,33,34,40,68,112,72],"tests":16,"frames":0,"unique":0,"feasible":0,"levels":[1320,6783,3190,0,0,0,0],"rowPrune":[573,292,3018,0,0,0,0],"dedup":[390,1108,90,0,0,0,0]},{"mode":0,"r":{"A":3,"B":2,"C":0,"q":5,"N":13,"a":22,"b":24,"c":0,"z":32,"x":[0,2,4,16],"y":[8,16],"w":[0]},"config":[1,2,4,8,16,33,34,40,32,68,112,72],"tests":28,"frames":0,"unique":0,"feasible":0,"levels":[1320,17610,8436,36,0,0,0,0],"rowPrune":[0,0,7125,36,0,0,0,0],"dedup":[390,3000,318,0,0,0,0,0]}];
+let panels=[...orbits.values()].sort((a,b)=>a.score-b.score);
+let vis=0,prune=0,dup=0;
+for(let [i,{r}] of panels.entries()){
+ let mode=expected[i].mode,z=threeCaseProject(r,{extra:2,order:mode,dedup:true});
+ let got={mode,r:z.r,config:z.config,tests:z.tests,frames:z.frames,unique:z.unique,feasible:z.feasible,levels:z.levels,rowPrune:z.rowPrune,dedup:z.dedup};
+ demand(got,expected[i],'q5 panel '+i);demand(z.frames,0,'no complete frame');
+ vis+=z.levels.reduce((s,v)=>s+v,0);prune+=z.rowPrune.reduce((s,v)=>s+v,0);dup+=z.dedup.reduce((s,v)=>s+v,0);
+ console.log({i,N:r.N,mode,levels:z.levels,rowPrune:z.rowPrune,dedup:z.dedup});
+}
+demand([vis,prune,dup],[642379,162451,85314],'totals');
+console.log('PASS: all rank-eight shortest-six q=5 profiles with 12<=N<=16 excluded.');
