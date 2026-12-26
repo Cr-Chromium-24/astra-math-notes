@@ -1,0 +1,92 @@
+{
+  "bin": 133,
+  "mask": 64,
+  "kind": 1,
+  "scope": "distinct-radius full-square residual, bin (1,3,3), span>1, endpoint orientation 64 only",
+  "lo": [
+    500000000000,
+    777861913430,
+    777861913430,
+    1461902200081,
+    1461902200081
+  ],
+  "hi": [
+    577350269190,
+    1000000000000,
+    1000000000000,
+    1577350269190,
+    2000000000000
+  ],
+  "exact": {
+    "nodes": 133703,
+    "leaves": 66768,
+    "empty": 84,
+    "front": 0,
+    "depth": 56,
+    "nmax": 31585
+  },
+  "coneStats": {
+    "nodes": 11586,
+    "leaves": 5792,
+    "empty": 0,
+    "front": 3,
+    "fail": 0,
+    "maxDepth": 26,
+    "secondary": [
+      {
+        "eta1": {
+          "covered": true,
+          "intervals": 79,
+          "maxJ": 9
+        },
+        "eta2": {
+          "nodes": 4431,
+          "leaves": 2216,
+          "front": 0,
+          "deep": 16,
+          "maxJ": 39
+        }
+      },
+      {
+        "eta1": {
+          "covered": true,
+          "intervals": 78,
+          "maxJ": 9
+        },
+        "eta2": {
+          "nodes": 4075,
+          "leaves": 2038,
+          "front": 0,
+          "deep": 15,
+          "maxJ": 39
+        }
+      },
+      {
+        "eta1": {
+          "covered": true,
+          "intervals": 79,
+          "maxJ": 9
+        },
+        "eta2": {
+          "nodes": 3957,
+          "leaves": 1979,
+          "front": 0,
+          "deep": 14,
+          "maxJ": 26
+        }
+      }
+    ]
+  },
+  "physical": {
+    "file": "plane6-i133-mask64-physical.json.gz",
+    "bytes": 321291,
+    "sha256": "8a25b5725369e2d83b42306a5489bb87c7935ba87b922022a3988ef1fca2b38a",
+    "b64len": 505996,
+    "dictcount": 11332
+  },
+  "cone": {
+    "file": "plane6-i133-mask64-cone.json.gz",
+    "bytes": 9986,
+    "sha256": "8da09389b1261f133628d7f6d40033404d0ff8680a31ea62cbee38aeafc65a15"
+  }
+}
