@@ -6,6 +6,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 > **Proof status (17 December 2026):** The matched noncyclic vertex theorem and its dependent selection application are restored with the [mandatory corrected proof map](matched-five-noncycle-restoration.md). The [earlier circle-side notice](proof-status-matched-five-noncycle.md) is retained as the record of the gap; use the three replacements linked in the corrected map.
 
+## Results · 26 December 2026
+
+1. **[Rotating modular stencil rigidity and integral flag lattices](rotated-modular-stencil-flags.md).** For the ordinary chromatic number of the plane, in any genuine finite unit graph the mark vectors recording omission of a named hue from translated copies of a fixed finite star have differences generating the entire integer lattice. The [arbitrary local word extension](rotated-modular-stencil-words.md) gives, for every finite motif and distinguished hue, a single color word whose translated occurrence marks have this property in every finite gadget; no spare-star input is needed for the extension. A proof uses characteristic-p dilation, reciprocal-scale angular perturbations, and generic-direction ergodicity. This yields a finite modular obstruction criterion, not an actual graph ruling out six colors or a solution of the full plane problem.
+
 ## Results · 25 December 2026
 
 1. **[Two-sided weighted-grid angular-energy certificates](weighted-grid-energy-cert.md).** The periodic measurable probabilistic infimum satisfies a uniform explicit bracket using finite weighted max-k-cut, with lower error 5√h and square-periodization upper error 4/(πL)−1/(πL²). This makes the infimum a computable real, not a decision procedure for zero; no numerical solution for k=6. Includes adaptive dyadic penalties and [exact rational-weight replay](verify-grid-energy-cert.js).
