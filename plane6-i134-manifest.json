@@ -1,0 +1,49 @@
+{
+  "bin": 134,
+  "lo": [
+    500000000000,
+    777861913430,
+    1000000000000,
+    1461902200081,
+    1732050807568
+  ],
+  "hi": [
+    577350269190,
+    1000000000000,
+    1229296667788,
+    1577350269190,
+    2000000000000
+  ],
+  "proofs": [
+    {
+      "mask": 64,
+      "file": "plane6-i134-mask64.json.gz",
+      "sha256": "991dc612720f8dd09aad5b8b42466e5d1be4b69e254c7c05c756f5f869b5d7ab",
+      "stats": {
+        "nodes": 23961,
+        "leaves": 11965,
+        "empty": 16,
+        "depth": 42,
+        "nmax": 607,
+        "forced": 4837,
+        "small": 0,
+        "frontier": 0
+      }
+    },
+    {
+      "mask": 128,
+      "file": "plane6-i134-mask128.json.gz",
+      "sha256": "1e764ee4f5f158ea9a52e6e31aad8f049ec304027783e0e75a09c240ab2ab5c6",
+      "stats": {
+        "nodes": 174871,
+        "leaves": 87372,
+        "empty": 64,
+        "depth": 38,
+        "nmax": 895,
+        "forced": 35070,
+        "small": 7646,
+        "frontier": 0
+      }
+    }
+  ]
+}
