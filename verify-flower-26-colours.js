@@ -1,0 +1,10 @@
+"use strict";
+// Two-sided decimal interval arithmetic; BigInt integer operations only.
+const B=10n**9n, floor=(a,b)=>a>=0n?a/b:-((-a+b-1n)/b),ceil=(a,b)=>-floor(-a,b),N=x=>[BigInt(x)*B,BigInt(x)*B],A=(x,y)=>[x[0]+y[0],x[1]+y[1]],neg=x=>[-x[1],-x[0]],S=(x,y)=>A(x,neg(y)),mul=(x,y)=>{let z=x.flatMap(a=>y.map(b=>a*b)).sort((a,b)=>a<b?-1:a>b?1:0);return[floor(z[0],B),ceil(z[3],B)]},inv=x=>{if(x[0]<=0n)throw Error("den");return[floor(B*B,x[1]),ceil(B*B,x[0])]},sq=x=>{let a=x[0]*x[0],b=x[1]*x[1];return[x[0]<=0n&&x[1]>=0n?0n:floor(a<b?a:b,B),ceil(a>b?a:b,B)]};
+const s=[309016994n,309016995n],c=[951056516n,951056517n],poly=x=>4n*x*x+2n*x*B-B*B;
+if(poly(s[0])>=0n||poly(s[1])<=0n||c[0]*c[0]>=B*B-s[1]*s[1]||c[1]*c[1]<=B*B-s[0]*s[0])throw Error("root intervals");
+const h=inv(N(2)),r=inv(mul(N(2),c)),tau=inv(mul(N(2),s)),u=A(r,mul(tau,c)),rot=([x,y])=>[S(mul(s,x),mul(c,y)),A(mul(c,x),mul(s,y))];
+let pr={P:[r,N(0)],T:[S(u,c),A(h,s)],U:[u,h],u:[u,neg(h)],Q:[A(N(1),mul(r,s)),h],q:[A(N(1),mul(r,s)),neg(h)],S:[A(r,c),s],s:[A(r,c),neg(s)]},pt={};for(let i=0;i<5;i++)for(let n in pr){pt[n+i]=pr[n];pr[n]=rot(pr[n])}
+const dist=(p,q)=>A(sq(S(pt[p][0],pt[q][0])),sq(S(pt[p][1],pt[q][1]))),table=[["C","E0",["P0","P0"],["P3","T0"]],["E0","E1",["P1","P1"],["Q0","q2"]],["E0","E2",["P1","P2"],["T0","T2"]],["V0","C",["P0","P0"],["S0","P3"]],["V0","E0",["P0","P0"],["s0","P1"]],["V0","E1",["P0","P1"],["s0","q2"]],["V0","E3",["P0","P4"],["S0","Q3"]],["V0","E4",["P0","P0"],["S0","P4"]],["O0","E0",["S0","Q0"],["u0","P1"]],["O0","V4",["s0","Q4"],["U0","q4"]],["O0","V0",["S0","S0"],["u0","P0"]],["O0","V1",["S0","q1"],["u0","Q1"]],["O0","E4",["s0","q0"],["U0","P4"]],["F0","C",["Q0","P0"],["U0","P3"]],["F0","E0",["Q0","Q0"],["U0","P1"]],["F0","V0",["S0","S0"],["U0","P0"]],["F0","V1",["T0","q1"],["U0","Q1"]],["F0","E4",["Q0","P0"],["U0","P4"]]];
+for(let [X,Y,near,far] of table){if(dist(...near)[1]>=B||dist(...far)[0]<=B)throw Error(X+" " +Y);}
+console.log("PASS: "+table.length+" orbit-representative strict cell conflicts; all 36 near/far bounds exact.");

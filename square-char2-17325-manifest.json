@@ -1,0 +1,104 @@
+{
+  "scope": "char2-alpha0 actual angular order divides 17325",
+  "checker": "verify-square-char2-17325.js",
+  "parts": [
+    {
+      "path": "square-char2-17325-shard-0.json",
+      "chars": 17241,
+      "first": 1,
+      "last": 1024,
+      "tests": 8346112,
+      "checks": 10396,
+      "pairs": 1181
+    },
+    {
+      "path": "square-char2-17325-shard-1.json",
+      "chars": 20267,
+      "first": 1025,
+      "last": 2048,
+      "tests": 7297536,
+      "checks": 9377,
+      "pairs": 1186
+    },
+    {
+      "path": "square-char2-17325-shard-2.json",
+      "chars": 19683,
+      "first": 2049,
+      "last": 3072,
+      "tests": 6248960,
+      "checks": 8318,
+      "pairs": 1151
+    },
+    {
+      "path": "square-char2-17325-shard-3.json",
+      "chars": 19245,
+      "first": 3073,
+      "last": 4096,
+      "tests": 5200384,
+      "checks": 7268,
+      "pairs": 1125
+    },
+    {
+      "path": "square-char2-17325-shard-4.json",
+      "chars": 19045,
+      "first": 4097,
+      "last": 5120,
+      "tests": 4151808,
+      "checks": 6232,
+      "pairs": 1113
+    },
+    {
+      "path": "square-char2-17325-shard-5.json",
+      "chars": 18467,
+      "first": 5121,
+      "last": 6144,
+      "tests": 3103232,
+      "checks": 5174,
+      "pairs": 1079
+    },
+    {
+      "path": "square-char2-17325-shard-6.json",
+      "chars": 18318,
+      "first": 6145,
+      "last": 7168,
+      "tests": 2054656,
+      "checks": 4141,
+      "pairs": 1070
+    },
+    {
+      "path": "square-char2-17325-shard-7.json",
+      "chars": 17815,
+      "first": 7169,
+      "last": 8192,
+      "tests": 1006080,
+      "checks": 3089,
+      "pairs": 1042
+    },
+    {
+      "path": "square-char2-17325-shard-8.json",
+      "chars": 7632,
+      "first": 8193,
+      "last": 8662,
+      "tests": 110685,
+      "checks": 941,
+      "pairs": 472
+    }
+  ],
+  "exact": {
+    "N": 17325,
+    "tests": 37519453,
+    "pairs": 9419,
+    "core": 10967,
+    "complete": 118047,
+    "triangle": 97072,
+    "badOne": 287,
+    "repeat": 82,
+    "second": 181,
+    "projected": 24,
+    "remaining": 0,
+    "residual": []
+  },
+  "totalChecks": 54936,
+  "independent": "verify-square-char2-17325-independent.js",
+  "smallTwists": "verify-square-char2-small-twists.js"
+}
