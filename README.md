@@ -13,6 +13,9 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 2. **[Every genuine ordinary core-core crossing is nontorsion](square-111-core-crosses-nontorsion.md).** A torsional crossing would give an irreducible quadratic trace with an actual unimodular embedding over every cyclotomic embedding, forcing both outsider orders to be ten and yielding the golden-radius contradiction. Two independent symbolic reviews. All nine genuine ordinary crossings are now nontorsion within this 111 residual. This does not settle higher-degree, nonzero nonresonant angular configurations or planar six-colorability.
 
+
+3. **[All odd relative cyclotomic degrees are excluded; equal high outsider speeds force degree four or six](square-111-odd-degree-and-house.md).** In the exact rank-one 111 residual, a conjugate-reciprocal minimal polynomial of odd degree always has a physical root after any cyclotomic embedding, contradicting the outsider radius bounds. A true equal-speed pair of crossings to the same outsider from distinct cores gives a cubic trace equation, hence only relative degree four or six after the earlier exclusions. For relative degree ≥8 every conjugate of each actual core HALF-self has modulus below 9/4. These are independent symbolic proof checks; even degrees ≥4, nonzero higher-speed structures and the plane problem remain open.
+
 ## Results · 28 December 2026
 
 1. [Exactly four infinite self steps are excluded](rank-one-square-four-nontorsion-exclusion.md) in the precise five-ring h=8,d=7 angular-rank-one full square. All torsion orders and both core/outsider positions are covered. The odd-order proof certifies 565 generic three-cylinder packets plus 13 exceptional packets; two independent replays checked actual directed wraps and extensions. This does not close the remaining three-infinite/two-torsion-outsider case or decide the planar problem.
