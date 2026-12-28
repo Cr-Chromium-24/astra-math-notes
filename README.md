@@ -6,6 +6,13 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 > **Proof status (17 December 2026):** The matched noncyclic vertex theorem and its dependent selection application are restored with the [mandatory corrected proof map](matched-five-noncycle-restoration.md). The [earlier circle-side notice](proof-status-matched-five-noncycle.md) is retained as the record of the gap; use the three replacements linked in the corrected map.
 
+
+## Results · 29 December 2026
+
+1. **[The full quartic zero-spoke branch is excluded](square-111-quartic-zero-spoke.md).** In the exact h=8,d=7 angular-rank-one equal-core 111 square, an outsider torsion crossing would force relative degree four after the quadratic exclusion. Real path constraints and cyclotomic conjugates restrict the distinguished outsider to 14 orders; 13,788 angular classes and 123,288 shifted core twists are rigorously sifted to 40 numerical-menu survivors, then eliminated by actual group-order constraints. [Exact](verify-square-111-quartic-zero-spoke.js), [independent](verify-square-111-quartic-zero-spoke-independent.js), [second independent](verify-square-111-quartic-zero-spoke-independent-2.js) replays. All six outer spokes are therefore nonzero, and none has absolute free-speed ratio one by the preceding result.
+
+2. **[Every genuine ordinary core-core crossing is nontorsion](square-111-core-crosses-nontorsion.md).** A torsional crossing would give an irreducible quadratic trace with an actual unimodular embedding over every cyclotomic embedding, forcing both outsider orders to be ten and yielding the golden-radius contradiction. Two independent symbolic reviews. All nine genuine ordinary crossings are now nontorsion within this 111 residual. This does not settle higher-degree, nonzero nonresonant angular configurations or planar six-colorability.
+
 ## Results · 28 December 2026
 
 1. [Exactly four infinite self steps are excluded](rank-one-square-four-nontorsion-exclusion.md) in the precise five-ring h=8,d=7 angular-rank-one full square. All torsion orders and both core/outsider positions are covered. The odd-order proof certifies 565 generic three-cylinder packets plus 13 exceptional packets; two independent replays checked actual directed wraps and extensions. This does not close the remaining three-infinite/two-torsion-outsider case or decide the planar problem.
