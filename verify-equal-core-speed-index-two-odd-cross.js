@@ -1,0 +1,17 @@
+'use strict';
+function audit(){
+ const ck=(b,m)=>{if(!b)throw Error(m)},mod=(x,n)=>(x%n+n)%n,gcd=(x,y)=>y?gcd(y,x%y):x;
+ function fail(M,t,r,k){for(let u=0;u<M;u++){let y=t*u%M;if(3*y<M||3*y>2*M)continue;for(let sg of [-1,1])for(let j=0;j<2;j++){let D=mod(3*u+sg*M+3*M*j,6*M);if(D<2*M||D>4*M)continue;let P=mod(D+2*k*sg*M+6*r*u,6*M);if(P<=2*M||P>=4*M)return false;}}return true;}
+ const specials={"2,1":["01122012012200112200120120","10200101121021021011212202"],"2,11":["00001222011120111111200000","12222110100202202002022111"],"5,4":["01122201201222012201222012","12010120022110100120100121"],"5,8":["01201201201201222201111222","12022010022010010110022110"]};
+ let n1=0;for(let M=2;M<=40;M++)for(let t=1;t<M;t++){let N=M/gcd(t,M);if(N%3===0||[1,2,4,5,7].includes(N))continue;for(let r=0;r<M;r++)if(fail(M,t,r,1)){n1++;if((M%2)&&r===(M-1)/2&&[1,M-1].includes(mod(2*t,M)))continue;let a=specials[Math.min(t,M-t)+","+r];ck(M===13&&a,"one rem");let [f,g]=a,n=2*M;ck(f.length===n&&g.length===n,"len");for(let i=0;i<n;i++)ck(mod(+f[(i+1)%n]-f[i],3)!==2&&g[i]!==g[(i+2*t)%n]&&g[i]!==f[i]&&g[i]!==f[(i+2*r+1)%n],"fg");}}
+ let n0=0,generic=0,extra=[];for(let M=2;M<=192;M++)for(let t=1;2*t<=M;t++){let N=M/gcd(t,M);if(N>=48||M>4*N||N%3===0||[1,2,4,5,7].includes(N))continue;for(let r=1;r<M;r++){n0++;if(!fail(M,t,r,0))continue;if((3*t%M===1&&r===(M-2*t)%M)||(3*t%M===M-1&&r===2*t%M))generic++;else extra.push([M,t,r]);}}
+ ck(JSON.stringify(extra)==="[[13,5,3]]","zero rem");
+ function rect(rows,d,s,r){let n=rows[0].length;ck(rows.length===4&&rows.every(w=>w.length===n&&/^[012]+$/.test(w)),"word");let u=(z,t)=>+rows[z][mod(t,n)];for(let t=0;t<n;t++){ck(u(0,t)!==u(1,t)&&u(1,t)!==(u(0,t+s)+1)%3,"D");
+ for(let l=0;l<2;l++)ck(u(2+l,t)!==u(2+l,t+d)&&u(2+l,t)!==u(l,t)&&u(2+l,t)!==mod(u(1-l,t+r+(l?s:0))+l,3),"P");}}
+ const genericSeeds=[["00010","21202","12102","02021"],["010010","202202","102102","021021"]],simpleSeeds=[["021","102","210","210"],["0211","2102","1020","1010"]];
+ for(let [seeds,d,s,r]of [[genericSeeds,1,-3,2],[simpleSeeds,1,1,0]]){let w=Math.max(Math.abs(d),Math.abs(s),Math.abs(r),Math.abs(s+r));for(let a of seeds)for(let b of seeds){ck(a.every((v,i)=>v.slice(-w)===b[i].slice(-w)),"seam");rect(a,d,s,r);rect(a.map((v,i)=>v+b[i]),d,s,r);}}
+ const small=[["02002000","20221221","10210212","02102102"],["0001111220","2120020101","1210202012","0202101012"],["02010012222","21222200001","10102121010","12101021212"],["0122120222200","2000011110121","1210202101012","0212102021212"],["02211021002010","20002110211222","21020210210101","02121021020101"],["0010110110122220","1202002002000012","2121021021210101","2021210210212121"],["00011012222022022","21202200001211211","12102121010210210","12020121212102102"],["0200201111221202010","2122122220110111222","1021010202102010102","0210210101021020101"]];
+ ck(small.map(w=>w[0].length).join()==="8,10,11,13,14,16,17,19","low N");for(let w of small)rect(w,1,-3,2);rect(["0110120102221","1001201221100","2022012011012","0120012112012"],5,1,3);
+ let mech=0;for(let n=8;n<=85;n++)if(n%3)for(let s=2;s<n-1;s++)if(gcd(n,s)===1){let a=1;while(a*s%n!==1)a++;let k=1;while(k<=n/3&&(3*(k*a%n)<n||3*(k*a%n)>2*n))k++;ck(k<=n/3,"sector");let U=Array.from({length:n},(_,t)=>Math.floor(3*k*(a*t%n)/n)%3),V=U.map((_,t)=>(U[(t+s)%n]+1)%3);let A1=U.map((u,t)=>3-u-V[t]);rect([U,A1,V,U].map(x=>x.join('')),1,s,0);mech++;}
+ return {k1FiniteSurvivors:n1,k0FiniteTests:n0,k0Generic:generic,k0Extra:extra,mech};}
+if(typeof module==="object"&&require.main===module)console.log(audit());

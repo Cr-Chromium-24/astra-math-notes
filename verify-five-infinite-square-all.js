@@ -1,0 +1,6 @@
+/* Standard Node.js, no packages or network; all inputs are beside this file. */
+"use strict";
+const {spawnSync}=require("node:child_process");
+const jobs=[["verify-five-infinite-square-30-panels.js","five-infinite-square-mod81-words.json","five-infinite-square-mod27-low3-words.json"],["verify-teich-chord-rigidity-at-three.js"],["verify-five-infinite-square-depth-three.js"],["verify-five-infinite-square-critical-cube.js"],["verify-five-infinite-square-equal-intermediate.js"],["verify-five-infinite-square-distinct-menus.js"],["verify-five-infinite-square-local-closure.js"],["verify-five-infinite-square-joint-twist-transfer.js","five-infinite-square-mod81-words.json","five-infinite-square-mod27-low3-words.json"],["verify-five-infinite-square-joint-twist-enumeration.js"],["verify-five-infinite-square-81-reconstruction.js","five-infinite-square-mod81-words.json"],["verify-five-infinite-square-generic-fibers-independent.js"]];
+for(const [script,...args] of jobs){const r=spawnSync(process.execPath,[script,...args],{cwd:__dirname,stdio:"inherit"});if(r.error)throw r.error;if(r.status!==0)throw Error(script+" failed: "+r.status);}
+console.log("PASS: "+jobs.length+" component checkers completed");
