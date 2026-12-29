@@ -1,0 +1,124 @@
+{
+  "statement": "Author exact complete continuous sorted six-height signed lemma on [1/4,29/50], amended skew palette with corrected cross-cutoff amplitude guard; alternate pairwise lower/upper term proof. Subsequently passed two independent mathematical and executable audits.",
+  "denominator": 68719476736000,
+  "root": [
+    250,
+    580,
+    6
+  ],
+  "scale": 68719476736,
+  "n": 6,
+  "rootMasks": "0..31; complement reflect a↔b−a",
+  "actualExecution": "Deterministic segmented V8 execution from root with candidate30relative (relative batch source), then at first unresolved depth54 node 1665788 exact fine candidate stage. Bootstrap fine call solved its sole remaining mask without repeating old node or other counts. Later resume source same rule when nodes>=1665788 and d>=34. Full tree empty; standalone is compile-checked and deterministically equivalent, not separately rerun end-to-end by author. Independent full replay requested.",
+  "firstStage": {
+    "source": "verify-skew-30-relative-historical-batch.js",
+    "batches": [
+      100000,
+      200000,
+      300000,
+      300000,
+      300000,
+      300000,
+      500000
+    ],
+    "halt": {
+      "nodes": 1665788,
+      "pass": 837239,
+      "dep": 54,
+      "skewLeaves": 111336,
+      "skewNodes": 111685,
+      "testCount": 116605160,
+      "boundsCount": 19376561,
+      "strengthen": 66919,
+      "tries": 5802546,
+      "skewCalls": 1110714,
+      "skewCert": 3563395,
+      "skewMasks": 9707045,
+      "frontier": 33,
+      "currentMask": [
+        8
+      ],
+      "L": [
+        20302444625920,
+        27178754375680,
+        29149741711360,
+        30157381304320,
+        34043991162880,
+        37100128829440
+      ],
+      "H": [
+        20313517588480,
+        27189827338240,
+        29160814673920,
+        30168454266880,
+        34055064125440,
+        37111201792000
+      ]
+    },
+    "lastBudgetActuallyProcessed": 165788
+  },
+  "exactBootstrapReplay": {
+    "nodes": 1665788,
+    "pass": 837240,
+    "skewLeaves": 111337,
+    "skewCert": 3563396,
+    "frontier": 33,
+    "fineCalls": 2,
+    "fineTests": 2,
+    "finePass": 1,
+    "unchangedFrontier": true
+  },
+  "secondStage": {
+    "source": "verify-skew-30-relative-fine-historical-batch.js",
+    "batches": [
+      100000,
+      500000,
+      500000,
+      500000
+    ],
+    "checkpointNodes": [
+      1765788,
+      2265788,
+      2765788,
+      2774445
+    ],
+    "lastBudgetActuallyProcessed": 8657
+  },
+  "finalSource": "verify-signed-wave-six-heights-30.js",
+  "expected": {
+    "nodes": 2774445,
+    "pass": 1395296,
+    "dep": 54,
+    "skewLeaves": 192363,
+    "skewNodes": 193243,
+    "testCount": 194211150,
+    "boundsCount": 30725160,
+    "strengthen": 104214,
+    "tries": 9682347,
+    "skewCalls": 1899596,
+    "skewCert": 6149779,
+    "skewMasks": 17174376,
+    "fineCalls": 621,
+    "fineTests": 621,
+    "finePass": 153,
+    "roots": 7770,
+    "front": 0
+  },
+  "independentFullRootReplays": [
+    {
+      "review": "thirty-directions-and-rank-seventeen-cold1.md",
+      "runtime": "Node 24.24.0",
+      "elapsedSeconds": 71.753,
+      "exitCode": 0,
+      "allExpectedCountersMatched": true
+    },
+    {
+      "review": "thirty-directions-and-rank-seventeen-cold2.md",
+      "runtime": "Node 24.24.0",
+      "elapsedSeconds": 74.033,
+      "exitCode": 0,
+      "allExpectedCountersMatched": true
+    }
+  ],
+  "historicalSources": "Function bodies with supplied state and budget; complete standalone is the finalSource."
+}
