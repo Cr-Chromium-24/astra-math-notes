@@ -1,0 +1,106 @@
+# Nonzero V-zero larger-class cores: complete rank-three mixed pair compression and wide-class scalar-six extension
+
+Author theorem, 30 December 2026 Beijing. We now allow genuinely nonzero ambient residue directions in K. If every such direction belongs to an equal-residue genuine proportional pair of the bad rank-three core, compress these pairs into actual half-sum vectors. A new rank-three mixed-band lemma solves ALL compressed cardinalities, even the rank-one/four-vector exception. This gives a full scalar-six-band (hence W) for ANY such paired core when the larger V-zero class has true half-compressed projected total coefficient length at least three; in particular every class size≥3 in this structure. Also gives it in the true two-slot length-two case with equal ambient residues. No absolute total-direction bound, no actual-rank or physical-angle sampling, and no arbitrary mixed-length six-band assertion. Remaining non-pair residues, and low-length two-slot unequal-residue cases, are not claimed closed.
+
+## 1. Actual setup and half-compression of the genuine rank-three core
+
+Use the established exact fullspan setting from `fullspan-vzero-larger-class-all-zero-halfmenu-complete.md` (both independent audits PASS in its all-zero scope). D is a finite indexed menu of distinct unoriented genuine planar unit vectors, G=<D>_Z free rank r, |D|=2r+4. T is an actual ambient G/2G residue basis. Its complement J spans rational rank r, true relation rank4, no rational coloops. Write b_T for the character assigning every T residue one. The nonempty bit-one set Z_b in J lies entirely within one true rational relation-column proportionality class P (possibly including bit-zero members). We study |P|≥2. Put K=J minus P. In the no-P residual K spans rank r−|P|+1, genuine relation rank3, every direction a rational noncoloop, and K itself lacks three-band (otherwise centralize K and the proper subset P minus Z_b freely over it, remaining directions separated by b_T). Thus K's true nonzero integer relation columns are primitive, and any rational proportionality class has total weight≤2, by the reviewed rank-three bad-threeband primitive-deletion and class theorems. We use no rank-four version of this property.
+
+NEW structural premise in this paper: every k∈K of genuinely nonzero ambient residue lies in a two-member true proportionality class of K whose two indexed members have EQUAL ambient residues. Thus K's nonzero residue directions split into genuine disjoint active pairs; all remaining directions of K have zero ambient residue. Let the number of active pairs be g≥1 (the g=0 case already fully reviewed). Orient the two directions u_i,v_i in each pair so their true integer K relation columns are equal (the class weight≤2 and primitivity give equal weights ±1 after orientation). Their ambient residues remain equal.
+
+Let Z_K be the remaining zero-residue directions of K, and define the INDEXED compressed list A by
+    A_s = {z/2:z∈Z_K},
+    A_p = {a_i=(u_i+v_i)/2 : active pairs i},
+    A = A_s ⊔ A_p.
+All are ACTUAL members of G: singleton residue zero, equal pair residues. Every a_i nonzero (distinct original unoriented unit axes cannot be antipodal); its length strictly less than1 by the strict triangle inequality for distinct unit vectors, whereas every a∈A_s has length1/2. Indexed duplicates among virtual sums and half-singletons are permitted. Do not replace them by a distinct-vector assumption.
+
+Let F={u_i:active i}. These directions are rationally independent modulo span_Q(A). Indeed the invertible rational change of indexed generators from each pair u_i,v_i to u_i,a_i (and singleton z to z/2) transforms every rational relation of K to one with its u_i coefficient zero because each original pair's coefficients equal. Hence every rational relation of A+F has coefficients zero on F. Put H_A=<A>_Z and H_c=<A,F>_Z=H_A ⊕ ⊕_i Z u_i (a genuine actual direct sum). Then K⊂H_c (z=2a, v_i=2a_i−u_i), and 2H_c⊂H_K=<K>_Z (2a_i=u_i+v_i, 2u_i in H_K). Its rational span equals span K.
+
+There is an EXACT integer relation-lattice isomorphism between compressed A and original K. Multiplying an actual relation on A by two gives the identical singleton coefficient on z and the identical pair coefficient on BOTH u_i,v_i. Conversely every original integer relation has equal coefficients on each oriented pair, and division by two gives an actual relation on A. These maps inverse on literal integer coefficient rows, no rational saturation factor. In particular A has true relation rank3. Each compressed relation column is primitive and nonzero, being the literal original singleton column or one of the repeated pair columns in the corresponding true row basis. Since A contains nonzero vectors its rank≥1, hence n=|A|≥4. These facts still hold with any coincident virtual sums.
+
+The mixed phase target for this compressed list is
+    f(a) ∈ W_arc=[1/6,5/6]              (a∈A_s);
+    2 f(a) ∈ I=[−1/3,1/3] mod1         (a∈A_p).          (Mix)
+Equivalently the pair allowance for f(a) itself is the closed union [−1/6,1/6]∪[1/3,2/3] modulo1. It contains every sixth residue, including zero. We prove (Mix) for this A at arbitrary cardinality below.
+
+## 2. Complete rank-three mixed compressed-list theorem
+
+In the current A (actual rank3 relation lattice with every column primitive, nonzero actual indexed vectors of specified lengths, ≥1 pair slot), there exists a genuine circle phase on H_A meeting (Mix). We make no general claim about arbitrary mixed lengths or any rank-four primitive column property.
+
+### 2.1 Actual binary/ternary CRT construction when compatible
+
+Let T_s={a∈A_s:a∈3H_A}. Suppose there exists a binary functional β on H_A/2H_A taking ALL T_s values one. Start assignments β=1 on all singleton slots, β=0 on all pair slots. The residual in actual modulo2 relation-row space F2³ is the sum of all singleton columns. Allow changes freely on pair slots and on A_s outside T_s. Assumed feasibility of β=1 on T_s means precisely that these allowed columns can cancel the residual (actual binary character iff assigned values annihilate the COMPLETE genuine residue relation kernel). Quotient the row space by the span of all pair columns. This span positive-dimensional since g≥1 and every such full integer column primitive and thus nonzero mod2. Quotient dimension≤2. Represent residual there using at most TWO singleton columns outside T_s (choose a subset of a basis for their projected span). Flip those singleton bits to zero and then select pair bits to cancel remaining full residual. We obtain a genuine β as desired, all but at most two singleton bits one. Choose a ternary functional θ on H_A/3H_A nonzero on those at most two flipped singleton residues; they are nonzero by definition, and ≤2 forbidden annihilator hyperplanes each fraction1/3 cannot cover the dual. Then f=β/2+θ/3 genuine. Each singleton has a nonzero sixth phase (β=1 or θ≠0), hence weak. Every pair slot has a sixth phase, whose double is 0 or a signed third, hence nearzero as required. This gives (Mix).
+
+If this compatibility fails, T_s nonempty. Put A0={a∈A:a∈3H_A}, t=|A0|. Every such zero residue contributes its independent coordinate row to the actual relation kernel mod3 of dimension3, so t≤3. If t=3, all residue relation rows supported on those three entries; every remaining column zero mod3, contrary to primitive columns and n≥4. Thus 1≤t≤2. If t=1, its unique zero entry a0 belongs A_s because T_s nonempty.
+
+### 2.2 Exact ternary lists and legitimate small baselines
+
+Use any actual row-space basis of the COMPLETE F3 residue relation kernel beginning with t coordinate rows on A0. For a outside A0 let c_a be columns in remaining d=3−t rows. Every such column nonzero, because the first t coordinates zero there, and full integer columns are primitive and thus stay nonzero mod3 after any invertible row basis change. For free actual character baseline f0, choose
+    L_a={j∈F3: f0(a)+j/3 satisfies its particular allowance in (Mix)}.
+Each such list has ≥2 elements: for singletons the three equally spaced phases avoid an OPEN bad arc length1/3 except at most one; for pair entries the doubled thirds are still equally spaced, and its forbidden OPEN doubled arc is strict central length1/3. At f0(a)=1/2 the list is FULL F3 for either slot type. Already good at f0 allows j=0.
+
+Any at most TWO required baseline constraints can be met simultaneously: for each singleton nonzero actual vector evaluate f(a) under Haar on the character torus; the evaluation is surjective onto the circle (divisibility/free actual rank), so its bad open arc has measure1/3. For a pair evaluation use nonzero actual 2a, same fact. Union of two bad sets has measure≤2/3, so a legitimate actual f0 exists. This works even with virtual repeated vectors. When two specified vectors are rationally independent, we can instead assign exact phases on their actual free direct sum and extend by divisibility.
+
+We fix zero corrections on A0 (make them good by baseline) and seek Σ c_a j_a=0 on remaining list variables. This annihilates the COMPLETE genuine ternary relation kernel, so it defines an actual γ on H_A/3H_A and f=f0+γ/3 solves (Mix). The nested projective-line rule: two ≥2-element subsets of F3 have sum all F3. Reserve two or more nonzero proportional indexed columns in an active space, solve the rest modulo that line, then correct residual with the reserved full line. Projected zero columns can choose any allowed value, compensated in reserved lines. A single residual column may instead be required good in baseline and set j=0.
+
+### 2.3 t=2
+
+Baseline both A0 good (two constraints by Haar). Residual d=1, every outside column nonzero, at least n−2≥2 such indexed columns. Their ≥2-element lists fill the line. Thus zero total attainable.
+
+### 2.4 t=1, repeated lines or rationally independent full list
+
+Here d=2, only a0 zero residue. If any repeated nonzero projective line among outside columns, reserve it. Modulo that line dimension≤1. If at least two nonzero projected columns, their lists fill; if only one, add this one's allowance to the a0 baseline (two constraints) and choose j=0; if none, trivial. Correct with reserved line. This handles repeated cases including rank1 projected span.
+
+Otherwise all outside indexed columns distinct projective lines, so their number is3 or4 (n≥4, at most four lines in F3²). If some a outside A0 is rationally independent of a0, set both exact phases1/2 on their actual free direct sum and extend to H_A. a0 weak, selected a full list. Modulo its line, remaining at least two indexed columns are nonzero in dimension1, with lists≥2 filling that line; correct residual using the selected FULL list. Done.
+
+### 2.5 Final rank-one four-slot exception: an explicit phase
+
+Only remaining case all A vectors rationally proportional to a0 (a singleton of length1/2), so rank_Q A=1 and relation rank3 force n=4. Other three indexed vectors necessarily pair slots: another genuine singleton half-unit of distinct unoriented original axis cannot be rationally parallel to a0. Let H_A=Z g, orient a0=n0 g, n0>0, and other three a_i=n_i g with n_i>0 (signs of pair entries do not affect their symmetric nearzero doubled allowances). Since t=1, a0∈3H_A and all n_i for i≥1 nonzero mod3. Incompatibility of the binary construction when T_s={a0} means a0 has zero residue also in H_A/2H_A (otherwise some binary character assigns it one). Hence n0 divisible6. Put real ratios r_i=n_i/n0; then 0<r_i<2 because their pair-sum half-lengths strictly less than1 while a0 length1/2.
+
+We construct a phase of the generating g of form
+    f(g)=k/6+s/n0 mod1,        k∈{0,1,2},   s∈[1/6,5/6].
+Then f(a0)=s weak since n0 divisible6. For each pair doubled phase is
+    2f(a_i)=k n_i/3+2 r_i s mod1.                         (2)
+All n_i nonzero mod3. A small ratio means r_i≤1 and a large ratio r_i>1.
+
+Initially take s=1/6. The base doubled phase 2r_i s=r_i/3 belongs to (0,1/3] for a small ratio or (1/3,2/3) for a large ratio. A small ratio is good at k=0 and at least one nonzero k (choose the shift −1/3; at the endpoint1/3 both nonzero shifts good). A large ratio is good at BOTH nonzero k (shifts ±1/3). Thus if all three small, use k=0; if at least two large, choose a nonzero k accommodating the possible remaining small. If exactly one large c and two small, the only potential problem is opposite preferred nonzero k on the two small; it is handled below. Let m be the larger of their small ratios.
+
+If c≥2m, choose s=1/(3c) in (1/6,1/3) (endpoints included if ratio bounds attain them; here c∈(1,2)). Then k=0 gives the large double phase2/3 good, and both small double phases ≤2m/(3c)≤1/3 good. If instead c<2m, choose s=1/(6m) (m>1/2, m≤1, so s∈[1/6,1/3)). The largest small reaches exactly1/3, hence BOTH nonzero k good. Other small has double phase≤1/3, so at least one nonzero k good. The large double phase c/(3m) is strictly between1/3 and2/3 (c>1≥m and c<2m), so both nonzero k good. Choose the common nonzero k. This satisfies all three pair constraints in (2) and a0 weak. All choices define a genuine actual character on the cyclic group H_A. No approximation or frequency search; this is the short remaining case using only physical ratio bound r_i<2 and unique nonzero mod3 residues.
+
+Thus (Mix) has been proved for all compressed A cardinalities and ranks under §1's exact structural premise.
+
+## 3. Restore the paired slots and extend the outer class by true rank-one row
+
+Given f_A solving (Mix), for each active pair a_i=(u_i+v_i)/2 its doubled phase belongs to I=C+C mod1. Choose f(u_i),f(v_i) BOTH central with sum 2f_A(a_i). Since the u_i are rationally independent over span A, prescribe such u_i phases on the literal direct sum H_c=H_A⊕⊕ Z u_i, then v_i=2a_i−u_i has the prescribed phase. This gives a genuine phase on H_c, all original paired K directions central, and the reference half-root on each zero singleton z=2a will be weak.
+
+Recall original P proportional class as in the reviewed all-zero larger-class theorem. Let w=(w_p:p∈P) be its TRUE projected generator into actual H_K, all entries nonzero. (Choose primitive integral class column v_Q and actual full basis of J's relation lattice; projection of true rows is Z w since evaluation of v_Q on integer coefficient vectors is onto Z. This is exactly true relation projection into H_K.) Since H_K⊂H_c and 2H_c⊂H_K, the new actual projected lattice into H_c lies between Z w and (1/2)Z w and is hence Z w' where w'=w or w/2 (integer latter). In particular no arbitrary rational rescaling. Its rank one and true anchor h=Σ w'_p p belongs to H_c.
+
+If Σ|w'_p|≥3, its single true row equation with p phases central is solvable over our fixed genuine f on H_c for any anchor value: their real weighted interval sum length≥1. This gives a genuine circle character on H_c+<P> by the exact projection presentation (all true cross relations multiples of w', no saturation). Extend consistently to G. Choose actual half-root θ0=f/2 on a G basis. Then:
+- every zero singleton z=2a has θ0(z)=f_A(a) weak, unchanged by any actual binary shift since z residuezero;
+- every paired K direction has f central, so BOTH weak half roots allowed;
+- every P direction has f central, so BOTH weak half roots allowed;
+- T is an actual ambient residue basis, each generator has at least one weak half-root. Choose those T bits independently and form one true ambient binary character γ. All paired/P free-root directions remain safe at whatever γ values are actual. Thus θ=θ0+γ/2 true scalar six-band.
+
+This solves all |P|≥3 under the paired K structure; and all smaller |P|=2 with this actual half-compressed generator total length≥3. It does not need P residues independent, or the pair-neighbor supports disjoint, or any generalized odd C block premise.
+
+## 4. Additional complete low-length case when the two outer residues are equal
+
+For completeness the following useful exact extension covers the low-length pair with EQUAL ambient residues; it does not assume the outer residue-neighbor sets are pair blocks.
+
+Suppose P={p,q}, w'=(1,1) after orientation, h=p+q∈H_c, and β_G(p)=β_G(q). Both p and q share a nonzero residue with b_T value one (since Z_b nonempty). Then the whole D still scalar-six-band. Fix any actual phase on H_c obtained in §3 (weak singleton halves, paired K central). If f(h)∈I=C+C, choose p freely central and q=h−p central, independent p over V_K because the true relative projected rank is1 and both coefficients nonzero. Finish exactly as §3.
+
+If f(h) strictly central, the same genuine equal-outer-residue free-phase parity argument of the already audited larger-class all-zero theorem §3 applies with H_c replacing H_A and with the paired K directions now providing BOTH weak-safe half roots. Details to ensure its interface: choose a fixed rational-real lift ℓ_c of the genuine phase on H_c using a true free group basis; extend by ℓ_t(p)=t on span_Q G=span_Q H_c ⊕ Q p for all t mod1∈C. Then q=h−p strictly noncentral. All fixed singleton halves weak and paired K directions have doubled phase central, so a reference ℓ_t/2 and any ambient binary shift are safe on K. Let N⊂T be the common coordinate support of p,q residues. If any x∈N has doubled phase central for some t, its freely selectable root bit can enforce the unique required q bit, p free, all T bits safe, giving scalar6. Thus failure forces every such x noncentral for every allowed real t. Write x=h_x+λ_x p with h_x∈span_Q H_c. Varying integer lifts of t, and its full length1/3 central interval, forces λ_x=0,±1: denominator≥3 gives enough equally spaced alternatives; denominator2 generates two closed arcs each length≥1/6 and gaps at most1/3; integer |λ|≥2 covers length≥2/3. All would meet closed C. For λ_x=±1, always avoiding C across the central p interval forces the base phase ℓ_c(h_x) strictly central (sum/difference of C equals I). 
+
+If all phases fail, discrepancy between the required unique q bit and T-neighbor required bits is always one. For a noncentral doubled phase with real lift t_d=m+s, |s|<1/3 and integer m nearest, its unique weak-safe bit relative to the actual real half-lift is 1+m mod2. Changing p real lift t→t+1 toggles q's required bit and exactly those neighbor x with λ_x=±1. Discrepancy must stay one, so ODD number of such neighbors, hence at least one. Now keep the same real lift ℓ_c and independently give q central real variable instead, p=h−q strictly noncentral. At that same x (equal neighbor sets), expression x=h_x+λ_x h−λ_x q forces base phase ℓ_c(h_x)+λ_x f(h) strictly central. Yet both preceding terms ℓ_c(h_x) and f(h) strictly central, so their sum or difference strictly nearzero. Contradiction. This argument needs no h in original H_K, nor actual membership of h_x, since we keep one genuine rational-real lift fixed and all variations are actual G characters.
+
+Thus the paired-compression family is also excluded whenever the half-compressed projected length2 outer pair has equal ambient residues, regardless of whether its original generator was (1,1) or (2,2). The case of unequal p,q residues at length2 is not asserted solved here.
+
+## 5. Structural significance and exact corollary to residue-row rank one
+
+Under the original fullspan no-P setup, our new paired premise holds automatically if every ambient T-coordinate residue row on K has rational relation-column support rank at most ONE. Indeed each nonempty such row lies entirely in a true proportionality class, which has ≤2 primitive columns. Their mod2 reductions are equal and nonzero within the class. Evaluating that coordinate on every true K relation yields zero mod2, so any nonempty support must be exactly BOTH directions of a two-member class. Hence any nonzero-residue K direction has its true partner with identical ambient residue (every basis-coordinate bit simultaneously identical on both), and others are zero. If no nonempty row, the already fully reviewed all-zero theorem applies. In particular, for |P|≥3 this rules out all hypothetical no-W families whose K coordinate rows all have support rank≤1, and also any such family satisfying the broader equal-paired structural premise regardless individual row ranks. A surviving |P|≥3 nonzero-K case MUST contain an active residue outside this paired structure, and a row of support rank≥2. This is a structural branch exclusion uniform in total rank, not just a finite direction bound.
+
+The proof uses genuine rank-three primitive bad-core columns/class bounds, actual relation-lattice correspondence, the old verified zero-winding implication of true scalar-sixband, and elementary CRT/Haar/finite field sums. No new external theorem or numerical enumeration. The small rank-one compressed exception was solved explicitly, no finite ROOT escape. Remaining larger-class K with non-paired residue directions, and two-unit projected length2 with UNEQUAL ambient residues, do need further work. This manuscript does not claim the whole density-four, fullspan or plane problem solved.
+
+---
+Research and independent checks assisted by OpenAI GPT-6.2 Astra Ultra. This working manuscript or review is not a peer-reviewed publication. Review date: 30 December 2026 (Beijing).
+
