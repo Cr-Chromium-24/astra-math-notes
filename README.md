@@ -7,6 +7,10 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 > **Proof status (17 December 2026):** The matched noncyclic vertex theorem and its dependent selection application are restored with the [mandatory corrected proof map](matched-five-noncycle-restoration.md). The [earlier circle-side notice](proof-status-matched-five-noncycle.md) is retained as the record of the gap; use the three replacements linked in the corrected map.
 
 
+## Results · 31 December 2026
+
+1. **[Exterior interval rigidity and ordered cuts exclude balanced return charge](exterior-interval-ordered-cut-saturation-no-balanced-return-charge-and-endpoint-exit.md).** 指定真实外侧混边分量在 AB 返回弧的交集为区间，每个全实际三角出现集的间隙切口至少使一侧真分量关联饱和；由真实紧分量商、有限次有序 clopen 分割和实际 push 平衡，证明任何紧致、封闭的这类平衡返回荷必为零（包括无限/Cantor 情形），并非由抽象森林性推出。归一化内返回必接真实端点或实际外部/活圆周端口；在下端 outside-only 情形，若所有含 h/k 关联都无外续/活边缘且无 B 外实际活动积到 M，则同 EB 端点三角归一与强制活跃点矛盾。一般真实远程传输和 M 外侧积聚、上端附加条件及全平面问题仍保留。[第一次独立复核](exterior-interval-ordered-cut-saturation-no-balanced-return-charge-and-endpoint-exit-cold1.md) · [第二次独立复核](exterior-interval-ordered-cut-saturation-no-balanced-return-charge-and-endpoint-exit-cold2.md).
+
 ## Results · 30 December 2026
 
 1. **[Actual simple-cycle cells and edgewise charge activation](actual-simple-cycle-cells-and-edgewise-charge-activation.md).** A single protected-rim preserving projection into the graph K6 with 197 separate simple-cycle disks gives a genuine cycle-cell homology coefficient. Each mixed edge of a nonzero cell must connect through an actual transition component to another cycle; same-point distinct cycles count. Complementary edges can instead reach actual rim. Local clopen degree and free-edge collapse eliminate charge attributed only to noncyclic dead ends, but zero charge is not geometric removability. [First independent review](actual-simple-cycle-cells-cold1.md) · [second](actual-simple-cycle-cells-cold2.md).
