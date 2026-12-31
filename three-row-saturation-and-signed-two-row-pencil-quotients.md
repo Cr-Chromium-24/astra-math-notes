@@ -1,0 +1,72 @@
+# Deleting rows from a genuine four-point pencil: common three-row lattices and signed two-row quotients
+
+Research and independent checks assisted by OpenAI GPT-6.2 Astra Ultra. Working manuscript or review, not a peer-reviewed publication. Review date: 1 January 2027 (Beijing).
+
+1 January 2027. The results are necessary under failure of an old circle-phase certificate. They do not assume a bound on the number of unit directions. They apply, in particular, before distinguishing compatible weight-two external words from other external codes.
+
+## 1. Setting
+
+Let F be finitely many distinct unoriented Euclidean unit axes, with signed representatives in the plane. Let H be their integer span, a free abelian group, and write v(x) for x modulo 3H. Let L be all genuine loops (v(l)=0), D their rational span. Assume the only rational circuit of L is a triple I, with L minus I independent modulo the circuit plane D_I. In the usual hereditary mixed setting this note concerns |F|=2r+m, |X|−a(X)−b(X)≤m, where r=rank H and a,b denote physical rational and genuine ternary rank; |L|−a(L)=1 and m−1=2. The proof only uses the following partition properties.
+
+The nonloops are partitioned into B, a rational basis modulo D, and A, a genuine ternary spanning list of nullity two. The four noncoloops of A are Z, precisely the four distinct projective points of a ternary plane T. The remaining A marks are called coloops; their tags form a basis of a direct complement to T. Write π for rational projection along span_Q B onto D. An old phase is a circle character on H sending every mark into C=[1/3,2/3] modulo one or to exact zero, with all its zero marks rationally independent. Failure below means *no such phase*, not a failed search. Genuine shifts are characters given by a covector on H/3H divided by three. They fix all L, preserve the grid on B, and can centralize the true coloops independently after the shift on T has been chosen.
+
+Write K_R=⟨B,R⟩_Z for any subset R of Z; K=K_Z. Put M_R=K_R+⟨L⟩_Z and M=M_Z. In the cyclic residual we assume πZ spans the axis P=Qi for one i in I, and write b₁,b₂ for the two other I axes. The preceding axial result (*Axial third-submultiple rigidity for genuine loop shells, and an equal-height extension*, §5) proves that if p generates Σ_Z Zπz then (πz/p modulo 3)_z is a nonzero true covector on T. In particular at least three of the four physical projections πz are nonzero; possibly all four are. The preceding actual three-row transverse result (*Real transverse pair rigidity and a cyclic release quotient for the genuine four-point pencil*, §4) establishes i∈3K_R for every triple R. We do not assume that divisibility for pairs. No claim relies on an external-word sparsity or nongrid-coloop hypothesis.
+
+## 2. A four-line fact with one missing grid row
+
+For any three selected true rows R, their bad lines in T* for a baseline ternary on them have the three distinct directions belonging to their vanishing covectors. A fourth fiber is any of the three parallel lines on which the value of the true shift at the omitted tag is fixed. If the three bad lines are not concurrent, their three pairwise intersections lie on three distinct fourth fibers: two such intersections differ along their common bad line, which is not parallel to the fourth fiber. Each fourth fiber therefore contains a collision of bad points, so at most two of its three points are forbidden. Thus every fourth fiber can centralize the three selected grid rows. If the three bad lines concur at q, the fiber through q can also centralize all three, since only q is forbidden on it.
+
+In the concurrent case normalize the true shift by q so the selected baselines are all zero. Let z₀ be the omitted mark and let Y be an integer combination of any two selected rows representing v(z₀) in T. Then the omitted baseline after this normalization is f(z₀−Y). If this value lies in C, the fiber through q centralizes all four at once. Meanwhile if the three original bad lines had not been concurrent, simply choose any fourth shift centralizing z₀, whether z₀ is grid or not. Therefore under failure every permitted character f on H ternary on K_R (with L values in C or zero, zero L independent) has concurrent bad lines on the three rows and satisfies
+
+                 f(z₀−Y) ∉ C.                                      (1)
+
+Indeed all-central Z, independently central A coloops, and grid B would leave only an independent union of B and loop zeros.
+
+## 3. Exact triple saturation and its noncyclic version
+
+**Cyclic theorem.** Under failure, for EVERY triple R of the cyclic residual,
+     
+                 z₀−Y∈3K_R,       K_R=K.
+
+All signed true pencil checks are in 3K_R. In particular every triple of the four cyclic projected coefficients n_z=πz/p has gcd one (not merely a gcd dividing the axial loop multiplier).
+
+Proof. Take any character ternary on K_R, with arbitrary value permitted on z₀ by that restriction. The rational horizontal span span_Q K_R is span_Q B+P, since some selected projection is nonzero; z₀−Y belongs to this span. Also i∈3K_R. Lift the character to a rational-linear real functional on the ambient rational vector space (real representatives on an integral basis of H suffice), then vary the free transverse coordinate in D_I fixing the horizontal span. The b₁,b₂ phases have nonzero commensurate signed speeds; orient them positively and normalize to coprime speeds m,n. For any intercepts the two can both be central, or one central and the other zero. For m≠n the image of C² under (x,y)↦nx−my has length (m+n)/3≥1 and hence contains the prescribed level modulo 1; the primitive level is exactly the orbit t↦(mt,nt) up to translation. For m=n=1, signed intercept distance ≤1/3 allows simultaneous centrality; otherwise setting one zero centralizes the other. The free L coordinates can be centralized independently. Since i=0 and at least one other I mark is live, L zeros are independent. Thus (1) holds for EVERY character trivial on 3K_R, without excluding any values of f(z₀−Y). Its image on z₀−Y is a subgroup of the circle avoiding C; such a subgroup is trivial (any nontrivial finite cyclic subgroup meets C and an infinite subgroup is dense). Characters of a finitely generated abelian group separate points, so z₀−Y∈3K_R. Hence K=K_R. Concurrent bad lines on R for every ternary baseline on K_R similarly give all ternary relations of R modulo 3K_R, by lifting each ternary character on K_R to H; together with the omitted check they generate all Z checks. Projecting K=K_R to P yields the gcd statement.
+
+**General local alternative.** Without assuming πZ cyclic or even nonzero, let U_R be the image-span of I in M_R/3M_R and U be the corresponding span in M/3M. Under failure, if U_R≠0 for any triple R, then M_R=M and z₀−Y∈3M_R, and all true pencil checks hold in M_R/3M_R. Consequently exactly one of the following holds: U≠0 and ALL four three-row local lattices M_R equal M; or U=0 and I⊂3M_R for EVERY R. In the latter case the image of span_Q R in the quotient by span_Q(B,L minus I) must contain the whole image of D_I for every triple. This general statement includes L in M_R and must not be confused with the stronger cyclic saturation excluding L.
+
+Proof. For every ternary character on M_R live on at least one I mark and all its extensions, the grid L zeros are independent, so (1) applies. Such characters exist when U_R≠0 and their restrictions span the ternary dual of M_R/3M_R (the complement of a proper vector subspace spans). Let t be the order of X=z₀−Y modulo M_R, finite since L,B span rationally. For each eligible restriction all t roots of f(tX) are attainable values of f(X), by character extension. For t≥3 an equally spaced t-point coset cannot lie in the open complementary arc (−1/3,1/3). For t=2 two roots of any ternary value include a point of C, as checking the three residues shows. Thus t=1; all eligible restrictions now kill X since it is grid, proving X∈3M_R. Triple concurrence gives the selected true checks by the same spanning argument. This proves M_R=M. If U≠0 then each natural map from M_R to M has at least one nonzero intrinsic I mark in its domain, so the first alternative applies to each R; if U=0, any U_R≠0 would force the same lattice and give a contradiction. For the last rational consequence, take the image of M_R modulo the rational span of B,R,L minus I. Its image is a finitely generated free abelian group generated by the three images of I. If I⊂3M_R this group is equal to its own triple and therefore zero. This is exactly the asserted span containment.
+
+## 4. Deleting two rows
+
+Still in the cyclic residual, let J=K_{ {z₁,z₂} } for ANY chosen pair. Its rational span is horizontal (at least three πz≠0 among all four). Then
+
+* K/J is finite cyclic of order N coprime to three, generated by EITHER one of the two omitted rows.
+* Suppose moreover πz₁ and πz₂ are BOTH nonzero. Put X=z₃−Y₃ and Y=z₄−Y₄, where Y₃,Y₄ are arbitrary integral representatives of the omitted true tags on the two held rows. In 3K/3J both X and Y generate the whole group, and
+     
+                  Y ≡ ±X (mod 3J),      i ≡ 0 or ±X (mod 3J).     (2)
+
+Neither conclusion changes on adding three times any held row to the lifts. The signs in the two conclusions need not coincide.
+
+Proof of the first point. Every triple lattice is K, so J plus either omitted row generates K. The concurrence and true checks modulo 3K from §3 imply X,Y∈3K. Each therefore generates K/J and is divisible by three in that quotient, proving 3∤N. Dividing X by three within the torsion-free lattice K, its class generates K/J since X itself generates. Thus X generates 3K/3J, and likewise for Y. The earlier theorem gives i∈3K as well. Each character of 3K/3J extends to a character f on H killing 3J (circle divisibility). In this way x=f(X) runs over k/N; y=f(Y)=sk/N for a unit s modulo N, and f(i)=tk/N for some residue t. When N=1 all conclusions are immediate.
+
+Normalize the true shift on T by killing the two held baselines, so omitted baselines become x,y. The transverse and free-loop adjustments used in §3 fix all horizontal values. Whenever f(i) is zero or central, they leave L zeros independent. If i is central, any possible I zero is at an off-axis mark, and there is at most one; other free L marks are central. Consequently, if f(i) is central and the two omitted rows can be centralized while at least one of the two held rows is central, there is a successful phase: even if the other held row is zero, its nonzero horizontal projection on P is independent modulo B from an off-axis loop zero. This is where BOTH nonzero projection assumptions enter.
+
+If f(i)=0 we only use the sufficient test which centralizes all four. Orient so the omitted projective tags have held coordinates (1,1) and (1,−1), after harmless row sign changes; C is symmetric. The four ternary shift pairs centralizing the two initially zero held rows give omitted shift pairs exactly (0,±1),(±1,0), in ternary digits. Since N is prime to 3, neither x nor y can be a boundary of C. Any point outside C can be shifted into C by a nonzero grid shift; any point in the open C is already central. If exactly one of x,y lies in C, all four can therefore be central, a contradiction. We have shown
+     
+       tk=0 mod N  ⇒  [k/N∈C] = [sk/N∈C].                        (3)
+
+If f(i) is central, the two omitted tags are independent, so their respective centralizing shifts can be chosen independently. If any pair of such shifts did not vanish identically on T, at least one held grid row would be live, giving precisely the successful phase just described. Hence the only possible centralizing shift is zero: BOTH x,y must lie in the open central third. In particular
+     
+       tk/N∈C  ⇒  k/N∈C and sk/N∈C.                               (4)
+
+If t≠0, its image has some central value. On this value's entire fiber, the x-coordinates form an equally spaced coset of size gcd(t,N), which by (4) fits inside the open central third. Its size must be one. Hence t is a unit. Multiplication by either t or s is now a permutation; the central subsets in (4) thus have the same cardinality and coincide. If t=0, (3) already gives exactly the same central subset for k and sk.
+
+It remains to check that the only units preserving the middle-third subset C_N in Z/N are ±1 when N≥2 is prime to 3. C_N is a block of consecutive residues of length b=(N±1)/3≤N/2, with the sign chosen for integrality. For b≥2, |C_N∩(C_N+h)|=b−1 holds exactly at h=±1: the overlap is max(0,b−dist(h,0)) for this single interval of length at most half the circle. An invertible multiplier preserving C_N carries the shift 1 to such a shift. At b=1 the only possible N are 2 and 4 and the same result holds. Applying this to s (and t if nonzero) gives (2). Reversing any auxiliary orientation only changes signs in (2).
+
+## 5. Consequences and limits
+
+At least three held pairs meet (2); all six do if all four projections are nonzero. In particular, for each qualifying pair the other two projected coefficients agree up to sign modulo gcd(n₁,n₂), and modulo 3J there is an actual signed true check on the two omitted rows and one of the held rows. To see the latter, use the normalized omitted tags (1,1),(1,−1): X±Y then has a held part twice one of the rows; replacing that coefficient by its signed ternary representative changes it by three times a held row. The actual lattice condition (2) is stronger than the projected gcd observation. In particular for a qualifying pair, a nonunit nonzero image of i in 3K/3J is a repair certificate without any ambient bound on indices, directions, or the weights of external codewords.
+
+As an elementary independent check, enumeration of all 27 ordered ternary intercept triples and the three fourth fibers agrees with §2 in all 81 tests. Independently enumerating N=2,…,120 with 3∤N, s a unit and t any residue, and imposing just (3),(4) for every k, gives 470 accepted triples; all have s=±1 and t∈{0,±1}. The interval proof, not the finite replay, gives the unrestricted result.
+
+These necessary tests do not exclude saturated pairs or compatible external pairs in general. They do not show failure in any surviving configuration. They neither prove the density-four general case nor give a lower or upper six-color verdict for the full plane. Separate extension hypotheses are needed to use an old phase for a winding certificate on new marks.
