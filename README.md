@@ -7,6 +7,12 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 > **Proof status (17 December 2026):** The matched noncyclic vertex theorem and its dependent selection application are restored with the [mandatory corrected proof map](matched-five-noncycle-restoration.md). The [earlier circle-side notice](proof-status-matched-five-noncycle.md) is retained as the record of the gap; use the three replacements linked in the corrected map.
 
 
+## Results · 1 January 2027
+
+1. **[Two disjoint true ternary bases at surplus at most three](two-disjoint-ternary-bases-complete-loop-free-surplus-three-and-all-surplus-two.md).** 任意真实平面单位方向菜单有两组不交的模三基时，余量≤2允许零残量标记，或者余量3且无零残量标记，都存在真实三元字符且其零标记有理独立；在非3倍外标高度与环境嵌入条件下得到全 P。未证明一般最小 nonW 自动有两基，余量3含 loop 尚未覆盖。[原复算](verify-two-disjoint-ternary-bases.js) · [独立复算一](verify-two-disjoint-ternary-bases-cold1.js) · [独立复算二](verify-two-disjoint-ternary-bases-cold2.js) · [独立复核一](two-disjoint-ternary-bases-complete-loop-free-surplus-three-and-all-surplus-two-cold1.md) · [独立复核二](two-disjoint-ternary-bases-complete-loop-free-surplus-three-and-all-surplus-two-cold2.md).
+
+2. **[No global cutpoint, two true frontier rails and fresh active-cycle dichotomy](lower-gate-no-global-cut-full-two-rail-lenses-and-fresh-active-alternative.md).** 真实极小分隔集 K 无全局割点；局部双门截片中连单侧间隙端也恰二分，每个填块边界恰为两条真正色域边界连续统，包含整个物理圆弧。每个厚间隙至少含两个不同的真实活动支撑点；任一双侧积聚门要么是真 CD 圆弧邻域，要么有无穷厚块收缩并在每个适用新 EB 中属于真实循环活动支撑，不主张点原子或厚块存在性。整平面六色仍开。[独立复核一](lower-gate-no-global-cut-full-two-rail-lenses-and-fresh-active-alternative-cold1.md) · [独立复核二](lower-gate-no-global-cut-full-two-rail-lenses-and-fresh-active-alternative-cold2.md).
+
 ## Results · 31 December 2026
 
 1. **[Exterior interval rigidity and ordered cuts exclude balanced return charge](exterior-interval-ordered-cut-saturation-no-balanced-return-charge-and-endpoint-exit.md).** 指定真实外侧混边分量在 AB 返回弧的交集为区间，每个全实际三角出现集的间隙切口至少使一侧真分量关联饱和；由真实紧分量商、有限次有序 clopen 分割和实际 push 平衡，证明任何紧致、封闭的这类平衡返回荷必为零（包括无限/Cantor 情形），并非由抽象森林性推出。归一化内返回必接真实端点或实际外部/活圆周端口；在下端 outside-only 情形，若所有含 h/k 关联都无外续/活边缘且无 B 外实际活动积到 M，则同 EB 端点三角归一与强制活跃点矛盾。一般真实远程传输和 M 外侧积聚、上端附加条件及全平面问题仍保留。[第一次独立复核](exterior-interval-ordered-cut-saturation-no-balanced-return-charge-and-endpoint-exit-cold1.md) · [第二次独立复核](exterior-interval-ordered-cut-saturation-no-balanced-return-charge-and-endpoint-exit-cold2.md).
