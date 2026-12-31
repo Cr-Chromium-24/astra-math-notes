@@ -161,6 +161,8 @@ Research notes in discrete mathematics developed with OpenAI GPT-6.2 Astra Ultra
 
 76. **[Clipped ACD lower-anchor source-near lens and compulsory protected-b hinge](clipped-ACD-lower-outward-anchor-lens-and-forced-protected-b-hinge.md).** 真裁剪 ACD 中，近/远 η 的实际叶父端组不能共用；三闭盘新透镜严格落在源 y 的单位开盘。条件 |z*−l|<1（仅 OPEN 可≤1）下原始同 raw clopen 边界强制真实 ab 墙或同一保护色 b 父双侧切换，完整排除该非空角子类任意 Q-only 近侧网络。若 B_y=C_b(q)，该子类整体矛盾；未证明身份一般成立，不排全 clipped ACD 或整平面。[独立复核一](clipped-ACD-lower-outward-anchor-lens-and-forced-protected-b-hinge-cold1.md) · [独立复核二](clipped-ACD-lower-outward-anchor-lens-and-forced-protected-b-hinge-cold2.md).
 
+**勘误（#76，2026-12-31）：** [实际适用范围修正](lower-outward-anchor-hinge-actual-scope-corrigendum.md)。由先前[六圆障碍 §3](central-path-six-closed-opposite-edge-barriers-and-clipped-corner-sum-parent-angular-reduction.md)，真裁剪 ACD 总有 |z*−l|>1（density 和 OPEN 皆严格），故 #76 条件 (C) 在实际分支为空；粗角数据不能证明实际子类非空。撤回条件性 Q-only 排除作为新实际进展的计量，保留 §§2–3 无条件透镜、严格叶父端组分离及有条件的 b 父近远关系。
+
 ## Results · 30 December 2026
 
 1. **[Actual simple-cycle cells and edgewise charge activation](actual-simple-cycle-cells-and-edgewise-charge-activation.md).** A single protected-rim preserving projection into the graph K6 with 197 separate simple-cycle disks gives a genuine cycle-cell homology coefficient. Each mixed edge of a nonzero cell must connect through an actual transition component to another cycle; same-point distinct cycles count. Complementary edges can instead reach actual rim. Local clopen degree and free-edge collapse eliminate charge attributed only to noncyclic dead ends, but zero charge is not geometric removability. [First independent review](actual-simple-cycle-cells-cold1.md) · [second](actual-simple-cycle-cells-cold2.md).
